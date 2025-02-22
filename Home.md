@@ -57,7 +57,7 @@ Sequence <- 'noesy';
 Type <- 'Red'
 
 # The profile file - in the form of profile-<Type>-<Sequence>-<Field>.txt
-PROFILE_FILENAME <- paste0(paste(c('profile',Type,Sequence,Field),collapse='-'),'.txt')
+PROFILE_FILENAME <- paste0(paste(c('profile-AJdos',Type,Sequence,Field),collapse='-'),'.txt')
 PROFILE <- file.path(PROFILEDIR, PROFILE_FILENAME)
 
 # Read the calibration profile
