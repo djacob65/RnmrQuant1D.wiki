@@ -159,25 +159,6 @@ save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
 ```
 
 <pre>
-Raw Spectra Path: C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/S1-AA5 
-QS Spectra Path: C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/QC-QS-S1/GLBBI_RB_AJdos-S1_QR20 
-Instrument Field = 500 , Wine Type = Red , Sequence = noesy 
-Profile: C:/Workdir/Metabolomic/WAP-NMR/Jupyter/Profiles/profile-Red-noesy-500.txt 
-Calibration Profile: C:/Workdir/Metabolomic/WAP-NMR/Manips/500_AD/standards-QC-QS-S1.txt 
-Samples: C:/Workdir/Metabolomic/WAP-NMR/Manips/500_AD/samples.txt 
-Nb samples = 10 
-
-----
-OK: C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/S1-AA5 contains some Bruker spectra acquired with a noesy sequence
-OK: all spectra reported in the sample table appear to match a spectrum under C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/S1-AA5
-OK: the sample table has at least 3 columns with one named 'F_dilution'
-OK: C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/QC-QS-S1 contains some Bruker spectra acquired with a noesy sequence
-OK: the standard profile format seems correct
-OK: some spectra under C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/QC-QS-S1 correspond to GLBBI_RB_AJdos-S1_QR20
-OK: the quantification profile format seems correct
-OK: output directories are correctly defined
-----
-
 Compute the ERETIC factor ...
 fP = 110277 ,  CV = 0.94 
 elapsed time = 2.95 
@@ -194,9 +175,12 @@ Do quantification ...
   9 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  2 ...OK - duration = 4.24, remaining time =    5 sec - Ended at 2025-02-21 12:51:45.955502    
  10 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  4 ...OK - duration = 4.05, remaining time =    0 sec - Ended at 2025-02-21 12:51:45.604299    
 
-Results saved into C:/Workdir/Metabolomic/WAP-NMR/Manips/500_AD/500_AD-S1-Red_noesy_Results.xlsx 
-Save the RnmrQuant1D instance (rq1d object) into tmp/RData/noesy/RQ1D.RData 
+Results saved into /data/Metadata/500_AD-S1-Red_noesy_Results.xlsx 
+Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData 
 </pre>
+
+* Logs files and RData are stored under the TMPDIR (/tmp) as shown below:
+
 ![image](https://github.com/user-attachments/assets/664514e1-2da7-4c49-b7ad-4458d9ece553)
 ![image](https://github.com/user-attachments/assets/24ad8be4-85ae-45f3-b9b7-b7000c387224)
 
