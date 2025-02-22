@@ -19,14 +19,17 @@
 
 3. **RnmrQuant1D**
 
-* Packages to be installed :
+* Packages to be installed (see https://github.com/INRA/Rnmr1D)
   ```r
   Rnmr1D (>= 1.6.0), openxlsx (>= 4.2.0), data.table (>= 1.15.2), reshape2 (>= 1.4.4),  digest (>= 0.6.35), 
   jsonlite (>= 1.8.8),  repr (>= 1.1.6), webshot2 (>= 0.1.1),  DT (>= 0.29), repr (>= 1.1.6), magrittr (>= 2.0.3)
   ```
 
+* Installation of the R package
   ```r
-  git@github.com:djacob65/RnmrQuant1D.git
+  require(devtools)
+  install_github("djacob65/RnmrQuant1D", dependencies = TRUE)
+
   ```
 
 
