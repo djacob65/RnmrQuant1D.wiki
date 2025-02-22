@@ -275,6 +275,11 @@ cat("\ncompound list =",paste(cmpdlist, collapse=", "),"\n\n")
 ```
 compound list = acetoin, choline, fumaric acid, maleic acid 
 ```
+
+<br>
+
+![image](https://github.com/user-attachments/assets/219e35bc-9be3-418e-82bf-316b168df894)
+
 <br>
 
 ```r
