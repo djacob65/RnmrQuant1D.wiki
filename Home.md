@@ -2,9 +2,7 @@
 
 ##### Package dedicated to quantification from 1D NMR spectra, including peak fitting and calibration using standard spectra.
 
-### Example of data preparation and package usage
-
-#### Installation
+### Installation
 
 1. **R version >= 4.3.0** - Rtools >=4.3 required for Windows - Recommanded : RStudio
 
@@ -29,6 +27,10 @@
 
 * git clone git@github.com/djacob65/RnmrQuant1D
 
+
+### Example of data preparation and package usage
+
+#### Data preparation
 
 
 
