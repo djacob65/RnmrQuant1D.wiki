@@ -16,7 +16,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 </td>
 <td>
 <ul>
-<li>Samples spectra data</li>
+<li>**Spectra**: set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
 <li>QC-QS spectra data</li>
 <li>Metadata</li>
 <li>Profiles</li>
