@@ -157,6 +157,8 @@ rq1d$save_Results(XLSOUTPUT, filelist)
 # Save the RnmrQuant1D instance (rq1d object) into a Rdata file
 save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
 ```
+![image](https://github.com/user-attachments/assets/664514e1-2da7-4c49-b7ad-4458d9ece553)
+![image](https://github.com/user-attachments/assets/24ad8be4-85ae-45f3-b9b7-b7000c387224)
 
 ### Plot spectra
 
