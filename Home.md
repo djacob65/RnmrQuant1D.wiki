@@ -23,3 +23,14 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 </ul>
 </td></tr></table>
 
+* Let's assume we have the output directories for logs and results files organized as shown in the figure below:
+<table border=0><tr><td width="300px">
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f532a22c-f92e-4c86-ad84-e03ef30eb7f2"/>
+</td>
+<td>
+<ul>
+<li><b>log</b>: </li>
+<li><b>RData</b>: sequences (zgpr, noesy).</li>
+</ul>
+</td></tr></table>
