@@ -93,16 +93,19 @@ library(RnmrQuant1D)
 rq1d <- RnmrQuant1D$new()
 
 # Populate the instance
+
+# Paths
 rq1d$RAWDIR <- SPECTRADIR
 rq1d$QSDIR <- QSDIR
 rq1d$TMPDIR <- LOGDIR
 rq1d$RDATADIR <- RDATADIR
 
+# Metadata / Profiles Files
 rq1d$profil <- rq1d$readProfile(PROFILE)
 rq1d$stds_profil <- stds_profil
-
 rq1d$samples <- samples
 
+# Contexte
 rq1d$sequence <- Sequence
 rq1d$Field <- Field
 rq1d$Type <- Type
