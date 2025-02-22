@@ -35,9 +35,80 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 ### Usage
 
+#### Initialization
+
+```r
+# Path
+SPECTRADIR  <- '/data/Spectra'
+QSDIR       <- '/data/QC-QS'
+PROFILEDIR  <- '/data/Profiles'
+METADATADIR <- '/data/Metadata'
+OUTDIR      <- '/tmp'
+
+# Types of Instrument/Sequence/Wine
+Field <- '500'
+Sequence <- 'noesy';
+Type <- 'Red'
+
+# The profile file - in the form of profile-<Type>-<Sequence>-<Field>.txt
+PROFILE_FILENAME <- paste0(paste(c('profile',Type,Sequence,Field),collapse='-'),'.txt')
+PROFILE <- file.path(PROFILEDIR, PROFILE_FILENAME)
+
+# Read the calibration profile
+STDS_FILENAME <- 'standards-QC-QS.txt'
+STDS_FILE <- file.path(PROFILEDIR,STDS_FILENAME)
+stds_profil <- data.frame(read.table(STDS_FILE, header=T, sep="\t", dec=".", stringsAsFactors=F))
+
+# Read the sample file
+# Must contain at least 3 columns, namely Spectrum, Samplecode and F_dilution
+SAMPLE_FILENAME <- 'samples.txt'
+SAMPLEFILE  <- file.path(METADATADIR, SAMPLE_FILENAME)
+samples <- utils::read.table(SAMPLEFILE, sep="\t", header=T,stringsAsFactors=FALSE)
+
+# Output Directories
+LOGDIR   <- file.path(OUTDIR,'log');      if (! dir.exists(LOGDIR) )    dir.create(LOGDIR, showWarnings = FALSE)
+RDATADIR <- file.path(OUTDIR,'RData'); 	  if (! dir.exists(RDATADIR) )  dir.create(RDATADIR, showWarnings = FALSE)
+
+# Full path of the results file
+XLSOUTPUT_FILENAME <- paste0('Output_',Type,'_',Sequence,'_Results.xlsx')
+XLSOUTPUT <- file.path(METADATADIR,XLSOUTPUT_FILENAME)
+```
+
 #### Create and populate a new instance
 
+```r
+library(RnmrQuant1D)
+
+# New instance
+rq1d <- RnmrQuant1D$new()
+
+# Populate the instance
+rq1d$RAWDIR <- SPECTRADIR
+rq1d$QSDIR <- QSDIR
+rq1d$TMPDIR <- LOGDIR
+rq1d$RDATADIR <- RDATADIR
+
+rq1d$profil <- rq1d$readProfile(PROFILE)
+rq1d$stds_profil <- stds_profil
+
+rq1d$samples <- samples
+
+rq1d$sequence <- Sequence
+rq1d$Field <- Field
+rq1d$Type <- Type
+
+# Check if data is OK
+rq1d$check_all(verbose=TRUE)
+```
+
 #### Data checking
+
+```r
+# Check if data is OK
+cat("----\n")
+rq1d$check_all(verbose=TRUE)
+cat("----\n")
+```
 
 ![image](https://github.com/user-attachments/assets/f85c7658-bcef-44d3-a6c7-02b2cf488454)
 
