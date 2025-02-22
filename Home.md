@@ -140,7 +140,15 @@ rq1d$displayWidget(fig, width='auto')
 ```r
 # Compute the calibration factor based on the standards for Quantification (QS)
 rq1d$proc_fPULCON(QSname, thresfP=6, deconv=TRUE, verbose=1)
+```
+```
+Compute the ERETIC factor ...
+fP = 110277 ,  CV = 0.94 
+elapsed time = 2.95 
+```
 
+
+```r
 # Compute the quantification for each sample
 ncpu <- 6
 cmpdlist <- c('acetoin', 'choline', 'fumaric acid','maleic acid')
@@ -149,20 +157,8 @@ reset <- TRUE
 
 # Perform quantization processing - all results will be stored on disk (RData files)
 rq1d$proc_Quantification(cmpdlist, zones, ncpu, reset, verbose=1)
-
-# Save all results as a Workbook file (XLSX format)
-filelist <- list(SAMPLEFILE=SAMPLEFILE, PROFILE=PROFILE, STDS_FILE=STDS_FILE)
-rq1d$save_Results(XLSOUTPUT, filelist)
-
-# Save the RnmrQuant1D instance (rq1d object) into a Rdata file
-save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
 ```
-
 ```
-Compute the ERETIC factor ...
-fP = 110277 ,  CV = 0.94 
-elapsed time = 2.95 
-
 Do quantification ... 
   1 out of  10 - GLBBI_RB_AJdos-S1_AA5-1 expno =  2 ...OK - duration = 4.50, remaining time =   40 sec 
   2 out of  10 - GLBBI_RB_AJdos-S1_AA5-1 expno =  4 ...OK - duration = 4.80, remaining time =   37 sec    
@@ -174,16 +170,28 @@ Do quantification ...
   8 out of  10 - GLBBI_RB_AJdos-S1_AA5-4 expno =  4 ...OK - duration = 3.87, remaining time =    9 sec    
   9 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  2 ...OK - duration = 4.24, remaining time =    5 sec    
  10 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  4 ...OK - duration = 4.05, remaining time =    0 sec    
+```
 
+```r
+# Save all results as a Workbook file (XLSX format)
+filelist <- list(SAMPLEFILE=SAMPLEFILE, PROFILE=PROFILE, STDS_FILE=STDS_FILE)
+rq1d$save_Results(XLSOUTPUT, filelist)
+
+# Save the RnmrQuant1D instance (rq1d object) into a Rdata file
+save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
+```
+```
 Results saved into /data/Metadata/500_AD-S1-Red_noesy_Results.xlsx 
 Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData 
 ```
+<br>
 
 * Logs files and RData are stored under the TMPDIR (/tmp) as shown below:
 
 ![image](https://github.com/user-attachments/assets/664514e1-2da7-4c49-b7ad-4458d9ece553)
 ![image](https://github.com/user-attachments/assets/24ad8be4-85ae-45f3-b9b7-b7000c387224)
 
+<br>
 
 * Results file in XLSX format generated automatically with several tabs
 
@@ -197,6 +205,7 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 6. The quantization profile
 7. Context information
 
+<br>
 
 ### Plot spectra
 
