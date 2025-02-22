@@ -138,8 +138,8 @@ Success: 0 errors,  0 warnings
 
 ```r
 # Sub-directories of the QC/QS
-QSname <- 'QR20'
-QCname <- 'QC20'
+QSname <- 'GLBBI_RB_AJdos-S1_QR20'
+QCname <- 'GLBBI_RB_AJdos-S1_QC20'
 
 QS <- rq1d$get_response_factors(rq1d$QStype, QSname, sequences=c('noesy'), thresfP=6, deconv=TRUE, verbose=1)
 QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, sequences=c('noesy'), thresfP=6, deconv=TRUE, verbose=1)
