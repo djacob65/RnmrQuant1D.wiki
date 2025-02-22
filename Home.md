@@ -164,16 +164,16 @@ fP = 110277 ,  CV = 0.94
 elapsed time = 2.95 
 
 Do quantification ... 
-  1 out of  10 - GLBBI_RB_AJdos-S1_AA5-1 expno =  2 ...OK - duration = 4.50, remaining time =   40 sec - Ended at 2025-02-21 12:51:43.351022    
-  2 out of  10 - GLBBI_RB_AJdos-S1_AA5-1 expno =  4 ...OK - duration = 4.80, remaining time =   37 sec - Ended at 2025-02-21 12:51:45.050889    
-  3 out of  10 - GLBBI_RB_AJdos-S1_AA5-2 expno =  2 ...OK - duration = 3.84, remaining time =   31 sec - Ended at 2025-02-21 12:51:42.516282    
-  4 out of  10 - GLBBI_RB_AJdos-S1_AA5-2 expno =  4 ...OK - duration = 5.22, remaining time =   28 sec - Ended at 2025-02-21 12:51:44.810475    
-  5 out of  10 - GLBBI_RB_AJdos-S1_AA5-3 expno =  2 ...OK - duration = 4.83, remaining time =   23 sec - Ended at 2025-02-21 12:51:45.488508    
-  6 out of  10 - GLBBI_RB_AJdos-S1_AA5-3 expno =  4 ...OK - duration = 4.90, remaining time =   19 sec - Ended at 2025-02-21 12:51:46.091063    
-  7 out of  10 - GLBBI_RB_AJdos-S1_AA5-4 expno =  2 ...OK - duration = 5.29, remaining time =   14 sec - Ended at 2025-02-21 12:51:47.165613    
-  8 out of  10 - GLBBI_RB_AJdos-S1_AA5-4 expno =  4 ...OK - duration = 3.87, remaining time =    9 sec - Ended at 2025-02-21 12:51:46.218694    
-  9 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  2 ...OK - duration = 4.24, remaining time =    5 sec - Ended at 2025-02-21 12:51:45.955502    
- 10 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  4 ...OK - duration = 4.05, remaining time =    0 sec - Ended at 2025-02-21 12:51:45.604299    
+  1 out of  10 - GLBBI_RB_AJdos-S1_AA5-1 expno =  2 ...OK - duration = 4.50, remaining time =   40 sec 
+  2 out of  10 - GLBBI_RB_AJdos-S1_AA5-1 expno =  4 ...OK - duration = 4.80, remaining time =   37 sec    
+  3 out of  10 - GLBBI_RB_AJdos-S1_AA5-2 expno =  2 ...OK - duration = 3.84, remaining time =   31 sec    
+  4 out of  10 - GLBBI_RB_AJdos-S1_AA5-2 expno =  4 ...OK - duration = 5.22, remaining time =   28 sec    
+  5 out of  10 - GLBBI_RB_AJdos-S1_AA5-3 expno =  2 ...OK - duration = 4.83, remaining time =   23 sec    
+  6 out of  10 - GLBBI_RB_AJdos-S1_AA5-3 expno =  4 ...OK - duration = 4.90, remaining time =   19 sec    
+  7 out of  10 - GLBBI_RB_AJdos-S1_AA5-4 expno =  2 ...OK - duration = 5.29, remaining time =   14 sec    
+  8 out of  10 - GLBBI_RB_AJdos-S1_AA5-4 expno =  4 ...OK - duration = 3.87, remaining time =    9 sec    
+  9 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  2 ...OK - duration = 4.24, remaining time =    5 sec    
+ 10 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  4 ...OK - duration = 4.05, remaining time =    0 sec    
 
 Results saved into /data/Metadata/500_AD-S1-Red_noesy_Results.xlsx 
 Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData 
