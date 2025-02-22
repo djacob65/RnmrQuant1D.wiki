@@ -255,11 +255,21 @@ load(file.path(RDATADIR,"RQ1D.RData"))
 
 # Display samples table
 rq1d$displayTable(rq1d$samples, nbdec=4)
+```
 
+![image](https://github.com/user-attachments/assets/89c83509-7d2a-4e58-8e1e-b313f0b0af03)
+
+```r
 # Show compound list
 cmpdlist <- rq1d$quantpars$cmpdlist
 cat("\ncompound list =",paste(cmpdlist, collapse=", "),"\n\n")
+```
+```
+compound list = acetoin, choline, fumaric acid, maleic acid 
+```
+<br>
 
+```r
 # Get all spectra data into memory
 rq1d$get_spectra_data()
 
