@@ -228,5 +228,7 @@ rq1d$plot_spectra(ID, cmpd, plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE,
                   tags='id', legendhoriz=TRUE, verbose=TRUE)
 ```
 
+![image](https://github.com/user-attachments/assets/d6636f41-b06e-4c3d-a005-7e9f72a58c82)
 
+![image](https://github.com/user-attachments/assets/2282045b-27ba-4564-a461-c3e295c760c0)
 
