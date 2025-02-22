@@ -74,6 +74,7 @@ samples <- utils::read.table(SAMPLEFILE, sep="\t", header=T,stringsAsFactors=FAL
 # Output Directories
 LOGDIR   <- file.path(OUTDIR,'log');      if (! dir.exists(LOGDIR) )    dir.create(LOGDIR, showWarnings = FALSE)
 RDATADIR <- file.path(OUTDIR,'RData'); 	  if (! dir.exists(RDATADIR) )  dir.create(RDATADIR, showWarnings = FALSE)
+RDATADIR <- file.path(RDATADIR,Sequence); if (! dir.exists(RDATADIR) )  dir.create(RDATADIR, showWarnings = FALSE)
 
 # Full path of the results file
 XLSOUTPUT_FILENAME <- paste0('Output_',Type,'_',Sequence,'_Results.xlsx')
