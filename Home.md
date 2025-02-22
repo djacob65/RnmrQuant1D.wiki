@@ -132,7 +132,7 @@ rq1d$displayWidget(fig, width='auto')
 
 ![image](https://github.com/user-attachments/assets/b70a13b5-bbe1-4d35-8c11-df9f3ddcb342)
 
-![image](https://github.com/user-attachments/assets/092a84c0-d00b-4922-bcf5-0569c41970c1)
+![image](https://github.com/user-attachments/assets/61b21c3f-370e-4dad-9b1c-c49ee812c419)
 
 
 ### Quantification
