@@ -12,7 +12,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 <table border=0><tr><td width="300px">
 <p align="center">
-<img src="https://github.com/user-attachments/assets/d51a6675-396c-4c1b-b2c1-81f433d04b20"/>
+<img src="https://github.com/user-attachments/assets/b7be4f21-cbac-40b6-8083-925b4580c332"/>
 </td>
 <td>
 <ul>
