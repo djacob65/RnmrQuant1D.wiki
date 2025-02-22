@@ -153,7 +153,8 @@ rq1d$displayWidget(fig, width='auto')
 
 ![image](https://github.com/user-attachments/assets/b70a13b5-bbe1-4d35-8c11-df9f3ddcb342)
 
-![image](https://github.com/user-attachments/assets/ce05f1d4-1a1a-45a6-98fc-ccf6791b9831)
+![image](https://github.com/user-attachments/assets/8f326f09-1bd2-457a-8ca1-6ca58aeeefe4)
+
 
 <br>
 
