@@ -283,4 +283,4 @@ rq1d$plot_spectra(ID, cmpd, plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE,
 
 ![image](https://github.com/user-attachments/assets/688b053a-7609-4d90-93cf-9d86e72b5199)
 &nbsp;&nbsp;
-![image](https://github.com/user-attachments/assets/180b2390-a949-453e-9e00-a1e9fab736d4)
+![image](https://github.com/user-attachments/assets/5b79b01a-370e-4f1b-b94b-404632f05f2a)
