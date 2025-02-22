@@ -4,6 +4,8 @@
 
 For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki/Installation)
 
+<br>
+
 ## Data preparation
 
 * Let's assume we have our data organized as shown in the figure below. This organization is presented here just as an illustration in order to separate the different data. But nothing prevents having a completely different organization. What is important is just to know where this or that data is stored.
@@ -32,6 +34,8 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 <li><b>RData</b>: Directory used to store the results of deconvolution and quantization for each sample. In addition to the RData files linked to the results (one file per sample), an additional RData file is used to store the context of the object used to generate the results. By storing the results in this way, it is possible to exploit them later in a new session. In order to properly separate the results for each sequence (e.g. zgpr, noesy) it is strongly recommended to create a subdirectory for each of the sequences.</li>
 </ul>
 </td></tr></table>
+
+<br>
 
 ## Usage
 
@@ -75,6 +79,8 @@ RDATADIR <- file.path(OUTDIR,'RData'); 	  if (! dir.exists(RDATADIR) )  dir.crea
 XLSOUTPUT_FILENAME <- paste0('Output_',Type,'_',Sequence,'_Results.xlsx')
 XLSOUTPUT <- file.path(METADATADIR,XLSOUTPUT_FILENAME)
 ```
+
+<br>
 
 ### Create and populate a new instance
 
