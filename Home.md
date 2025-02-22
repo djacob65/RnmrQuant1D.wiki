@@ -158,6 +158,7 @@ rq1d$save_Results(XLSOUTPUT, filelist)
 save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
 ```
 
+```
 Compute the ERETIC factor ...
 fP = 110277 ,  CV = 0.94 
 elapsed time = 2.95 
@@ -176,6 +177,7 @@ Do quantification ...
 
 Results saved into /data/Metadata/500_AD-S1-Red_noesy_Results.xlsx 
 Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData 
+```
 
 * Logs files and RData are stored under the TMPDIR (/tmp) as shown below:
 
