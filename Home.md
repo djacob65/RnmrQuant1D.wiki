@@ -10,7 +10,17 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 * Let's assume we have our data organized as shown in the figure below:
 
+<table><tr><td>
 ![image](https://github.com/user-attachments/assets/a2e9d9e5-0ca3-4cc9-801f-35f49ca0ad3c)
+</td>
+<td>
+<ul>
+<li>Samples spectra data</li>
+<li>QC-QS spectra data</li>
+<li>Metadata</li>
+<li>Profiles</li>
+</ul>
+</td></tr></table>
 
 ![image](https://github.com/user-attachments/assets/9929adcd-565f-4059-9f1e-708791ef5212)
 ![image](https://github.com/user-attachments/assets/38f674c1-f260-4a5f-b390-e253b934046b)
