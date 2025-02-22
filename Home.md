@@ -30,7 +30,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 </td>
 <td>
 <ul>
-<li><b>log</b>: Directory used to store all the log files corresponding to the processing of the samples. There is one log file per sample. Their name all begins with 'log-', followed by the name of the spectrum corresponding to the sample. They are in plain text format (.txt)</li>
+<li><b>log</b>: Directory used to store all the log files corresponding to the processing of the samples. There is one log file per sample and they are all in plain text format (.txt)</li>
 <li><b>RData</b>: sequences (zgpr, noesy).</li>
 </ul>
 </td></tr></table>
