@@ -102,9 +102,7 @@ rq1d$Type <- Type
 
 ```r
 # Check if data is OK
-cat("----\n")
 rq1d$check_all(verbose=TRUE)
-cat("----\n")
 ```
 
 ![image](https://github.com/user-attachments/assets/f85c7658-bcef-44d3-a6c7-02b2cf488454)
