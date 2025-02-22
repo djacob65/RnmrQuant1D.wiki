@@ -37,7 +37,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 ### Initialization
 
-* From the data organization shown above, we can initialize a whole set of variables each corresponding to either a directory, a file name, or a context information. It is also necessary to read the metadata files ([samples](https://github.com/djacob65/RnmrQuant1D/wiki/Samples) and [QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS)) and the [quantification profile](https://github.com/djacob65/RnmrQuant1D/wiki/quantization-profile).
+* From the data organization shown above, we can initialize a whole set of variables each corresponding to either a directory, a file name, or a context information. It is also necessary to read the metadata files ([samples](https://github.com/djacob65/RnmrQuant1D/wiki/Samples) and [QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS)) and the quantification profile.
 
 ```r
 # Path
