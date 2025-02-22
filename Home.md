@@ -31,6 +31,6 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 <td>
 <ul>
 <li><b>log</b>: Directory used to store all the log files corresponding to the processing of the samples. There is one log file per sample and they are all in plain text format (.txt)</li>
-<li><b>RData</b>: sequences (zgpr, noesy).</li>
+<li><b>RData</b>: Directory used to store the results of deconvolution and quantization for each sample. In addition to the RData files linked to the results (one file per sample), an additional RData file is used to store the context of the object used to generate the results. By storing the results in this way, it is possible to exploit them later in a new session. In order to properly separate the results for each sequence (e.g. zgpr, noesy) it is strongly recommended to create a subdirectory for each of the sequences.</li>
 </ul>
 </td></tr></table>
