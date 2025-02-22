@@ -274,10 +274,10 @@ compound list = acetoin, choline, fumaric acid, maleic acid
 rq1d$get_spectra_data()
 
 # choose a spectrum in the sample list
-ID <- sample(1:nrow(rq1d$samples),1)
+ID <- 2
 
 # choose compound name present in the compound list provided at the previous step
-cmpd <- cmpdlist[sample(1:length(cmpdlist),1)]
+cmpd <- 'acetoin'
 
 # Display the  fit zone corresponding to the compound
 rq1d$plot_spectra(ID, cmpd, plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
