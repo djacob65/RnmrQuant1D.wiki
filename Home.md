@@ -8,6 +8,11 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 * Let's assume we have our data organized as shown in the figure below. This organization is presented here just as an illustration in order to separate the different data. But nothing prevents having a completely different organization. What is important is just to know where this or that data is stored.
 
+<style>
+  table td {
+    border: none !important;
+  }
+</style>
 <table border=0><tr><td width="300px">
 <p align="center">
 <img src="https://github.com/user-attachments/assets/b7be4f21-cbac-40b6-8083-925b4580c332"/>
