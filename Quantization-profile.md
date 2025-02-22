@@ -9,8 +9,6 @@
 
 ### Peak Fitting 
 
-![image](https://github.com/user-attachments/assets/a701b188-c374-4238-8361-b28f47edc26f)
-
 ![image](https://github.com/user-attachments/assets/3edf2199-d25e-4c34-a243-76f34514bda2)
 
 
