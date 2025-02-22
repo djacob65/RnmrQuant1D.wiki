@@ -8,7 +8,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 #### Data preparation
 
-* Let's assume we have our data organized as shown in the figure below:
+* Let's assume we have our data organized as shown in the figure below. This organization is presented here just as an illustration in order to separate the different data. But nothing prevents having a completely different organization. What is important is just to know where this or that data is stored.
 
 <table border=0><tr><td width="300px">
 <p align="center">
