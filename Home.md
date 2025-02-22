@@ -18,7 +18,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 <ul>
 <li><b>Spectra</b>: set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
 <li><b>QC-QS</b>: QC-QS: set of spectra concerning quality control (QC) and quantification standards (QS). Similarly, there may be several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
-<li><b>Metadata</b>: Files describing the spectral data, namely the samples and the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS" target="_about">QC-QS</a>. Both of these files are in TSV (tab separated values) format.</li>
+<li><b>Metadata</b>: Files describing the spectral data, namely the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/Samples" target="_about">samples</a> and the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS" target="_about">QC-QS</a>. Both of these files are in TSV (tab separated values) format.</li>
 <li><b>Profiles</b>: File containing the parameters for deconvolution and quantization, zone by zone. This file will be called "quantization profile" hereinafter. It will be described in detail below.</li>
 </ul>
 </td></tr></table>
