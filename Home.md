@@ -1,10 +1,10 @@
-## RnmrQuant1D
+# RnmrQuant1D
 
 * **Package dedicated to quantification from 1D NMR spectra, including peak fitting and calibration using standard spectra.**
 
 For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki/Installation)
 
-### Data preparation
+## Data preparation
 
 * Let's assume we have our data organized as shown in the figure below. This organization is presented here just as an illustration in order to separate the different data. But nothing prevents having a completely different organization. What is important is just to know where this or that data is stored.
 
@@ -33,9 +33,11 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 </ul>
 </td></tr></table>
 
-### Usage
+## Usage
 
-#### Initialization
+### Initialization
+
+* From the data organization shown above, we can initialize a whole set of variables each corresponding to either a directory, a file name, or a context information. It is also necessary to read the metadata files (samples and QC-QS) and the quantification profile.
 
 ```r
 # Path
@@ -74,7 +76,9 @@ XLSOUTPUT_FILENAME <- paste0('Output_',Type,'_',Sequence,'_Results.xlsx')
 XLSOUTPUT <- file.path(METADATADIR,XLSOUTPUT_FILENAME)
 ```
 
-#### Create and populate a new instance
+### Create and populate a new instance
+
+* From the previously initialized variables, we should create a new instance of the RnmrQuant1D object and populate it with these variables.
 
 ```r
 library(RnmrQuant1D)
@@ -98,7 +102,9 @@ rq1d$Field <- Field
 rq1d$Type <- Type
 ```
 
-#### Data checking
+### Data checking
+
+* We need to check with the 'check_all' method (with verbose set to TRUE) if all the data mentioned in the instance are correct and consistent.
 
 ```r
 # Check if data is OK
