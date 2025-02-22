@@ -158,7 +158,6 @@ rq1d$save_Results(XLSOUTPUT, filelist)
 save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
 ```
 
-<pre>
 Compute the ERETIC factor ...
 fP = 110277 ,  CV = 0.94 
 elapsed time = 2.95 
@@ -177,7 +176,6 @@ Do quantification ...
 
 Results saved into /data/Metadata/500_AD-S1-Red_noesy_Results.xlsx 
 Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData 
-</pre>
 
 * Logs files and RData are stored under the TMPDIR (/tmp) as shown below:
 
@@ -188,8 +186,6 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 * Results file in XLSX format generated automatically with several tabs
 
 ![image](https://github.com/user-attachments/assets/dfd96bb4-df60-4aef-9d8a-8985f9a7ef27)
-
-![image](https://github.com/user-attachments/assets/b09bcbf9-5342-48ea-adca-fa4bf350fe0c)
 
 1. The table of samples with several information including the width at half-height of the TMSP
 2. The table of integrations Samples X Compounds 
