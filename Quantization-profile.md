@@ -7,15 +7,21 @@
    * The spectrum is divided into zones of interest, then each zone is deconvolved.
    * In each of the deconvolved areas of interest, we search for compounds based on shape and location specifications (patterns or rules).
 
+<br>
+
 ### Spectra preprocessing 
 
 ![image](https://github.com/user-attachments/assets/363ea096-c9c8-4205-bbc8-acbb2aa2bd62)
+
+<br>
 
 ### Peak Fitting 
 
 ![image](https://github.com/user-attachments/assets/3edf2199-d25e-4c34-a243-76f34514bda2)
 
 ![image](https://github.com/user-attachments/assets/f9d04389-3959-4e17-b05d-0fa780d011f0)
+
+<br>
 
 ### Peak Quantification
 
