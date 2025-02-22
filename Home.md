@@ -143,15 +143,21 @@ QCname <- 'QC20'
 
 QS <- rq1d$get_response_factors(rq1d$QStype, QSname, sequences=c('noesy'), thresfP=6, deconv=TRUE, verbose=1)
 QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, sequences=c('noesy'), thresfP=6, deconv=TRUE, verbose=1)
-
+```
+<br>
+```r
 QC_tab <- rq1d$get_QC_estimation(QC, QS, 'noesy')
-fig <- rq1d$plot_QC_estimation(QC_tab, 'noesy')
-
 rq1d$displayTable(QC_tab, nbdec=3)
-rq1d$displayWidget(fig, width='auto')
 ```
 
 ![image](https://github.com/user-attachments/assets/b70a13b5-bbe1-4d35-8c11-df9f3ddcb342)
+
+<br>
+
+```r
+fig <- rq1d$plot_QC_estimation(QC_tab, 'noesy')
+rq1d$displayWidget(fig, width='auto')
+```
 
 ![image](https://github.com/user-attachments/assets/8f326f09-1bd2-457a-8ca1-6ca58aeeefe4)
 
