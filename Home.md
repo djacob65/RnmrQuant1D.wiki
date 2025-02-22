@@ -17,7 +17,7 @@
   ```
     * (*) packages deposited in Bioconductor
 
-3. RnmrQuant1D
+3. **RnmrQuant1D**
 
 * Packages to be installed :
   ```r
