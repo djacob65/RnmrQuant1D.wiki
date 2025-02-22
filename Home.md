@@ -10,8 +10,6 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 ![image](https://github.com/user-attachments/assets/f0c3715f-b789-4c98-a9b4-17cce9d98975)
 
-![image](https://github.com/user-attachments/assets/5949836d-6561-4565-8630-fedab2de4744)
-
 ![image](https://github.com/user-attachments/assets/9929adcd-565f-4059-9f1e-708791ef5212)
 ![image](https://github.com/user-attachments/assets/38f674c1-f260-4a5f-b390-e253b934046b)
 
