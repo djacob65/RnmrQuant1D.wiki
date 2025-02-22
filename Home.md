@@ -157,6 +157,46 @@ rq1d$save_Results(XLSOUTPUT, filelist)
 # Save the RnmrQuant1D instance (rq1d object) into a Rdata file
 save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
 ```
+
+<pre>
+Raw Spectra Path: C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/S1-AA5 
+QS Spectra Path: C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/QC-QS-S1/GLBBI_RB_AJdos-S1_QR20 
+Instrument Field = 500 , Wine Type = Red , Sequence = noesy 
+Profile: C:/Workdir/Metabolomic/WAP-NMR/Jupyter/Profiles/profile-Red-noesy-500.txt 
+Calibration Profile: C:/Workdir/Metabolomic/WAP-NMR/Manips/500_AD/standards-QC-QS-S1.txt 
+Samples: C:/Workdir/Metabolomic/WAP-NMR/Manips/500_AD/samples.txt 
+Nb samples = 10 
+
+----
+OK: C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/S1-AA5 contains some Bruker spectra acquired with a noesy sequence
+OK: all spectra reported in the sample table appear to match a spectrum under C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/S1-AA5
+OK: the sample table has at least 3 columns with one named 'F_dilution'
+OK: C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/QC-QS-S1 contains some Bruker spectra acquired with a noesy sequence
+OK: the standard profile format seems correct
+OK: some spectra under C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/QC-QS-S1 correspond to GLBBI_RB_AJdos-S1_QR20
+OK: the quantification profile format seems correct
+OK: output directories are correctly defined
+----
+
+Compute the ERETIC factor ...
+fP = 110277 ,  CV = 0.94 
+elapsed time = 2.95 
+
+Do quantification ... 
+  1 out of  10 - GLBBI_RB_AJdos-S1_AA5-1 expno =  2 ...OK - duration = 4.50, remaining time =   40 sec - Ended at 2025-02-21 12:51:43.351022    
+  2 out of  10 - GLBBI_RB_AJdos-S1_AA5-1 expno =  4 ...OK - duration = 4.80, remaining time =   37 sec - Ended at 2025-02-21 12:51:45.050889    
+  3 out of  10 - GLBBI_RB_AJdos-S1_AA5-2 expno =  2 ...OK - duration = 3.84, remaining time =   31 sec - Ended at 2025-02-21 12:51:42.516282    
+  4 out of  10 - GLBBI_RB_AJdos-S1_AA5-2 expno =  4 ...OK - duration = 5.22, remaining time =   28 sec - Ended at 2025-02-21 12:51:44.810475    
+  5 out of  10 - GLBBI_RB_AJdos-S1_AA5-3 expno =  2 ...OK - duration = 4.83, remaining time =   23 sec - Ended at 2025-02-21 12:51:45.488508    
+  6 out of  10 - GLBBI_RB_AJdos-S1_AA5-3 expno =  4 ...OK - duration = 4.90, remaining time =   19 sec - Ended at 2025-02-21 12:51:46.091063    
+  7 out of  10 - GLBBI_RB_AJdos-S1_AA5-4 expno =  2 ...OK - duration = 5.29, remaining time =   14 sec - Ended at 2025-02-21 12:51:47.165613    
+  8 out of  10 - GLBBI_RB_AJdos-S1_AA5-4 expno =  4 ...OK - duration = 3.87, remaining time =    9 sec - Ended at 2025-02-21 12:51:46.218694    
+  9 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  2 ...OK - duration = 4.24, remaining time =    5 sec - Ended at 2025-02-21 12:51:45.955502    
+ 10 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  4 ...OK - duration = 4.05, remaining time =    0 sec - Ended at 2025-02-21 12:51:45.604299    
+
+Results saved into C:/Workdir/Metabolomic/WAP-NMR/Manips/500_AD/500_AD-S1-Red_noesy_Results.xlsx 
+Save the RnmrQuant1D instance (rq1d object) into tmp/RData/noesy/RQ1D.RData 
+</pre>
 ![image](https://github.com/user-attachments/assets/664514e1-2da7-4c49-b7ad-4458d9ece553)
 ![image](https://github.com/user-attachments/assets/24ad8be4-85ae-45f3-b9b7-b7000c387224)
 
