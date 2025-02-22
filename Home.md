@@ -10,7 +10,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 * Let's assume we have our data organized as shown in the figure below:
 
-<table border="0"><tr><td width="300px">
+<table border=0><tr><td width="300px">
 <img src="https://github.com/user-attachments/assets/a2e9d9e5-0ca3-4cc9-801f-35f49ca0ad3c"/>
 </td>
 <td>
