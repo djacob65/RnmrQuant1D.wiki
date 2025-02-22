@@ -12,14 +12,14 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 <table border=0><tr><td width="300px">
 <p align="center">
-<img src="https://github.com/user-attachments/assets/a2e9d9e5-0ca3-4cc9-801f-35f49ca0ad3c"/>
+<img src="https://github.com/user-attachments/assets/d51a6675-396c-4c1b-b2c1-81f433d04b20"/>
 </td>
 <td>
 <ul>
-<li>**Spectra**: set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
-<li>QC-QS spectra data</li>
-<li>Metadata</li>
-<li>Profiles</li>
+<li><b>Spectra</b>: set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
+<li><br>QC-QS</b>: QC-QS: set of spectra concerning quality control (QC) and quantification standards (QS). Similarly, there may be several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
+<li><b>Metadata</b>: Files describing the spectral data, namely the samples and the QC-QS. These two files are described below in their content and in their format (tab-separated files)</li>
+<li><b>Profiles</b>: File containing the parameters for deconvolution and quantization, zone by zone. This file will be called "quantization profile" hereinafter. It will be described in detail below.</li>
 </ul>
 </td></tr></table>
 
