@@ -204,11 +204,15 @@ cat("\ncompound list =",paste(cmpdlist, collapse=", "),"\n\n")
 # Get all spectra data into memory
 rq1d$get_spectra_data()
 
-ID <- sample(1:nrow(rq1d$samples),1)            # choose a spectrum in the sample list
-cmpd <- cmpdlist[sample(1:length(cmpdlist),1)]  # choose compound name present in the compound list provided at step 4
+# choose a spectrum in the sample list
+ID <- sample(1:nrow(rq1d$samples),1)
+
+# choose compound name present in the compound list provided at the previous step
+cmpd <- cmpdlist[sample(1:length(cmpdlist),1)]
 
 # Display the  fit zone corresponding to the compound
-rq1d$plot_spectra(ID, cmpd, plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, tags='id', legendhoriz=TRUE, verbose=TRUE)
+rq1d$plot_spectra(ID, cmpd, plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
+                  tags='id', legendhoriz=TRUE, verbose=TRUE)
 ```
 
 
