@@ -184,6 +184,13 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 ![image](https://github.com/user-attachments/assets/664514e1-2da7-4c49-b7ad-4458d9ece553)
 ![image](https://github.com/user-attachments/assets/24ad8be4-85ae-45f3-b9b7-b7000c387224)
 
+
+* Results file in XLSX format generated automatically with several tabs
+
+![image](https://github.com/user-attachments/assets/dfd96bb4-df60-4aef-9d8a-8985f9a7ef27)
+
+![image](https://github.com/user-attachments/assets/b96f9d4b-fe04-4dce-a33a-0f587c756dbd)
+
 ### Plot spectra
 
 * Because all spectra, results & metadata are stored on disk, it is possible to view annotated spectra in a new R session.
