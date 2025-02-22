@@ -191,6 +191,14 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 ![image](https://github.com/user-attachments/assets/b09bcbf9-5342-48ea-adca-fa4bf350fe0c)
 
+1. The table of samples with several information including the width at half-height of the TMSP
+2. The table of integrations Samples X Compounds 
+3. The table of SNR Samples X Compounds
+4. The table of Quantification Samples X Compounds
+5. The calibration profile
+6. The quantization profile
+7. Context information
+
 
 ### Plot spectra
 
