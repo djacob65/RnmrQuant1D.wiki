@@ -96,9 +96,6 @@ rq1d$samples <- samples
 rq1d$sequence <- Sequence
 rq1d$Field <- Field
 rq1d$Type <- Type
-
-# Check if data is OK
-rq1d$check_all(verbose=TRUE)
 ```
 
 #### Data checking
