@@ -232,6 +232,15 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 7. Context information
 
 <br>
+```r
+out <- rq1d$get_output_results()
+rq1d$displayTable(out$fitinfos[out$fitinfos$zone==7, ], nbdec=3)
+```
+
+![image](https://github.com/user-attachments/assets/541badc9-c302-4548-baf8-30389d875272)
+
+
+<br>
 
 ### Plot spectra
 
