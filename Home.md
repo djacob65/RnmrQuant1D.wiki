@@ -274,7 +274,7 @@ compound list = acetoin, choline, fumaric acid, maleic acid
 rq1d$get_spectra_data()
 
 # choose a spectrum in the sample list
-ID <- 2
+ID <- 3
 
 # choose compound name present in the compound list provided at the previous step
 cmpd <- 'acetoin'
