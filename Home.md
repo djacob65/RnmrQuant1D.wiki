@@ -25,7 +25,9 @@
   jsonlite (>= 1.8.8),  repr (>= 1.1.6), webshot2 (>= 0.1.1),  DT (>= 0.29), repr (>= 1.1.6), magrittr (>= 2.0.3)
   ```
 
-* git clone git@github.com/djacob65/RnmrQuant1D
+  ```r
+  git@github.com:djacob65/RnmrQuant1D.git
+  ```
 
 
 ### Example of data preparation and package usage
