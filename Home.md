@@ -121,8 +121,16 @@ rq1d$Type <- Type
 # Check if data is OK
 rq1d$check_all(verbose=TRUE)
 ```
-
-![image](https://github.com/user-attachments/assets/f85c7658-bcef-44d3-a6c7-02b2cf488454)
+```
+OK: C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/S1-AA5 contains some Bruker spectra acquired with a noesy sequence
+OK: all spectra reported in the sample table appear to match a spectrum under C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/S1-AA5
+OK: the sample table has at least 3 columns with one named 'F_dilution'
+OK: C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/QC-QS-S1 contains some Bruker spectra acquired with a noesy sequence
+OK: the standard profile format seems correct
+OK: some spectra under C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/QC-QS-S1 correspond to GLBBI_RB_AJdos-S1_QR20
+OK: the quantification profile format seems correct
+OK: output directories are correctly defined
+```
 
 <br>
 
