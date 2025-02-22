@@ -8,6 +8,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 #### Data preparation
 
+![image](https://github.com/user-attachments/assets/f0c3715f-b789-4c98-a9b4-17cce9d98975)
 
 ![image](https://github.com/user-attachments/assets/5949836d-6561-4565-8630-fedab2de4744)
 
