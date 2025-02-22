@@ -2,7 +2,7 @@
 
 * **Package dedicated to quantification from 1D NMR spectra, including peak fitting and calibration using standard spectra.**
 
-For installation see https://github.com/djacob65/RnmrQuant1D/wiki/Installation
+For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki/Installation)
 
 ### Example of data preparation and package usage
 
