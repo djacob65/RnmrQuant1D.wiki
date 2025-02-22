@@ -232,6 +232,7 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 7. Context information
 
 <br>
+
 ```r
 out <- rq1d$get_output_results()
 rq1d$displayTable(out$fitinfos[out$fitinfos$zone==7, ], nbdec=3)
