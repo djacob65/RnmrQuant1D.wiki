@@ -23,9 +23,3 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 </ul>
 </td></tr></table>
 
-![image](https://github.com/user-attachments/assets/9929adcd-565f-4059-9f1e-708791ef5212)
-![image](https://github.com/user-attachments/assets/38f674c1-f260-4a5f-b390-e253b934046b)
-
-K must in principle be identical for all spectra (samples, QC & QS)
-
-![image](https://github.com/user-attachments/assets/5c40e9eb-f320-4846-8bf5-953420ca83bb)
