@@ -113,3 +113,73 @@ cat("----\n")
 ![image](https://github.com/user-attachments/assets/f85c7658-bcef-44d3-a6c7-02b2cf488454)
 
 
+### Calibration verification
+
+```r
+# Sub-directories of the QC/QS
+QSname <- 'QR20'
+QCname <- 'QC20'
+
+QS <- rq1d$get_response_factors(rq1d$QStype, QSname, sequences=c('noesy'), thresfP=6, deconv=TRUE, verbose=1)
+QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, sequences=c('noesy'), thresfP=6, deconv=TRUE, verbose=1)
+
+QC_tab <- rq1d$get_QC_estimation(QC, QS, 'noesy')
+fig <- rq1d$plot_QC_estimation(QC_tab, 'noesy')
+
+rq1d$displayTable(QC_tab, nbdec=3)
+rq1d$displayWidget(fig, width='auto')
+```
+
+
+### Quantification
+
+```r
+# Compute the calibration factor based on the standards for Quantification (QS)
+rq1d$proc_fPULCON(QSname, thresfP=6, deconv=TRUE, verbose=1)
+
+# Compute the quantification for each sample
+ncpu <- 6
+cmpdlist <- c('acetoin', 'choline', 'fumaric acid','maleic acid')
+zones <- NULL
+reset <- TRUE
+
+# Perform quantization processing - all results will be stored on disk (RData files)
+rq1d$proc_Quantification(cmpdlist, zones, ncpu, reset, verbose=1)
+
+# Save all results as a Workbook file (XLSX format)
+filelist <- list(SAMPLEFILE=SAMPLEFILE, PROFILE=PROFILE, STDS_FILE=STDS_FILE)
+rq1d$save_Results(XLSOUTPUT, filelist)
+
+# Save the RnmrQuant1D instance (rq1d object) into a Rdata file
+save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
+```
+
+### Plot spectra
+
+* Because all spectra, results & metadata are stored on disk, it is possible to view annotated spectra in a new R session.
+
+```r
+library(RnmrQuant1D)
+
+RDATADIR <- 'tmp/RData';
+load(file.path(RDATADIR,"RQ1D.RData"))
+
+# Display samples table
+rq1d$displayTable(rq1d$samples, nbdec=4)
+
+# Show compound list
+cmpdlist <- rq1d$quantpars$cmpdlist
+cat("\ncompound list =",paste(cmpdlist, collapse=", "),"\n\n")
+
+# Get all spectra data into memory
+rq1d$get_spectra_data()
+
+ID <- sample(1:nrow(rq1d$samples),1)            # choose a spectrum in the sample list
+cmpd <- cmpdlist[sample(1:length(cmpdlist),1)]  # choose compound name present in the compound list provided at step 4
+
+# Display the  fit zone corresponding to the compound
+rq1d$plot_spectra(ID, cmpd, plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, tags='id', legendhoriz=TRUE, verbose=TRUE)
+```
+
+
+
