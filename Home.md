@@ -101,6 +101,7 @@ rq1d$sequence <- Sequence
 rq1d$Field <- Field
 rq1d$Type <- Type
 ```
+<br>
 
 ### Data checking
 
@@ -113,6 +114,7 @@ rq1d$check_all(verbose=TRUE)
 
 ![image](https://github.com/user-attachments/assets/f85c7658-bcef-44d3-a6c7-02b2cf488454)
 
+<br>
 
 ### Calibration verification
 
@@ -135,6 +137,8 @@ rq1d$displayWidget(fig, width='auto')
 
 ![image](https://github.com/user-attachments/assets/ce05f1d4-1a1a-45a6-98fc-ccf6791b9831)
 
+<br>
+
 ### Quantification
 
 ```r
@@ -147,6 +151,7 @@ fP = 110277 ,  CV = 0.94
 elapsed time = 2.95 
 ```
 
+<br>
 
 ```r
 # Compute the quantification for each sample
@@ -171,6 +176,7 @@ Do quantification ...
   9 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  2 ...OK - duration = 4.24, remaining time =    5 sec    
  10 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  4 ...OK - duration = 4.05, remaining time =    0 sec    
 ```
+<br>
 
 ```r
 # Save all results as a Workbook file (XLSX format)
@@ -184,6 +190,7 @@ save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
 Results saved into /data/Metadata/500_AD-S1-Red_noesy_Results.xlsx 
 Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData 
 ```
+
 <br>
 
 * Logs files and RData are stored under the TMPDIR (/tmp) as shown below:
