@@ -228,6 +228,8 @@ Do quantification ...
 ```
 <br>
 
+* We now save all results into a workbook (XLSX file) and also the whole context of the RnmrQuant1D instance into a RData file.
+
 ```r
 # Save all results as a Workbook file (XLSX format)
 filelist <- list(SAMPLEFILE=SAMPLEFILE, PROFILE=PROFILE, STDS_FILE=STDS_FILE)
@@ -264,13 +266,14 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 <br>
 
+* We can also check the deconvolution quality
+
 ```r
 out <- rq1d$get_output_results()
-rq1d$displayTable(out$fitinfos[out$fitinfos$zone==7, ], nbdec=3)
+rq1d$displayTable(out$fitinfos[out$fitinfos$zone==1, ], nbdec=3)
 ```
 
-![image](https://github.com/user-attachments/assets/541badc9-c302-4548-baf8-30389d875272)
-
+![image](https://github.com/user-attachments/assets/88d38fff-5827-4aad-9d19-8b8c098bc8ca)
 
 <br>
 
