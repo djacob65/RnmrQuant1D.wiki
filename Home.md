@@ -339,7 +339,7 @@ rq1d$plot_spectra(8, 'maleic acid', plotmodel=TRUE, plotTrueSpec=FALSE, plotzone
 
 ![image](https://github.com/user-attachments/assets/370163cb-bcc7-4a21-8173-f138d2b11083)
 
-![image](https://github.com/user-attachments/assets/57fdd89b-0782-451c-9957-9d8c6ebee718)
+![image](https://github.com/user-attachments/assets/b1fa2a99-2716-4ac3-8d9b-ceb7252576d1)
 
 <br>
 <hr>
