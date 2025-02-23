@@ -4,6 +4,17 @@
 
 ![image](https://github.com/user-attachments/assets/7925cc52-cdd5-4228-8b87-9b720f4047ae)
 
+<br>
+
+## PULCON factor
+
+![image](https://github.com/user-attachments/assets/9929adcd-565f-4059-9f1e-708791ef5212)
+![image](https://github.com/user-attachments/assets/38f674c1-f260-4a5f-b390-e253b934046b)
+
+K must in principle be identical for all spectra (samples, QC & QS)
+
+![image](https://github.com/user-attachments/assets/5c40e9eb-f320-4846-8bf5-953420ca83bb)
+
 
 <br>
 
@@ -12,13 +23,6 @@
 ![image](https://github.com/user-attachments/assets/0092807d-bb52-4dac-9d97-d13e0b3f7f86)
 
 <br>
-
-![image](https://github.com/user-attachments/assets/9929adcd-565f-4059-9f1e-708791ef5212)
-![image](https://github.com/user-attachments/assets/38f674c1-f260-4a5f-b390-e253b934046b)
-
-K must in principle be identical for all spectra (samples, QC & QS)
-
-![image](https://github.com/user-attachments/assets/5c40e9eb-f320-4846-8bf5-953420ca83bb)
 
 * References
     * Mak JYW. Determination of Sample Concentrations by PULCON NMR Spectroscopy. Aust J Chem. 2022;75(2):160-164. [doi:10.1071/ch21149](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/)
