@@ -301,22 +301,25 @@ compound list = acetoin, choline, fumaric acid, maleic acid
 
 <br>
 
-![image](https://github.com/user-attachments/assets/219e35bc-9be3-418e-82bf-316b168df894)
+* Suppose we want to visually check the deconvolution for 2 quantifications. In the table of integrations shown below, we have boxed two boxes, corresponding respectively to the compound 'actoin' for spectrum 3, and maleic acid for spectrum 8.
+
+![image](https://github.com/user-attachments/assets/37c1448c-5d25-45a1-b905-fe42f9f49ac5)
+
 
 <br>
+
+* We must first retrieve into memory all the spectral data stored on disk (see above).
 
 ```r
 # Get all spectra data into memory
 rq1d$get_spectra_data()
+```
 
-# choose a spectrum in the sample list
-ID <- 3
+* Visualization of the compound 'actoin' for spectrum 3
 
-# choose compound name present in the compound list provided at the previous step
-cmpd <- 'acetoin'
-
-# Display the  fit zone corresponding to the compound
-rq1d$plot_spectra(ID, cmpd, plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
+```r
+# Display the  fit zone corresponding to the compound 'acetoin' for the spectrum 3
+rq1d$plot_spectra(3, 'acetoin', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
                   tags='id', legendhoriz=TRUE, verbose=TRUE)
 ```
 
@@ -325,6 +328,14 @@ rq1d$plot_spectra(ID, cmpd, plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE,
 ![image](https://github.com/user-attachments/assets/e2c237ce-d5c7-4fb8-a060-c8260e25f5fd)
 
 <br>
+
+* Visualization of the compound 'maleic acid' for spectrum 8
+
+```r
+# Display the  fit zone corresponding to the compound 'acetoin' for the spectrum 3
+rq1d$plot_spectra(3, 'acetoin', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
+                  tags='id', legendhoriz=TRUE, verbose=TRUE)
+```
 
 ![image](https://github.com/user-attachments/assets/370163cb-bcc7-4a21-8173-f138d2b11083)
 
