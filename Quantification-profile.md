@@ -25,5 +25,7 @@
 
 ### Peak Quantification
 
-![image](https://github.com/user-attachments/assets/01e346c8-79f8-4fae-8e7f-0259f9335f0d)
+![image](https://github.com/user-attachments/assets/b64da210-11e0-4df3-ab6e-b42883886d37)
+
+![image](https://github.com/user-attachments/assets/5f4802ca-fa96-46b9-b1aa-a43b533c190a)
 
