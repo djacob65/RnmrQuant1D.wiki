@@ -301,7 +301,7 @@ compound list = acetoin, choline, fumaric acid, maleic acid
 
 <br>
 
-* Suppose we want to visually check the deconvolution for 2 quantifications. In the table of integrations shown below, we have boxed two boxes, corresponding respectively to the compound 'actoin' for spectrum 3, and maleic acid for spectrum 8.
+* Suppose we want to visually check the deconvolution for some quantifications. In the table of integrations shown below, we have boxed two boxes, corresponding respectively to the compound 'actoin' for spectrum 3, and maleic acid for spectrum 8.
 
 ![image](https://github.com/user-attachments/assets/37c1448c-5d25-45a1-b905-fe42f9f49ac5)
 
