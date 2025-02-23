@@ -6,6 +6,8 @@
 
 #### Method  to generate the sample table
 
+* It is possible to generate an automatic samples table, from which it will be necessary to add a column for the dilution factors.
+
 ```r
 library(RnmrQuant1D)
 
