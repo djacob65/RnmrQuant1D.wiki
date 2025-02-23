@@ -29,8 +29,9 @@
 
 ![image](https://github.com/user-attachments/assets/5f4802ca-fa96-46b9-b1aa-a43b533c190a)
 
-| Pattern/Rule | Desccription | P1 | P2 | P3 |
-|Rule r1 | Among the peaks having a S/N greater than 25 (default), take the nth peak (rank) in increasing ppm order, otherwise in decreasing ppm order | ppm1 | ppm2 | rank | 
+Pattern/Rule | Description | P1 | P2 | P3 
+--- | --- | --- | --- |---
+Rule r1 | Among the peaks having a S/N greater than 25 (default), take the nth peak (rank) in increasing ppm order, otherwise in decreasing ppm order | ppm1 | ppm2 | rank 
 
 
 Rule r2:  Among the peaks having a S/N greater than 25 (default), take the first peak which is distant at least Jmin Hz but not more than Jmax Hz from the first peak of the selected ppm interval. If Jmin is positive, consider the first peak from the smallest ppm, otherwise from the largest ppm. Jmax will have automatically the same sign that Jmin.
