@@ -136,6 +136,8 @@ Success: 0 errors,  0 warnings
 
 ### Calibration verification
 
+* To be able to achieve insights into the quantitative composition of samples,  we will proceed to calculate the PULCON correction factor for samples of both quantization standards and quality controls.
+
 ```r
 # Sub-directories of the Quantization Standards (QS)
 QSname <- 'GLBBI_RB_AJdos-S1_QR20'
@@ -168,6 +170,8 @@ rq1d$displayTable(QC_tab, nbdec=3)
 ![image](https://github.com/user-attachments/assets/b70a13b5-bbe1-4d35-8c11-df9f3ddcb342)
 
 <br>
+
+* Compliant with the international standard ISO 17025 which demands the check and confirmation of a standard-based quantification by an independently prepared control solution, we now check that the QC concentration can actually be estimated with a good precision.
 
 ```r
 fig <- rq1d$plot_QC_estimation(QC_tab, 'noesy')
