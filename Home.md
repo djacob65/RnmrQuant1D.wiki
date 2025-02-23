@@ -140,17 +140,18 @@ Success: 0 errors,  0 warnings
 # Sub-directories of the Quantization Standards (QS)
 QSname <- 'GLBBI_RB_AJdos-S1_QR20'
 QS <- rq1d$get_response_factors(rq1d$QStype, QSname, sequences=c('noesy'), thresfP=6, verbose=1)
-QS
+QS$fPUL$noesy
 ```
 ```
 $mean     110277.205683333
 $CV       0.94
 ```
 
+```r
 # Sub-directories of the Qualite Control (QC)
 QCname <- 'GLBBI_RB_AJdos-S1_QC20'
 QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, sequences=c('noesy'), thresfP=6, verbose=1)
-QC
+QC$fPUL$noesy
 ```
 ```
 $mean     110165.096425
