@@ -14,4 +14,6 @@
 
 K must in principle be identical for all spectra (samples, QC & QS)
 
+See Teipel et al. Foods 2020, 9, 1355; [doi:10.3390/foods9101355](https://doi.org/10.3390/foods9101355)
+
 ![image](https://github.com/user-attachments/assets/5c40e9eb-f320-4846-8bf5-953420ca83bb)
