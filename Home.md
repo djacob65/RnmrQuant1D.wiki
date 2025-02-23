@@ -306,9 +306,9 @@ compound list = acetoin, choline, fumaric acid, maleic acid
 
 <br>
 
-* Suppose we want to visually check the deconvolution for some quantifications. In the table of integrations shown below, we have boxed two boxes, corresponding respectively to the compound 'actoin' for spectrum 3, and maleic acid for spectrum 8.
+* Suppose we want to visually check the deconvolution for some quantifications. In the table of integrations shown below, we have boxed two boxes, corresponding respectively to the compound 'actoin' for spectrum 3, and 'fumaric acid' for spectrum 4.
 
-![image](https://github.com/user-attachments/assets/37c1448c-5d25-45a1-b905-fe42f9f49ac5)
+![image](https://github.com/user-attachments/assets/426694d2-4f8e-485a-9007-c5f6fd65c34f)
 
 
 <br>
@@ -334,17 +334,17 @@ rq1d$plot_spectra(3, 'acetoin', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FA
 
 <br>
 
-* Visualization of the compound 'maleic acid' for spectrum 8
+* Visualization of the compound 'fumaric acid' for spectrum 4
 
 ```r
-# Display the  fit zone corresponding to the compound 'acetoin' for the spectrum 3
-rq1d$plot_spectra(8, 'maleic acid', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
+# Display the  fit zone corresponding to the compound 'fumaric acid' for the spectrum 4
+rq1d$plot_spectra(4, 'fumaric acid', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
                   tags='id', legendhoriz=TRUE, verbose=TRUE)
 ```
 
-![image](https://github.com/user-attachments/assets/370163cb-bcc7-4a21-8173-f138d2b11083)
+![image](https://github.com/user-attachments/assets/abe90865-cb0b-4a51-81e8-8463c19a9606)
 
-![image](https://github.com/user-attachments/assets/b1fa2a99-2716-4ac3-8d9b-ceb7252576d1)
+![image](https://github.com/user-attachments/assets/c44cd736-172b-4e8e-bce7-4b09f1fe0fcd)
 
 <br>
 <hr>
