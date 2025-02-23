@@ -333,7 +333,7 @@ rq1d$plot_spectra(3, 'acetoin', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FA
 
 ```r
 # Display the  fit zone corresponding to the compound 'acetoin' for the spectrum 3
-rq1d$plot_spectra(3, 'acetoin', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
+rq1d$plot_spectra(8, 'maleic acid', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
                   tags='id', legendhoriz=TRUE, verbose=TRUE)
 ```
 
