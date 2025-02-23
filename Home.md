@@ -10,7 +10,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 The figure below shows the complete workflow for automatic quantification of compounds implemented in the RnmrQuant1D package. 
 
-![image](https://github.com/user-attachments/assets/c836652d-4af1-4af8-b532-2c722912c4e7)
+![image](https://github.com/user-attachments/assets/3a12d5ff-6db7-4aa9-807f-a762af5fac9a)
 
 The approach is based on
 * an internal peak peaking followed by a deconvolution, also called peak fitting.
