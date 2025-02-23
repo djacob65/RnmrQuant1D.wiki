@@ -137,12 +137,24 @@ Success: 0 errors,  0 warnings
 ### Calibration verification
 
 ```r
-# Sub-directories of the QC/QS
+# Sub-directories of the Quantization Standards (QS)
 QSname <- 'GLBBI_RB_AJdos-S1_QR20'
-QCname <- 'GLBBI_RB_AJdos-S1_QC20'
+QS <- rq1d$get_response_factors(rq1d$QStype, QSname, sequences=c('noesy'), thresfP=6, verbose=1)
+QS
+```
+```
+$mean     110277.205683333
+$CV       0.94
+```
 
-QS <- rq1d$get_response_factors(rq1d$QStype, QSname, sequences=c('noesy'), thresfP=6, deconv=TRUE, verbose=1)
-QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, sequences=c('noesy'), thresfP=6, deconv=TRUE, verbose=1)
+# Sub-directories of the Qualite Control (QC)
+QCname <- 'GLBBI_RB_AJdos-S1_QC20'
+QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, sequences=c('noesy'), thresfP=6, verbose=1)
+QC
+```
+```
+$mean     110165.096425
+$CV       <NA>
 ```
 
 <br>
