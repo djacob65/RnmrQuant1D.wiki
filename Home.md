@@ -147,9 +147,9 @@ Success: 0 errors,  0 warnings
 
 <br>
 
-### Quantification standards and Quality Control 
+### QC-QS checking
 
-* To be able to achieve insights into the quantitative composition of samples,  we will proceed to calculate the [PULCON](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) correction factor for samples of both quantification standards and quality controls. See [QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS).
+* To be able to achieve insights into the quantitative composition of samples,  we will proceed to calculate the [PULCON](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) correction factor for samples of both quantification standards (QS) and quality controls (QC). See [QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS).
 
 ```r
 # Sub-directories of the Quantification Standards (QS)
@@ -198,7 +198,7 @@ rq1d$displayWidget(fig, width='auto')
 
 <br>
 
-### Quantification
+### NMR Quantification
 
 * Analyte concentrations were calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to calculate the PULCON factor.
 
