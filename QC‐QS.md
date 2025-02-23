@@ -1,11 +1,3 @@
-### Checking of a standard-based quantification by an independently prepared control solution
-
-* Example of a Quality Control spectrum
-
-![image](https://github.com/user-attachments/assets/7925cc52-cdd5-4228-8b87-9b720f4047ae)
-
-<br>
-
 ### PULCON factor
 
 Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the PULCON method (Pulse Length Based Concentration Determination). Basically, this well proven method uses an external standard of known concentration(s) to determine the NMR spectrometer’s response to a specific number of resonating nuclei under given acquisition conditions. This normalised response/sensitivity is called the PULCON factor and its equation is given below:
@@ -17,6 +9,11 @@ K must in principle be identical for all spectra (samples, QC & QS)
 
 ![image](https://github.com/user-attachments/assets/5c40e9eb-f320-4846-8bf5-953420ca83bb)
 
+<br>
+
+* Example of a Quality Control spectrum
+
+![image](https://github.com/user-attachments/assets/7925cc52-cdd5-4228-8b87-9b720f4047ae)
 
 <br>
 
