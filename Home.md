@@ -134,7 +134,7 @@ Success: 0 errors,  0 warnings
 
 <br>
 
-### Calibration verification
+### Check of a standard-based quantification by an independently prepared control solution
 
 * To be able to achieve insights into the quantitative composition of samples,  we will proceed to calculate the PULCON correction factor for samples of both quantification standards and quality controls. See Teipel et al. Foods 2020, 9, 1355; [doi:10.3390/foods9101355](https://doi.org/10.3390/foods9101355)
 
