@@ -1,4 +1,4 @@
-### Check of a standard-based quantification by an independently prepared control solution
+### Checking of a standard-based quantification by an independently prepared control solution
 
 * Example of a Quality Control spectrum
 
