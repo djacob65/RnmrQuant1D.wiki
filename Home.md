@@ -191,7 +191,7 @@ rq1d$displayWidget(fig, width='auto')
 
 ```r
 # Compute the calibration factor based on the standards for Quantification (QS)
-rq1d$proc_fPULCON(QSname, thresfP=6, deconv=TRUE, verbose=1)
+rq1d$proc_fPULCON(QSname, thresfP=6, verbose=1)
 ```
 ```
 Compute the ERETIC factor ...
