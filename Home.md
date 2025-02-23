@@ -19,7 +19,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 <li><b>Spectra</b>: set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
 <li><b>QC-QS</b>: QC-QS: set of spectra concerning quality control (QC) and quantification standards (QS). Similarly, there may be several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
 <li><b>Metadata</b>: Files describing the spectral data, namely the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/Samples" target="_about">samples</a> and the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS" target="_about">QC-QS</a>. Both of these files are in TSV (tab separated values) format.</li>
-<li><b>Profiles</b>: File containing the parameters for deconvolution and quantization, zone by zone. This file will be called <a href="https://github.com/djacob65/RnmrQuant1D/wiki/quantization-profile" target="_about">"quantization profile"</a> hereinafter. It will be described in detail below.</li>
+<li><b>Profiles</b>: File containing the parameters for deconvolution and quantification, zone by zone. This file will be called <a href="https://github.com/djacob65/RnmrQuant1D/wiki/quantification-profile" target="_about">"quantification profile"</a> hereinafter. It will be described in detail below.</li>
 </ul>
 </td></tr></table>
 
@@ -31,7 +31,7 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 <td>
 <ul>
 <li><b>log</b>: Directory used to store all the log files corresponding to the processing of the samples. There is one log file per sample and they are all in plain text format (.txt)</li>
-<li><b>RData</b>: Directory used to store the results of deconvolution and quantization for each sample. In addition to the RData files linked to the results (one file per sample), an additional RData file is used to store the context of the object used to generate the results. By storing the results in this way, it is possible to exploit them later in a new session. In order to properly separate the results for each sequence (e.g. zgpr, noesy) it is strongly recommended to create a subdirectory for each of the sequences.</li>
+<li><b>RData</b>: Directory used to store the results of deconvolution and quantification for each sample. In addition to the RData files linked to the results (one file per sample), an additional RData file is used to store the context of the object used to generate the results. By storing the results in this way, it is possible to exploit them later in a new session. In order to properly separate the results for each sequence (e.g. zgpr, noesy) it is strongly recommended to create a subdirectory for each of the sequences.</li>
 </ul>
 </td></tr></table>
 
@@ -136,10 +136,10 @@ Success: 0 errors,  0 warnings
 
 ### Calibration verification
 
-* To be able to achieve insights into the quantitative composition of samples,  we will proceed to calculate the PULCON correction factor for samples of both quantization standards and quality controls. See Teipel et al. Foods 2020, 9, 1355; [doi:10.3390/foods9101355](https://doi.org/10.3390/foods9101355)
+* To be able to achieve insights into the quantitative composition of samples,  we will proceed to calculate the PULCON correction factor for samples of both quantification standards and quality controls. See Teipel et al. Foods 2020, 9, 1355; [doi:10.3390/foods9101355](https://doi.org/10.3390/foods9101355)
 
 ```r
-# Sub-directories of the Quantization Standards (QS)
+# Sub-directories of the Quantification Standards (QS)
 QSname <- 'GLBBI_RB_AJdos-S1_QR20'
 QS <- rq1d$get_response_factors(rq1d$QStype, QSname, sequences=c('noesy'), thresfP=6, verbose=1)
 QS$fPUL$noesy
@@ -206,7 +206,7 @@ cmpdlist <- c('acetoin', 'choline', 'fumaric acid','maleic acid')
 zones <- NULL
 reset <- TRUE
 
-# Perform quantization processing - all results will be stored on disk (RData files)
+# Perform quantification processing - all results will be stored on disk (RData files)
 rq1d$proc_Quantification(cmpdlist, zones, ncpu, reset, verbose=1)
 ```
 ```
@@ -255,7 +255,7 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 3. The table of SNR Samples X Compounds
 4. The table of Quantification Samples X Compounds
 5. The calibration profile
-6. The quantization profile
+6. The quantification profile
 7. Context information
 
 <br>
