@@ -29,6 +29,10 @@
 
 ![image](https://github.com/user-attachments/assets/5f4802ca-fa96-46b9-b1aa-a43b533c190a)
 
+<br>
+
+### Pattern / Rules for Peak assignments
+
 Pattern/Rule | Description | P1 | P2 | P3 
 --- | --- | --- | --- |---
 Rule r1 | Among the peaks having a S/N greater than 25 (default), take the nth peak (rank) in increasing ppm order, otherwise in decreasing ppm order | ppm1 | ppm2 | rank 
