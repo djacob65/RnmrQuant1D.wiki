@@ -200,7 +200,7 @@ rq1d$displayWidget(fig, width='auto')
 
 ### NMR Quantification
 
-* Analyte concentrations were calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to calculate the PULCON factor.
+* Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to calculate the PULCON factor.
 
 ```r
 # Compute the calibration factor based on the standards for Quantification (QS)
