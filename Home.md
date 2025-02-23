@@ -279,7 +279,7 @@ rq1d$displayTable(out$fitinfos[out$fitinfos$zone==1, ], nbdec=3)
 
 <br>
 
-### Plot spectra
+### Spectra visualization
 
 * Because all spectra, results & metadata are stored on disk, it is possible to view annotated spectra in a new R session.
 
