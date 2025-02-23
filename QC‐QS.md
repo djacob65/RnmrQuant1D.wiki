@@ -1,9 +1,13 @@
-### Calibration table (stds_profil )
+### Check of a standard-based quantification by an independently prepared control solution
+
+* Example of a Quality Control spectrum
 
 ![image](https://github.com/user-attachments/assets/7925cc52-cdd5-4228-8b87-9b720f4047ae)
 
 
 <br>
+
+### Calibration table (stds_profil )
 
 ![image](https://github.com/user-attachments/assets/0092807d-bb52-4dac-9d97-d13e0b3f7f86)
 
