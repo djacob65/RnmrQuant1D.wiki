@@ -207,7 +207,7 @@ rq1d$displayWidget(fig, width='auto')
 rq1d$proc_fPULCON(QSname, thresfP=6, verbose=1)
 ```
 ```
-Compute the ERETIC factor ...
+Compute the PULCON factor ...
 fP = 110277 ,  CV = 0.94 
 elapsed time = 2.95 
 ```
