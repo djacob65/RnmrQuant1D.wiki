@@ -6,6 +6,12 @@ For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki
 
 <br>
 
+## Workflow for the automatic quantification
+
+![image](https://github.com/user-attachments/assets/c836652d-4af1-4af8-b532-2c722912c4e7)
+
+<br>
+
 ## Data preparation
 
 * Let's assume we have our data organized as shown in the figure below. This organization is presented here just as an illustration in order to separate the different data. But nothing prevents having a completely different organization. What is important is just to know where this or that data is stored.
