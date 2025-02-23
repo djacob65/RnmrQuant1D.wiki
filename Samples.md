@@ -17,4 +17,4 @@ SAMPLE_FILENAME <- '/data/Metadata/samples.txt'
 write.table(samples, file = SAMPLE_FILENAME, quote = F, sep = "\t", row.names = FALSE, col.names = TRUE)
 ```
 
-![image](https://github.com/user-attachments/assets/c98c4782-cc3b-4941-9f20-c2e0fb229378)
+![image](https://github.com/user-attachments/assets/15a39987-7a7c-4e34-87e0-193876bdba2a)
