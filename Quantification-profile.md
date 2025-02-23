@@ -11,19 +11,34 @@
 
 ### Spectra preprocessing 
 
+![image](https://github.com/user-attachments/assets/9b07fa8e-7c1a-4e9a-83de-54d69dca588d)
+
+<br>
+
 ![image](https://github.com/user-attachments/assets/363ea096-c9c8-4205-bbc8-acbb2aa2bd62)
 
 <br>
 
 ### Peak Fitting 
 
+
 ![image](https://github.com/user-attachments/assets/3edf2199-d25e-4c34-a243-76f34514bda2)
+
+<br>
+
+![image](https://github.com/user-attachments/assets/7cc87312-706b-40f5-9f37-850b26156611)
+
+<br>
 
 ![image](https://github.com/user-attachments/assets/f9d04389-3959-4e17-b05d-0fa780d011f0)
 
 <br>
 
 ### Peak Quantification
+
+![image](https://github.com/user-attachments/assets/8e9432fd-6cfe-44f1-a738-ca11c5b613c3)
+
+<br>
 
 ![image](https://github.com/user-attachments/assets/b64da210-11e0-4df3-ab6e-b42883886d37)
 
