@@ -328,7 +328,7 @@ rq1d$plot_spectra(ID, cmpd, plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE,
 
 ![image](https://github.com/user-attachments/assets/370163cb-bcc7-4a21-8173-f138d2b11083)
 
-![image](https://github.com/user-attachments/assets/804644d9-9cb8-480f-8006-e5b7be521e64)
+![image](https://github.com/user-attachments/assets/57fdd89b-0782-451c-9957-9d8c6ebee718)
 
 <br>
 <hr>
