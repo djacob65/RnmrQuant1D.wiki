@@ -187,6 +187,8 @@ rq1d$displayWidget(fig, width='auto')
 
 ### Quantification
 
+* Analyte concentrations were calculated from the intensities (integrals) of their characteristic resonances using the PULCON method (Pulse Length Based Concentration Determination). So we first need to calculate the PULCON factor.
+
 ```r
 # Compute the calibration factor based on the standards for Quantification (QS)
 rq1d$proc_fPULCON(QSname, thresfP=6, deconv=TRUE, verbose=1)
@@ -198,6 +200,8 @@ elapsed time = 2.95
 ```
 
 <br>
+
+* Then we can proceed to calculate all or part of the analyte concentration in the samples :
 
 ```r
 # Compute the quantification for each sample
