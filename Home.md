@@ -266,7 +266,9 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 <br>
 
-* We can also check the deconvolution quality
+* We can also check the deconvolution quality of a particular zone
+   * R2 is R-square value of the fit
+   * Int. Diff % is the integration difference in percent between the sample spectrum and the model spectrum for the same zone.  
 
 ```r
 out <- rq1d$get_output_results()
