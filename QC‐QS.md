@@ -19,6 +19,8 @@ K must in principle be identical for all spectra (samples, QC & QS)
 
 ### Calibration table (stds_profil )
 
+* The calibration table should contain exactly 7 columns, namely '_**Type**_', '_**Compound**_', '_**MW**_', '_**NH**_', '_**MC**_', '_**PPM1**_' and '_**PPM2**_'.  The '_**Type**_' column indicates whether it concerns a quality control (QC) or a quantification standard (QS). '_**Compound**_' is the compound name. '_**MW**_', '_**NH**_' and '_**MC**_' are involved in the PULCON factor equation and therefore correspond to the indications given above. '_**PPM1**_' and '_**PPM2**_' is the corresponding range on the spectrum for deconvolution.
+
 ![image](https://github.com/user-attachments/assets/0092807d-bb52-4dac-9d97-d13e0b3f7f86)
 
 <br>
