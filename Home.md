@@ -136,7 +136,7 @@ Success: 0 errors,  0 warnings
 
 ### Check of a standard-based quantification by an independently prepared control solution
 
-* To be able to achieve insights into the quantitative composition of samples,  we will proceed to calculate the PULCON correction factor for samples of both quantification standards and quality controls. See Teipel et al. Foods 2020, 9, 1355; [doi:10.3390/foods9101355](https://doi.org/10.3390/foods9101355)
+* To be able to achieve insights into the quantitative composition of samples,  we will proceed to calculate the [PULCON](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) correction factor for samples of both quantification standards and quality controls. See Teipel et al. Foods 2020, 9, 1355; [doi:10.3390/foods9101355](https://doi.org/10.3390/foods9101355)
 
 ```r
 # Sub-directories of the Quantification Standards (QS)
@@ -187,7 +187,7 @@ rq1d$displayWidget(fig, width='auto')
 
 ### Quantification
 
-* Analyte concentrations were calculated from the intensities (integrals) of their characteristic resonances using the PULCON method (Pulse Length Based Concentration Determination). So we first need to calculate the PULCON factor.
+* Analyte concentrations were calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to calculate the PULCON factor.
 
 ```r
 # Compute the calibration factor based on the standards for Quantification (QS)
