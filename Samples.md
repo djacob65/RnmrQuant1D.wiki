@@ -1,6 +1,6 @@
 ### Samples file (samples)
 
-* The samples table must have at least 3 columns namely : '_**Spectrum**_' (the name of sample spectrum), '_**Samplename**_' (the name of the repetition) and '_**F_dilution**_' (the dilution factor of the corresponding sample). Below, an example of a such samples table :
+* The samples table must have at least 3 columns namely : '_**Spectrum**_' (the name of sample spectrum), '_**Samplecode**_' (the name of the repetition) and '_**F_dilution**_' (the dilution factor of the corresponding sample). Below, an example of a such samples table :
 
 ![image](https://github.com/user-attachments/assets/592e3c95-ecd8-4b6b-aefc-4ed6e3da47eb)
 
