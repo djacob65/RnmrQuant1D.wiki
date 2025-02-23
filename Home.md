@@ -162,7 +162,7 @@ $CV       <NA>
 
 <br>
 
-* Compliant with the international standard ISO 17025 which demands the check and confirmation of a standard-based quantification by an independently prepared control solution, we now check that the QC concentration can actually be estimated with a good precision.
+* Compliant with the international standard [ISO 17025](https://en.wikipedia.org/wiki/ISO/IEC_17025) which demands the check and confirmation of a standard-based quantification by an independently prepared control solution, we now check that the QC concentration can actually be estimated with a good precision.
 
 ```r
 QC_tab <- rq1d$get_QC_estimation(QC, QS, 'noesy')
