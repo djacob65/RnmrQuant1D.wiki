@@ -21,8 +21,10 @@
 
 ### Peak Fitting 
 
+![image](https://github.com/user-attachments/assets/526062f6-8809-4640-8d71-0962850e85a5)
+![image](https://github.com/user-attachments/assets/0dfd768b-1c98-44bf-9947-2baecd7edbc2)
 
-![image](https://github.com/user-attachments/assets/3edf2199-d25e-4c34-a243-76f34514bda2)
+A.L. Stancik, E.B. Brauns / Vibrational Spectroscopy 47 (2008) doi:10.1016/j.vibspec.2008.02.009
 
 <br>
 
