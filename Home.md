@@ -367,6 +367,7 @@ rq1d$plot_spectra(4, 'fumaric acid', plotmodel=TRUE, plotTrueSpec=FALSE, plotzon
 **References**
 
    * Guillaume Leleu et al. (2024) Development of a standardized method for metabolite analysis by NMR to assess wine authenticity, IVES Conference Series, OIV, [DOI:10.58233/IMGGSIME](https://doi.org/10.58233/IMGGSIME)
+   * Teipel et al. (2020) Application of 1H Nuclear Magnetic Resonance Spectroscopy as Spirit Drinks Screener for Quality and Authenticity Control, Food 9, 1355; [doi:10.3390/foods9101355](https://doi.org/10.3390/foods9101355)
 
 <br>
 <hr>
