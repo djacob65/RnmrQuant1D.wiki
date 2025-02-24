@@ -71,6 +71,24 @@ To carry out this search, we first rely on the location of the targeted compound
 
 <br>
 
+#### Pattern / Rules for Peak assignments
+
+Pattern/Rule | Description | P1 | P2 | P3 
+--- | --- | --- | --- |---
+Rule r1 | Among the peaks having a S/N greater than 25 (default), take the nth peak (rank) in increasing ppm order, otherwise in decreasing ppm order | ppm1 | ppm2 | rank 
+Rule r2 | Among the peaks having a S/N greater than 25 (default), take the first peak which is distant at least Jmin Hz but not more than Jmax Hz from the first peak of the selected ppm interval. If Jmin is positive, consider the first peak from the smallest ppm, otherwise from the largest ppm. Jmax will have automatically the same sign that Jmin | ppm1 | ppm2 | Jmin,Jmax
+Rule r3 | Among doublets that have a ratio between intensities lower or equal to ratio, take one which has the greatest intensity | ppm0 | J | ratio 
+Rule r4 | Find the doublet based on the ppm0 and J parameters , then also take the two peaks of greatest intensities located between the two peaks of the doublet | ppm0 | J | dJ
+Rule r5 | Find the doublet according to the parameters ppm0 and J but with the central value ppm0 located in the interval [ppm1, ppm2]. Take the doublet with the lower intensity | ppm0 | J | ppm1,ppm2
+Rule r6 | Find the doublet according to the parameters ppm0 and J but with the J value in the interval J +/- dJ. | ppm0 | J | dJ
+Rule r7 | Find a multiplet having N peaks (nbpeaks) separated by at most D Hz (dist) and at least 1 Hz. Peaks must be contiguous. | ppm1 | ppm2 | nbpeaks
+Rule r8 | Take the highest intensity peak in the selected area. Then if the some peaks are close to the first one in intensity (ratio<2) and in distance (dist Hz) then also take these peaks. | ppm1 | ppm2 | ratio
+Rule r9 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take all peaks in the selected ppm range (ppm1,ppm2) | ppm1 | ppm2 | pzone1,pzone2,p0
+Rule 10 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take the doublet corresponding to ppm0,J. | ppm0 | J | pzone1,pzone2,p0
+Rule 11 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take the highest peak in the selected ppm range (ppm1,ppm2) | ppm1 | ppm2 | pzone1,pzone2,p0
+
+<br>
+
 * Example of '_**quantif**_' section 
 
 ![image](https://github.com/user-attachments/assets/b64da210-11e0-4df3-ab6e-b42883886d37)
@@ -86,19 +104,3 @@ _TODO : Documentation of the section parameters_
 _TODO : Documentation of the section parameters_
 
 <br>
-
-### Pattern / Rules for Peak assignments
-
-Pattern/Rule | Description | P1 | P2 | P3 
---- | --- | --- | --- |---
-Rule r1 | Among the peaks having a S/N greater than 25 (default), take the nth peak (rank) in increasing ppm order, otherwise in decreasing ppm order | ppm1 | ppm2 | rank 
-Rule r2 | Among the peaks having a S/N greater than 25 (default), take the first peak which is distant at least Jmin Hz but not more than Jmax Hz from the first peak of the selected ppm interval. If Jmin is positive, consider the first peak from the smallest ppm, otherwise from the largest ppm. Jmax will have automatically the same sign that Jmin | ppm1 | ppm2 | Jmin,Jmax
-Rule r3 | Among doublets that have a ratio between intensities lower or equal to ratio, take one which has the greatest intensity | ppm0 | J | ratio 
-Rule r4 | Find the doublet based on the ppm0 and J parameters , then also take the two peaks of greatest intensities located between the two peaks of the doublet | ppm0 | J | dJ
-Rule r5 | Find the doublet according to the parameters ppm0 and J but with the central value ppm0 located in the interval [ppm1, ppm2]. Take the doublet with the lower intensity | ppm0 | J | ppm1,ppm2
-Rule r6 | Find the doublet according to the parameters ppm0 and J but with the J value in the interval J +/- dJ. | ppm0 | J | dJ
-Rule r7 | Find a multiplet having N peaks (nbpeaks) separated by at most D Hz (dist) and at least 1 Hz. Peaks must be contiguous. | ppm1 | ppm2 | nbpeaks
-Rule r8 | Take the highest intensity peak in the selected area. Then if the some peaks are close to the first one in intensity (ratio<2) and in distance (dist Hz) then also take these peaks. | ppm1 | ppm2 | ratio
-Rule r9 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take all peaks in the selected ppm range (ppm1,ppm2) | ppm1 | ppm2 | pzone1,pzone2,p0
-Rule 10 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take the doublet corresponding to ppm0,J. | ppm0 | J | pzone1,pzone2,p0
-Rule 11 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take the highest peak in the selected ppm range (ppm1,ppm2) | ppm1 | ppm2 | pzone1,pzone2,p0
