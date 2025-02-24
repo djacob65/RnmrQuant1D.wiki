@@ -8,7 +8,7 @@ Each profile defines the following processing sections :
    * '_**preprocess**_': the preprocessing step, namely the transformation of the FID into the frequency domain (ppm)
    * '_**fitting**_' The spectrum is divided into zones of interest, then each zone is deconvolved.
    * '_**quantif**_': In each of the deconvolved areas of interest, we search for compounds based on shape and location specifications defined by patterns or rules.
-   * _**compound**- : gives the molar mass (MW) for the targeted chemical compounds
+   * _**compound**_ : gives the molar mass (MW) for the targeted chemical compounds
 
 <br>
 
