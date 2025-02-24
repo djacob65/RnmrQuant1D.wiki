@@ -182,7 +182,8 @@ QC_tab <- rq1d$get_QC_estimation(QC, QS, 'noesy')
 rq1d$displayTable(QC_tab, nbdec=3)
 ```
 
-![image](https://github.com/user-attachments/assets/b70a13b5-bbe1-4d35-8c11-df9f3ddcb342)
+![image](https://github.com/user-attachments/assets/e7e2fa13-a128-4453-8a70-b68f4f96cdfa)
+![image](https://github.com/user-attachments/assets/67d54845-435c-4056-90b7-e13d4a9c354a)
 
 <br>
 
