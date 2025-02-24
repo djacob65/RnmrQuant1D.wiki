@@ -23,6 +23,8 @@ The preprocessing step consists in transforming the FID into the frequency domai
 
 ![image](https://github.com/user-attachments/assets/363ea096-c9c8-4205-bbc8-acbb2aa2bd62)
 
+_TODO : Documentation of the section parameters_
+
 <br>
 
 ### Peak Fitting 
@@ -49,6 +51,8 @@ The blue spectrum here completely overlaps the original orange spectrum. The res
 * Example of '_**fitting**_' section 
 
 ![image](https://github.com/user-attachments/assets/f9d04389-3959-4e17-b05d-0fa780d011f0)
+
+_TODO : Documentation of the section parameters_
 
 <br>
 
