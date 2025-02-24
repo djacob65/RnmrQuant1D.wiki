@@ -1,4 +1,4 @@
-The file called quantification profile is used to configure all the stages of spectrum processing, namely from preprocessing to identification, the integration of the targeted chemical compounds in the sample. This quantification profile is highly dependent on the following conditions :
+The file called quantification profile allows to configure all the steps of spectrum processing, namely from preprocessing to identification and integration, then to quantification of the targeted chemical compounds in the sample. This quantification profile is highly dependent on the following conditions :
 
    * Wine type (Red, White, …)
    * Sequence (ZGPR, NOESY)
