@@ -36,9 +36,17 @@ The model chosen for the peaks is a pseudo-voigt which is a mixture by summation
 
 <br>
 
+The areas of interest should be chosen as small as possible but ensuring that each end of the area corresponds to the baseline, i.e. does not intersect a peak. Indeed a baseline correction will be performed on this area considering that the ends belong to the baseline.
+
+* Example of deconvolved area of ​​interest.
+
 ![image](https://github.com/user-attachments/assets/7cc87312-706b-40f5-9f37-850b26156611)
 
+The blue spectrum here completely overlaps the original orange spectrum. The residual signal is in magenta pink.
+
 <br>
+
+* Example of '_**fitting**_' section 
 
 ![image](https://github.com/user-attachments/assets/f9d04389-3959-4e17-b05d-0fa780d011f0)
 
