@@ -27,10 +27,12 @@ The preprocessing step consists in transforming the FID into the frequency domai
 
 ### Peak Fitting 
 
+The peak fitting step consists of deconvolving areas of interest in order to obtain the model of each peak in the area. The figure below shows the type of model chosen as well as its parameters:
+
 ![image](https://github.com/user-attachments/assets/526062f6-8809-4640-8d71-0962850e85a5)
 ![image](https://github.com/user-attachments/assets/0dfd768b-1c98-44bf-9947-2baecd7edbc2)
 
-A.L. Stancik, E.B. Brauns / Vibrational Spectroscopy 47 (2008) doi:10.1016/j.vibspec.2008.02.009
+The model chosen for the peaks is a pseudo-voigt which is a mixture by summation of a Lorentzian and a Gausian. A parameter allows us to fix the proportion of Lorentzian and therefore by complement to 1, that of the Gausian. Furthermore, the peaks in certain areas impacted by the sequences involving one or more presaturations, may not be symmetrical. This is why a parameter was introduced into the model to take into account a possible asymmetry of the peaks (see Stancik et al).
 
 <br>
 
