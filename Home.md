@@ -32,7 +32,7 @@ The approach is based on
 <li><b>Spectra</b>: set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
 <li><b>QC-QS</b>: QC-QS: set of spectra concerning quality control (QC) and quantification standards (QS). Similarly, there may be several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
 <li><b>Metadata</b>: Files describing the spectral data, namely the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/Samples" target="_about">samples</a> and the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS" target="_about">QC-QS</a>. Both of these files are in TSV (tab separated values) format.</li>
-<li><b>Profiles</b>: File containing the parameters for deconvolution and quantification, zone by zone. This file will be called <a href="https://github.com/djacob65/RnmrQuant1D/wiki/quantification-profile" target="_about">"quantification profile"</a> hereinafter. It will be described in detail below.</li>
+<li><b>Profiles</b>: Files containing the parameters for deconvolution and quantification, zone by zone. These files will be called <a href="https://github.com/djacob65/RnmrQuant1D/wiki/quantification-profile" target="_about">"quantification profile"</a> hereinafter.</li>
 </ul>
 </td></tr></table>
 
