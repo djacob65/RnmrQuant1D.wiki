@@ -15,7 +15,7 @@ Each profile defines the following processing :
 
 The preprocessing step consists in transforming the FID into the frequency domain (ppm). This step is important because it must produce perfectly phased spectra and this automatically, thus freeing itself from operator biases.
 
-![image](https://github.com/user-attachments/assets/e8a74b2b-03b8-4cba-9d33-b8562cd29857)
+![image](https://github.com/user-attachments/assets/9b14d674-5542-4cdc-b303-52f9ceecb446)
 
 <br>
 
