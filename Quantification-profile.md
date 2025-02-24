@@ -71,7 +71,7 @@ To carry out this search, we first rely on the location of the targeted compound
 
 <br>
 
-* Pattern / Rules for Peak assignments
+* **Pattern / Rules for Peak assignments**
 
 Pattern/Rule | Description | P1 | P2 | P3 
 --- | --- | --- | --- |---
