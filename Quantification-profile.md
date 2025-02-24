@@ -58,11 +58,21 @@ _TODO : Documentation of the section parameters_
 
 ### Peak Quantification
 
+Once the area of ​​interest has been deconvoluted, it is possible to search the list of peaks in this area for the targeted chemical compound(s).
+
+* Example of area of ​​interest with targeted chemical compounds identified
+
 ![image](https://github.com/user-attachments/assets/8e9432fd-6cfe-44f1-a738-ca11c5b613c3)
 
 <br>
 
+To carry out this search, we first rely on the location of the targeted compound, then either on the shape (pattern) or on a rule allowing us to discriminate the peak(s) among others.
+
+* Example of '_**quantif**_' section 
+
 ![image](https://github.com/user-attachments/assets/b64da210-11e0-4df3-ab6e-b42883886d37)
+
+* Example of '_**compound**_' section 
 
 ![image](https://github.com/user-attachments/assets/5f4802ca-fa96-46b9-b1aa-a43b533c190a)
 
