@@ -362,6 +362,13 @@ rq1d$plot_spectra(4, 'fumaric acid', plotmodel=TRUE, plotTrueSpec=FALSE, plotzon
 <br>
 <hr>
 
+<br>
+References
+   * Guillaume Leleu et al. (2024) Development of a standardized method for metabolite analysis by NMR to assess wine authenticity, IVES Conference Series, OIV, [DOI:10.58233/IMGGSIME](https://doi.org/10.58233/IMGGSIME)
+
+<br>
+<hr>
+
 ![image](https://github.com/user-attachments/assets/688b053a-7609-4d90-93cf-9d86e72b5199)
 &nbsp;&nbsp;
 ![image](https://github.com/user-attachments/assets/e79e00af-0cae-4175-9c04-9a9c1199476a)
