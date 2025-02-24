@@ -7,7 +7,7 @@ The file called quantification profile allows us to configure all the steps of s
 Each profile defines the following processing sections :
    * '_**preprocess**_': the preprocessing step, namely the transformation of the FID into the frequency domain (ppm)
    * '_**fitting**_' The spectrum is divided into zones of interest, then each zone is deconvolved.
-   * '_**quantif**_': In each of the deconvolved areas of interest, we search for compounds based on shape and location specifications (patterns or rules).
+   * '_**quantif**_': In each of the deconvolved areas of interest, we search for compounds based on shape and location specifications defined by patterns or rules.
 
 <br>
 
