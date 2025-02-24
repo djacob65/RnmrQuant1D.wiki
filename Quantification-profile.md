@@ -68,11 +68,15 @@ Once the area of ​​interest has been deconvoluted, it is possible to search 
 
 To carry out this search, we first rely on the location of the targeted compound, then either on the shape (pattern) or on a rule allowing us to discriminate the peak(s) among others.
 
+<br>
+
 * Example of '_**quantif**_' section 
 
 ![image](https://github.com/user-attachments/assets/b64da210-11e0-4df3-ab6e-b42883886d37)
 
 _TODO : Documentation of the section parameters_
+
+<br>
 
 * Example of '_**compound**_' section 
 
