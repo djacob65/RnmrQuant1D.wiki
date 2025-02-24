@@ -72,9 +72,13 @@ To carry out this search, we first rely on the location of the targeted compound
 
 ![image](https://github.com/user-attachments/assets/b64da210-11e0-4df3-ab6e-b42883886d37)
 
+_TODO : Documentation of the section parameters_
+
 * Example of '_**compound**_' section 
 
 ![image](https://github.com/user-attachments/assets/5f4802ca-fa96-46b9-b1aa-a43b533c190a)
+
+_TODO : Documentation of the section parameters_
 
 <br>
 
