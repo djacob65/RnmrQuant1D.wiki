@@ -4,7 +4,7 @@ The file called quantification profile is used to configure all the stages of sp
    * Sequence (ZGPR, NOESY)
    * NMR Field (400MHz, 500MHz, …)
 
-* Each profile defines the following processing :
+Each profile defines the following processing :
    * the preprocessing step, namely the transformation of the FID into the frequency domain (ppm)
    * The spectrum is divided into zones of interest, then each zone is deconvolved.
    * In each of the deconvolved areas of interest, we search for compounds based on shape and location specifications (patterns or rules).
