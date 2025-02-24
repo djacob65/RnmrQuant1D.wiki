@@ -1,9 +1,11 @@
-* A specific profile depending on each of the following conditions
+The file called quantification profile is used to configure all the stages of spectrum processing, namely from preprocessing to identification, the integration of the targeted chemical compounds in the sample. This quantification profile is highly dependent on the following conditions :
+
    * Wine type (Red, White, …)
    * Sequence (ZGPR, NOESY)
    * NMR Field (400MHz, 500MHz, …)
 
 * Each profile defines the following processing :
+   * the preprocessing step, namely the transformation of the FID into the frequency domain (ppm)
    * The spectrum is divided into zones of interest, then each zone is deconvolved.
    * In each of the deconvolved areas of interest, we search for compounds based on shape and location specifications (patterns or rules).
 
