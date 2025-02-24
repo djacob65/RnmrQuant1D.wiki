@@ -23,6 +23,8 @@ K must in principle be identical for all spectra (samples, QC & QS)
 
 ![image](https://github.com/user-attachments/assets/0092807d-bb52-4dac-9d97-d13e0b3f7f86)
 
+_**Note**_: In the table below, the units of concentrations are in _**mg/l**_. But whatever the unit, care must be taken to ensure that there is consistency in all the data.
+
 <br>
 
 * References
