@@ -18,7 +18,7 @@ The preprocessing step consists in transforming the FID into the frequency domai
 
 ![image](https://github.com/user-attachments/assets/cf2f8efd-cc1a-4aa5-8bc8-865f09aabe22)
 
-In order to improve the 0th order phasing, the average value around zero (TMSP signal) must be as close as possible to zero ((1) parameter MVPZTSP). Similarly, the average value near zero over a fixed width ((2) DHZPZRANGE) must be as close as possible to zero.
+In order to improve the 0th order phasing, the average value around the TMSP signal (1) must be as close as possible to zero (parameter MVPZTSP). Similarly, the average value near zero (2) over a fixed width (parameter DHZPZRANGE) must be as close as possible to zero.
 
 
 <br>
