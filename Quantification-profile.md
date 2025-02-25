@@ -10,6 +10,8 @@ Each profile defines the following processing sections :
    * '_**quantif**_': In each of the deconvolved areas of interest, we search for compounds based on shape and location specifications defined by patterns or rules.
    * _**compound**_ : gives the molar mass (MW) for the targeted chemical compounds
 
+The file must be in TSV (Tab-Separated-Value) format. Lines starting with a # are ignored. Therefore, for ease of reading, each section has a line starting with a # to describe the columns.
+
 <br>
 
 ### Spectra preprocessing 
