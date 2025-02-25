@@ -51,7 +51,7 @@ The model chosen for the peaks is a pseudo-voigt which is a mixture by summation
 <img src="https://github.com/user-attachments/assets/aa6d01ef-0255-4963-a1fe-c03e049cd935"/>
 </td>
 <td>
-<b>Recognition of significant peaks<b>: based on the calculation of second derivatives
+<b>Recognition of significant peaks</b>: based on the calculation of second derivatives
 
 <br>
 
