@@ -51,6 +51,10 @@ The model chosen for the peaks is a pseudo-voigt which is a mixture by summation
 <img src="https://github.com/user-attachments/assets/aa6d01ef-0255-4963-a1fe-c03e049cd935"/>
 </td>
 <td>
+<b>Recognition of significant peaks<b>: based on the calculation of second derivatives
+
+<br>
+
 <b>Warning</b>: The chosen resonances (i.e. peaks) resulting from the deconvolution on which we will rely to identify and then quantify a targeted compound of interest must be free of complete superposition with another resonance not belonging to the spectral signature of the targeted compound.
 </td></tr></table>
 
