@@ -6,6 +6,8 @@ The file called quantification profile allows us to configure all the steps of s
    * Sequence (ZGPR, NOESY)
    * NMR Field (400MHz, 500MHz, …)
 
+To set the quantification profile, it will be necessary to identify the peaks relative to the targeted chemical compounds and then to determine the corresponding areas of interest to be deconvoluted. In particular, from the NMR spectra of samples, compound-specific signals must be identified such that they do not completely overlap with other signals.
+
 Each profile defines the following processing sections :
    * '_**preprocess**_': the preprocessing step, namely the transformation of the FID into the frequency domain (ppm)
    * '_**fitting**_' The spectrum is divided into zones of interest, then each zone is deconvolved.
