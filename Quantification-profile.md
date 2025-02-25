@@ -104,12 +104,12 @@ Pattern/Rule | Description | P1 | P2 | P3
 --- | --- | --- | --- |---
 b | Find 'nbpeaks' peaks in the ppm range ppm1,ppm2. nbpeaks=0 means all peaks.  | ppm1 | ppm2 | nbpeaks
 s | Find a singulet with the central value at ppm0 within the dppm tolerance,  at the specified rank | ppm0 | dppm | rank
-d | Find a doublet with the central value at ppm0 with a J value based on the specified criterion | ppm0 | J | criterion
-t | Find a triplet with the central value at ppm0 with a J value based on the specified criterion | ppm0 | J | criterion
-q | Find a quadruplet with the central value at ppm0 with a J value | ppm0 | J | 0
-m | Find a quintet with the central value at ppm0 with a J value | ppm0 | J | 0
-m2 | Find a septet with the central value at ppm0 with a J value | ppm0 | J | 0
-dd | Find a doublet of doublet with the central value at ppm0 with J1,J2 | ppm0 | J1,J2 | 0 
+d | Find a doublet with the central value at ppm0 and J as the coupling value based on the specified criterion | ppm0 | J | criterion
+t | Find a triplet with the central value at ppm0 and J as the coupling value based on the specified criterion | ppm0 | J | criterion
+q | Find a quadruplet with the central value at ppm0 and J as the coupling value | ppm0 | J | 0
+m | Find a quintet with the central value at ppm0 and J as the coupling value | ppm0 | J | 0
+m2 | Find a septet with the central value at ppm0 and J as the coupling value | ppm0 | J | 0
+dd | Find a doublet of doublet with the central value at ppm0 and J1,J2 as coupling values | ppm0 | J1,J2 | 0 
 Rule r1 | Among the peaks having a S/N greater than 25 (default), take the nth peak (rank) in increasing ppm order, otherwise in decreasing ppm order | ppm1 | ppm2 | rank 
 Rule r2 | Among the peaks having a S/N greater than 25 (default), take the first peak which is distant at least Jmin Hz but not more than Jmax Hz from the first peak of the selected ppm interval. If Jmin is positive, consider the first peak from the smallest ppm, otherwise from the largest ppm. Jmax will have automatically the same sign that Jmin | ppm1 | ppm2 | Jmin,Jmax
 Rule r3 | Among doublets that have a ratio between intensities lower or equal to ratio, take one which has the greatest intensity | ppm0 | J | ratio 
