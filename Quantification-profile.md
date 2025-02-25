@@ -68,7 +68,7 @@ The **areas of interest** should be chosen as small as possible but ensuring tha
 
 ![image](https://github.com/user-attachments/assets/7cc87312-706b-40f5-9f37-850b26156611)
 
-The blue spectrum here completely overlaps the original orange spectrum. The residual signal is in magenta pink.
+The model spectrum (blue) here completely overlaps the original spectrum (orange). The residual signal is in magenta pink.
 
 <br>
 
