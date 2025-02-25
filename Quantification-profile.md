@@ -62,7 +62,7 @@ The peak fitting is preceded by a **Peak picking** based on the second derivate 
 
 <br>
 
-The areas of interest should be chosen as small as possible but ensuring that each end of the area corresponds to the baseline, i.e. does not intersect a peak. Indeed a baseline correction will be performed on this area considering that the ends belong to the baseline.
+The **areas of interest** should be chosen as small as possible but ensuring that each end of the area corresponds to the baseline, i.e. does not intersect a peak. Indeed a baseline correction will be performed on this area considering that the ends belong to the baseline.
 
 * Example of deconvolved area of ​​interest.
 
