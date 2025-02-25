@@ -35,6 +35,20 @@ _TODO : Documentation of the section parameters_
 
 ### Peak Fitting 
 
+<table style="border: none;"><tr><td width="300px">
+<p align="center">
+<img src="https://github.com/user-attachments/assets/aa6d01ef-0255-4963-a1fe-c03e049cd935"/>
+</td>
+<td>The chosen approach : decomposing the complex mixing spectrum as a sum of resonances (Pseudo-Voigt signals)
+<ul>
+<li>i.e that each resonance resulting from the deconvolution corresponds exactly to that belonging to one of the spectra of compounds included in the mixture. 
+</li>
+<li>This is true for some areas corresponding to compounds of interest where one or more resonances (patterns) can be completely deconvolved among resonances not belonging to the target compound, i.e. these resonances are free of any contamination
+</li>
+</ul>
+</td></tr></table>
+
+
 The peak fitting step consists of deconvolving areas of interest in order to obtain the model of each peak in the area. The figure below shows the type of model chosen as well as its parameters:
 
 ![image](https://github.com/user-attachments/assets/526062f6-8809-4640-8d71-0962850e85a5)
