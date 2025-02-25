@@ -76,6 +76,8 @@ To carry out this search, we first rely on the location of the targeted compound
 
 * **Pattern / Rules for Peak assignments**
 
+The table below describes the patterns and rules, specifying the parameters P1, P2 and P3 for each. Some parameters can have multiple values ​​separated by commas.
+
 Pattern/Rule | Description | P1 | P2 | P3 
 --- | --- | --- | --- |---
 b | Find 'nbpeaks' peaks in the ppm range ppm1,ppm2 | ppm1 | ppm2 | nbpeaks
