@@ -44,7 +44,7 @@ The model chosen for the peaks is a pseudo-voigt which is a mixture by summation
 
 <br>
 
-* The peak fitting is preceded by a **Peak picking** based on the second derivate methode (Carlos Cobas, Felipe Seoane and Stanislav Sýkora (2008) [doi:10.3247/sl2nmr08.011](http://doi.org/10.3247/sl2nmr08.011)
+The peak fitting is preceded by a **Peak picking** based on the second derivate methode (Carlos Cobas, Felipe Seoane and Stanislav Sýkora (2008) [doi:10.3247/sl2nmr08.011](http://doi.org/10.3247/sl2nmr08.011)
 
 <table style="border: none;"><tr><td width="300px">
 <p align="center">
