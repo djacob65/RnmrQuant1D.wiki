@@ -42,7 +42,7 @@ The peak fitting step consists of deconvolving areas of interest in order to obt
 
 The model chosen for the peaks is a pseudo-voigt which is a mixture by summation of a Lorentzian and a Gausian. A parameter allows us to fix the proportion of Lorentzian and therefore by complement to 1, that of the Gausian. Furthermore, the peaks in certain areas impacted by the sequences involving one or more presaturations, may not be symmetrical. This is why a parameter was introduced into the model to take into account a possible asymmetry of the peaks (A.L. Stancik, E.B. Brauns (2008) Vibrational Spectroscopy [doi:10.1016/j.vibspec.2008.02.009](https://doi.org/10.1016/j.vibspec.2008.02.009)
 
-<br><br>
+<br>
 
 * The peak fitting is preceded by a **Peak picking** based on the second derivate methode (Carlos Cobas, Felipe Seoane and Stanislav Sýkora (2008) [doi:10.3247/sl2nmr08.011](http://doi.org/10.3247/sl2nmr08.011)
 
@@ -51,11 +51,13 @@ The model chosen for the peaks is a pseudo-voigt which is a mixture by summation
 <img src="https://github.com/user-attachments/assets/aa6d01ef-0255-4963-a1fe-c03e049cd935"/>
 </td>
 <td>
+
 <b>Recognition of significant peaks</b>: based on the calculation of second derivatives
 
-<br>
+<br><br>
 
 <b>Warning</b>: The chosen resonances (i.e. peaks) resulting from the deconvolution on which we will rely to identify and then quantify a targeted compound of interest must be free of complete superposition with another resonance not belonging to the spectral signature of the targeted compound.
+
 </td></tr></table>
 
 <br>
