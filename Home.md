@@ -1,6 +1,8 @@
 # RnmrQuant1D
 
-* **Package dedicated to quantification from 1D NMR spectra, including peak fitting and calibration using standard spectra.**
+**Package dedicated to quantification from 1D NMR spectra, including peak fitting and calibration using standard spectra.**
+
+This package was developed as part of an [ANR project on wine authenticity](https://anr.fr/Project-ANR-21-CE21-0014). However, it is generic enough to be used on other biological and/or food matrices. This involves the implementation of an analytical protocol allowing quantification from an external standard (see references).
 
 For installation see [Installation](https://github.com/djacob65/RnmrQuant1D/wiki/Installation)
 
