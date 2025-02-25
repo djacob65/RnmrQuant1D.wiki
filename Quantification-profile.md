@@ -54,7 +54,7 @@ The model chosen for the peaks is a pseudo-voigt which is a mixture by summation
 <ul>
 <li>i.e that each resonance resulting from the deconvolution corresponds exactly to that belonging to one of the spectra of compounds included in the mixture. 
 </li>
-<li><br>Warning</b>: This is true for some areas corresponding to compounds of interest where one or more resonances (patterns) can be completely deconvolved among resonances not belonging to the target compound, i.e. these resonances are free of any contamination
+<li><b>Warning</b>: This is true for some areas corresponding to compounds of interest where one or more resonances (patterns) can be completely deconvolved among resonances not belonging to the target compound, i.e. these resonances are free of any contamination
 </li>
 </ul>
 </td></tr></table>
