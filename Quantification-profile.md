@@ -16,7 +16,10 @@ Each profile defines the following processing sections :
 
 The preprocessing step consists in transforming the FID into the frequency domain (ppm). This step is important because it must produce perfectly phased spectra and this automatically, thus freeing itself from operator biases.
 
-![image](https://github.com/user-attachments/assets/9b14d674-5542-4cdc-b303-52f9ceecb446)
+![image](https://github.com/user-attachments/assets/cf2f8efd-cc1a-4aa5-8bc8-865f09aabe22)
+
+In order to improve the 0th order phasing, the average value around zero (TMSP signal) must be as close as possible to zero (parameter MVPZTSP). Similarly, the average value near zero over a fixed width (DHZPZRANGE) must be as close as possible to zero.
+
 
 <br>
 
