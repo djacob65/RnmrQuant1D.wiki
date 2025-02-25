@@ -25,7 +25,7 @@ K must in principle be identical for all spectra (samples, QC & QS)
 
 _**Note 1**_: In the table below, the units of concentrations are in _**mg/l**_. But whatever the unit, care must be taken to ensure that there is consistency in all the data.
 
-_**Note 2**_: The orange dotted boxes concern the compounds used to calibrate the zero on the ppm scale (here TMSP). These lines are purely optional and are not taken into account in the calculation of the PULCON factors.
+_**Note 2**_: The orange dotted boxes concern the compounds used to calibrate the zero on the ppm scale (here TMSP, but TSP or DSS are also possible). These lines are purely optional and are not taken into account in the calculation of the PULCON factors.
 
 <br>
 
