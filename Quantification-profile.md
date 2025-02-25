@@ -50,6 +50,7 @@ _TODO : Documentation of the section parameters_
 </ul>
 </td></tr></table>
 
+<br>
 
 The peak fitting step consists of deconvolving areas of interest in order to obtain the model of each peak in the area. The figure below shows the type of model chosen as well as its parameters:
 
