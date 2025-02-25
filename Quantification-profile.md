@@ -35,6 +35,8 @@ _TODO : Documentation of the section parameters_
 
 ### Peak Fitting 
 
+* _**Peak picking**_ : based on the second derivate methode (Carlos Cobas, Felipe Seoane and Stanislav Sýkora (2008) [doi:10.3247/sl2nmr08.011](http://doi.org/10.3247/sl2nmr08.011)
+
 <table style="border: none;"><tr><td width="300px">
 <p align="center">
 <img src="https://github.com/user-attachments/assets/aa6d01ef-0255-4963-a1fe-c03e049cd935"/>
