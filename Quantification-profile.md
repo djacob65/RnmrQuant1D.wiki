@@ -102,7 +102,7 @@ The table below describes the _patterns_ and _rules_, specifying the parameters 
 
 Pattern/Rule | Description | P1 | P2 | P3 
 --- | --- | --- | --- |---
-<centre>b</center> | Find 'nbpeaks' peaks in the ppm range ppm1,ppm2. nbpeaks=0 means all peaks.  | ppm1 | ppm2 | nbpeaks
+b | Find 'nbpeaks' peaks in the ppm range ppm1,ppm2. nbpeaks=0 means all peaks.  | ppm1 | ppm2 | nbpeaks
 s | Find a singulet with the central value at ppm0 within the dppm tolerance,  at the specified rank | ppm0 | dppm | rank
 d | Find a doublet with the central value at ppm0 with a J value based on the specified criterion | ppm0 | J | criterion
 t | Find a triplet with the central value at ppm0 with a J value based on the specified criterion | ppm0 | J | criterion
