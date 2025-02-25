@@ -76,7 +76,7 @@ The model spectrum (blue) here completely overlaps the original spectrum (orange
 
 * Example of '_**fitting**_' section 
 
-![image](https://github.com/user-attachments/assets/f9d04389-3959-4e17-b05d-0fa780d011f0)
+![image](https://github.com/user-attachments/assets/1f3c840c-02c0-4618-b3c8-dc4c481a0743)
 
 _TODO : Documentation of the section parameters_
 
