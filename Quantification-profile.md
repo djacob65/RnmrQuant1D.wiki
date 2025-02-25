@@ -41,7 +41,7 @@ _TODO : Documentation of the section parameters_
 <p align="center">
 <img src="https://github.com/user-attachments/assets/aa6d01ef-0255-4963-a1fe-c03e049cd935"/>
 </td>
-<td>_**The chosen approach**_ : decomposing the complex mixing spectrum as a sum of resonances (Pseudo-Voigt signals)
+<td><b>The chosen approach</b> : decomposing the complex mixing spectrum as a sum of resonances (Pseudo-Voigt signals)
 <ul>
 <li>i.e that each resonance resulting from the deconvolution corresponds exactly to that belonging to one of the spectra of compounds included in the mixture. 
 </li>
