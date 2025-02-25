@@ -95,7 +95,7 @@ To carry out this search, we first rely on the location of the targeted compound
 
 * **Pattern / Rules for Peak assignments**
 
-The table below describes the patterns and rules, specifying the parameters P1, P2 and P3 for each. Some parameters can have multiple values ​​separated by commas.
+The table below describes the _patterns_ and _rules_, specifying the parameters _P1_, _P2_ and _P3_ for each. Some parameters can have multiple values ​​separated by commas.
 
 Pattern/Rule | Description | P1 | P2 | P3 
 --- | --- | --- | --- |---
