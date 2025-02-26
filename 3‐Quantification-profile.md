@@ -59,7 +59,7 @@ The peak fitting is preceded by a **Peak picking** based on the second derivate 
 <b>Recognition of significant peaks</b>: based on the calculation of second derivatives
 <ul>
 <li><b>Hypothesis</b>: Each resonance resulting from the deconvolution corresponds exactly to the partial or total signature of one of the compounds included in the mixture.</li>
-<li><b>Warning</b>: We know that this is not entirely true. There are many peaks that are either too small at the feet of the large ones, or too superimposed with others, or even both, that the deconvolution is ineffective in discriminating them. Also it is why the chosen resonances (i.e. peaks) resulting from the deconvolution on which we will rely to identify and then quantify a targeted compound of interest should be free of complete superposition with another resonance not belonging to the spectral signature of the targeted compound.</li>
+<li><b>Warning</b>: We know that this is not entirely true. There are many peaks that are either too small at the feet of the large ones, or too overlapped with others, or both, that deconvolution is ineffective in discriminating. This is also why the chosen resonances (i.e. the peaks) resulting from deconvolution on which we will rely to identify and then quantify a targeted compound of interest must not be completely overlapped with another resonance that does not belong to the spectral signature of the targeted compound, nor too small at the foot of a large one to be able to be accurately deconvoluted. Similarly, they must respect an intensity level compatible with their quantification (LOQ).</li>
 </ul>
 </td></tr></table>
 
