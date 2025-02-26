@@ -41,6 +41,7 @@ fdils <- fdils[fdils[,1] %in% samples[,1], ]
 samples <- cbind(samples, simplify2array(lapply(samples[,1], function(s){fdils[which(fdils[,1]==s),2][1]})))
 colnames(samples)[ncol(samples)] <- 'F_dilution'
 rownames(samples) <- 1:nrow(samples)
+samples
 ```
 
 ![image](https://github.com/user-attachments/assets/4b75c5bb-9e7c-4daf-8c24-f1c86a1aaa3b)
