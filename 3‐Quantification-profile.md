@@ -41,8 +41,7 @@ _TODO : Documentation of the section parameters_
 
 The peak fitting step consists of deconvolving areas of interest in order to obtain the model of each peak in the area. The figure below shows the type of model chosen as well as its parameters:
 
-![image](https://github.com/user-attachments/assets/526062f6-8809-4640-8d71-0962850e85a5)
-![image](https://github.com/user-attachments/assets/0dfd768b-1c98-44bf-9947-2baecd7edbc2)
+![image](https://github.com/user-attachments/assets/0b5863f6-1bfd-42b6-a3ee-7f470074d144)
 
 The model chosen for the peaks is a pseudo-voigt which is a mixture by summation of a Lorentzian and a Gausian. A parameter allows us to fix the proportion of Lorentzian and therefore by complement to 1, that of the Gausian. Furthermore, the peaks in certain areas impacted by the sequences involving one or more presaturations, may not be symmetrical. This is why a parameter was introduced into the model to take into account a possible asymmetry of the peaks (A.L. Stancik, E.B. Brauns (2008) Vibrational Spectroscopy [doi:10.1016/j.vibspec.2008.02.009](https://doi.org/10.1016/j.vibspec.2008.02.009)).
 
@@ -60,6 +59,15 @@ The peak fitting is preceded by a **Peak picking** based on the second derivate 
 The decomposition of the spectrum into a sum of model signals (e.g. pseudo-voigt) involves the recognition of the number and position of peaks. This process is achieved using a fast algorithm based on knowledge of the first and second derivatives of the data and on a limited local adjustment.
 </td></tr></table>
 </center>
+
+<br>
+
+The peak fitting is also preceded by a **baseline correction** (qbl in the fitting parameters)
+
+* Example of a baseline correction applied on an area of ​​interest (indicated by the double arrow in blue)
+
+![image](https://github.com/user-attachments/assets/b06ab494-a08d-4d9c-8bd3-5bc04323a211)
+![image](https://github.com/user-attachments/assets/2b22519a-b2be-4468-b762-432e07763ba4)
 
 <br>
 
