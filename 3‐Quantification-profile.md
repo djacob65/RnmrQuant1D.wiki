@@ -66,7 +66,7 @@ The peak fitting is also preceded by a **baseline correction** (qbl in the fitti
 
 * Example of a baseline correction applied on the chosen area of ​​interest (indicated by the double arrow in blue) - Each color represents 3 repetitions of dosed additions. 
 
-![image](https://github.com/user-attachments/assets/a901ed76-bbae-48d0-b3c8-0108f72009a9)
+![image](https://github.com/user-attachments/assets/a534f641-b38f-41e1-b402-12912fb941f2)
 
 <br>
 
@@ -76,7 +76,7 @@ The **areas of interest** should be chosen as small as possible but ensuring tha
 
 ![image](https://github.com/user-attachments/assets/7cc87312-706b-40f5-9f37-850b26156611)
 
-The model spectrum (blue) here completely overlaps the original spectrum (orange). The residual signal is in magenta pink.
+The model spectrum (blue) here completely overlaps the original spectrum (orange). The residual signal is in pink.
 
 <br>
 
@@ -92,9 +92,9 @@ _TODO : Documentation of the section parameters_
 
 Once the area of ​​interest has been deconvoluted, it is possible to search the list of peaks in this area for the targeted chemical compound(s).
 
-It would be tempting to hypothesize that each resonance resulting from the deconvolution corresponds exactly to the partial or total signature of one of the compounds included in the mixture. But we know that this is not entirely true. Indeed there are many peaks that are either too small at the feet of the large ones, or too overlapped with others, or both, that deconvolution is ineffective in discriminating. 
+<b>Warning</b>: It would be tempting to hypothesize that each resonance resulting from the deconvolution corresponds exactly to the partial or total signature of one of the compounds included in the mixture. But we know that this is not entirely true. Indeed there are many peaks that are either too small at the feet of the large ones, or too overlapped with others, or both, that deconvolution is ineffective in discriminating. 
 
-This is also why the chosen resonances (i.e. the peaks) resulting from deconvolution on which we will rely to identify and then quantify a targeted compound of interest must not be completely overlapped with another resonance that does not belong to the spectral signature of the targeted compound, nor too small at the foot of a large one to be able to be accurately deconvoluted. Similarly, they must respect an intensity level compatible with their quantification (LOQ).
+<b>Advice</b>: This is also why the chosen resonances (i.e. the peaks) resulting from deconvolution on which we will rely to identify and then quantify a targeted compound of interest must not be completely overlapped with another resonance that does not belong to the spectral signature of the targeted compound, nor too small at the foot of a large one to be able to be accurately deconvoluted. Similarly, they must respect an intensity level compatible with their quantification (LOQ).
 
 * Example of area of ​​interest with targeted chemical compounds identified
 
