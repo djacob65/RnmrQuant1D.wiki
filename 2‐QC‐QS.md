@@ -10,6 +10,8 @@ K must in principle be identical for all spectra (samples, QC & QS)
 ![image](https://github.com/user-attachments/assets/5c40e9eb-f320-4846-8bf5-953420ca83bb)
 
 <br>
+[QS.txt](https://github.com/user-attachments/files/18979291/QS.txt)
+
 
 * Example of a Quality Control spectrum
 
