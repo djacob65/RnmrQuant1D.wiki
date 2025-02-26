@@ -175,7 +175,7 @@ $CV       <NA>
 
 <br>
 
-* Compliant with the international standard [ISO 17025](https://en.wikipedia.org/wiki/ISO/IEC_17025) which demands the check and confirmation of a standard-based quantification by an independently prepared control solution, we now check that the QC concentration can actually be estimated with a good precision.
+* Compliant with the international standard [ISO 17025](https://en.wikipedia.org/wiki/ISO/IEC_17025) which demands the check and confirmation of a standard-based quantification by an independently prepared control solution, we now c**heck that the QC concentration can actually be estimated with a good precision**.
 
 ```r
 QC_tab <- rq1d$get_QC_estimation(QC, QS, 'noesy')
@@ -187,7 +187,7 @@ rq1d$displayTable(QC_tab, nbdec=3)
 
 <br>
 
-* We can plot the regression result for the QC concentration estimation
+* We can **plot the regression result** for the QC concentration estimation
 
 ```r
 fig <- rq1d$plot_QC_estimation(QC_tab, 'noesy')
@@ -201,7 +201,7 @@ rq1d$displayWidget(fig, width='auto')
 
 ### NMR Quantification
 
-* Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to calculate the PULCON factor.
+* Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to **calculate the PULCON factor**.
 
 ```r
 # Compute the calibration factor based on the standards for Quantification (QS)
@@ -215,7 +215,7 @@ elapsed time = 2.95
 
 <br>
 
-* Then we can proceed to calculate all or part of the analyte concentration in the samples relying on the [quantification profile](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantification-profile).
+* Then we can proceed to **calculate all or part of the targeted compound concentration** in the samples relying on the [quantification profile](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantification-profile).
 
 ```r
 # Compute the quantification for each sample
@@ -242,7 +242,7 @@ Do quantification ...
 ```
 <br>
 
-* We now save all results into a workbook (XLSX file) and also the whole context of the RnmrQuant1D instance into a RData file.
+* We now **save all results into a workbook** (XLSX file) and also the whole context of the RnmrQuant1D instance into a RData file.
 
 ```r
 # Save all results as a Workbook file (XLSX format)
@@ -259,14 +259,14 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 <br>
 
-* Logs files and RData are stored under the TMPDIR (/tmp) as shown below:
+* **Logs files and RData** are stored under the TMPDIR (/tmp) as shown below:
 
 ![image](https://github.com/user-attachments/assets/664514e1-2da7-4c49-b7ad-4458d9ece553)
 ![image](https://github.com/user-attachments/assets/24ad8be4-85ae-45f3-b9b7-b7000c387224)
 
 <br>
 
-* Results file in XLSX format generated automatically with several tabs
+* **Results file in XLSX format** generated automatically with several tabs
 
 ![image](https://github.com/user-attachments/assets/dfd96bb4-df60-4aef-9d8a-8985f9a7ef27)
 
@@ -280,7 +280,7 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 <br>
 
-* We can also check the deconvolution quality of a particular zone
+* We can also **check the deconvolution quality** of a particular zone
    * R2 is R-square value of the fit
    * Int. Diff % is the integration difference in percent between the sample spectrum and the model spectrum for the same zone.  
 
@@ -326,14 +326,16 @@ compound list = acetoin, choline, fumaric acid, maleic acid
 
 <br>
 
-* We must first retrieve into memory all the spectral data stored on disk (see above).
+* We must first **retrieve into memory all the spectral data** stored on disk (see above).
 
 ```r
 # Get all spectra data into memory
 rq1d$get_spectra_data()
 ```
 
-* Visualization of the compound 'actoin' for spectrum 3
+<br>
+
+* Visualization of the **compound 'actoin' for spectrum 3**
 
 ```r
 # Display the  fit zone corresponding to the compound 'acetoin' for the spectrum 3
@@ -347,7 +349,7 @@ rq1d$plot_spectra(3, 'acetoin', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FA
 
 <br>
 
-* Visualization of the compound 'fumaric acid' for spectrum 4
+* Visualization of the **compound 'fumaric acid' for spectrum 4**
 
 ```r
 # Display the  fit zone corresponding to the compound 'fumaric acid' for the spectrum 4
