@@ -21,11 +21,10 @@ K must in principle be identical for all spectra (samples, QC & QS)
 
 * The calibration table should contain exactly 7 columns, namely '_**Type**_', '_**Compound**_', '_**MW**_', '_**NH**_', '_**MC**_', '_**PPM1**_' and '_**PPM2**_'.  The '_**Type**_' column indicates whether it concerns a quality control (QC) or a quantification standard (QS). '_**Compound**_' is the compound name. '_**MW**_', '_**NH**_' and '_**MC**_' are involved in the PULCON factor equation and therefore correspond to the indications given above. '_**PPM1**_' and '_**PPM2**_' is the corresponding range on the spectrum for deconvolution.
 
-![image](https://github.com/user-attachments/assets/0092807d-bb52-4dac-9d97-d13e0b3f7f86)
+![image](https://github.com/user-attachments/assets/a05ccb3b-8639-41f8-be24-cbb9c8397109)
 
-_**Note 1**_: In the table below, the units of concentrations are in _**mg/l**_. But whatever the unit, care must be taken to ensure that there is consistency in all the data.
+_**Note**_: In the table below, the units of concentrations are in _**mg/l**_. But whatever the unit, care must be taken to ensure that there is consistency in all the data.
 
-_**Note 2**_: The orange dotted boxes concern the compounds used to calibrate the zero on the ppm scale (here TMSP, but TSP or DSS are also possible). These lines are purely optional and are not taken into account in the calculation of the PULCON factors.
 
 <br>
 
