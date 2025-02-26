@@ -54,7 +54,7 @@ The approach is based on
 
 ### Initialization
 
-* From the data organization shown above, we can initialize a whole set of variables each corresponding to either a directory, a file name, or a context information. It is also necessary to read the metadata files ([samples](https://github.com/djacob65/RnmrQuant1D/wiki/1%E2%80%90Samples) and [QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/2%E2%80%90QC%E2%80%90QS)) and the quantification profile.
+* From the data organization shown above, we can initialize a whole set of variables each corresponding to either a directory, a file name, or a context information. It is also necessary to read the metadata files ([samples](https://github.com/djacob65/RnmrQuant1D/wiki/1%E2%80%90Samples) and [QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/2%E2%80%90QC%E2%80%90QS)) and the [quantification profile](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantification-profile).
 
 ```r
 # Path
