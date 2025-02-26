@@ -1,8 +1,9 @@
 ### Samples file (samples)
 
-* The samples table allow us to make the correspondence between samples and spectra. It must have at least 3 columns namely : '_**Spectrum**_' (the name of sample spectrum), '_**Samplecode**_' (the name of the repetition; if there's no repetition, it can be the as the spectrum name) and '_**F_dilution**_' (the dilution factor of the corresponding sample). One can have additionnal columns but they are not taken into account. Below, an example of a such samples table :
+* The samples table allow us to make the correspondence between samples and spectra. It must have **_at least 4 columns_** namely : '_**Spectrum**_' (the name of sample spectrum), '_**Samplecode**_' (the name of the repetition; if there's no repetition, it can be the spectrum name), '_**EXPNO**_' (the experience number) and '_**F_dilution**_' (the dilution factor of the corresponding sample). One can have additionnal columns but they are not taken into account. Below, an example of a such samples table :
 
-![image](https://github.com/user-attachments/assets/592e3c95-ecd8-4b6b-aefc-4ed6e3da47eb)
+![image](https://github.com/user-attachments/assets/d8a5d16d-124f-4b8f-bc28-8ef831437313)
+
 
 #### Method  to generate the sample table
 
