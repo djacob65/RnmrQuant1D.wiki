@@ -6,7 +6,7 @@ The file called quantification profile allows us to configure all the steps of s
    * Sequence (ZGPR, NOESY)
    * NMR Field (400MHz, 500MHz, …)
 
-To set the quantification profile, it will be necessary to identify the peaks relative to the targeted chemical compounds and then to determine the corresponding areas of interest to be deconvoluted. In particular, from the NMR spectra of samples, compound-specific signals must be identified such that they do not completely overlap with other signals.
+To set the quantification profile, it will be necessary to identify the peaks relative to the targeted chemical compounds and then to determine the corresponding areas of interest to be deconvoluted. In particular, from the NMR spectra of samples, compound-specific signals must be identified such that they do not completely overlap with other signals (see Peak quantification)
 
 Each profile defines the following processing sections :
    * '_**preprocess**_': the preprocessing step, namely the transformation of the FID into the frequency domain (ppm)
@@ -48,20 +48,18 @@ The model chosen for the peaks is a pseudo-voigt which is a mixture by summation
 
 <br>
 
-The peak fitting is preceded by a **Peak picking** based on the second derivate methode (Carlos Cobas, Felipe Seoane and Stanislav Sýkora (2008) [doi:10.3247/sl2nmr08.011](http://doi.org/10.3247/sl2nmr08.011)).
+The peak fitting is preceded by a **Peak picking** based on the second derivate methode.
 
+<center>
 <table style="border: none;"><tr><td width="300px">
 <p align="center">
 <img src="https://github.com/user-attachments/assets/aa6d01ef-0255-4963-a1fe-c03e049cd935"/>
+</p>
 </td>
-<td>
-
-<b>Recognition of significant peaks</b>: based on the calculation of second derivatives
-<ul>
-<li><b>Hypothesis</b>: Each resonance resulting from the deconvolution corresponds exactly to the partial or total signature of one of the compounds included in the mixture.</li>
-<li><b>Warning</b>: We know that this is not entirely true. There are many peaks that are either too small at the feet of the large ones, or too overlapped with others, or both, that deconvolution is ineffective in discriminating. This is also why the chosen resonances (i.e. the peaks) resulting from deconvolution on which we will rely to identify and then quantify a targeted compound of interest must not be completely overlapped with another resonance that does not belong to the spectral signature of the targeted compound, nor too small at the foot of a large one to be able to be accurately deconvoluted. Similarly, they must respect an intensity level compatible with their quantification (LOQ).</li>
-</ul>
+<td width="300px">
+The decomposition of the spectrum into a sum of model signals (e.g. pseudo-voigt) involves the recognition of the number and position of peaks. This process is achieved using a fast algorithm based on knowledge of the first and second derivatives of the data and on a limited local adjustment.
 </td></tr></table>
+</center>
 
 <br>
 
@@ -86,6 +84,10 @@ _TODO : Documentation of the section parameters_
 ### Peak Quantification
 
 Once the area of ​​interest has been deconvoluted, it is possible to search the list of peaks in this area for the targeted chemical compound(s).
+
+It would be tempting to hypothesize that each resonance resulting from the deconvolution corresponds exactly to the partial or total signature of one of the compounds included in the mixture. But we know that this is not entirely true. Indeed there are many peaks that are either too small at the feet of the large ones, or too overlapped with others, or both, that deconvolution is ineffective in discriminating. 
+
+This is also why the chosen resonances (i.e. the peaks) resulting from deconvolution on which we will rely to identify and then quantify a targeted compound of interest must not be completely overlapped with another resonance that does not belong to the spectral signature of the targeted compound, nor too small at the foot of a large one to be able to be accurately deconvoluted. Similarly, they must respect an intensity level compatible with their quantification (LOQ).
 
 * Example of area of ​​interest with targeted chemical compounds identified
 
