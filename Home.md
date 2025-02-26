@@ -215,7 +215,7 @@ elapsed time = 2.95
 
 <br>
 
-* Then we can proceed to calculate all or part of the analyte concentration in the samples :
+* Then we can proceed to calculate all or part of the analyte concentration in the samples relying on the [quantification profile](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantification-profile).
 
 ```r
 # Compute the quantification for each sample
