@@ -268,8 +268,7 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 * **Results file in XLSX format** generated automatically with several tabs
 
-![image](https://github.com/user-attachments/assets/2c3375e7-3ee4-4bd4-a5d8-2e94c28207ce)
-
+![image](https://github.com/user-attachments/assets/e7ae6844-62bc-4b91-98c8-904223ebfbb8)
 
 1. The table of samples with several information including the width at half-height of the TMSP
 2. The table of integrations Samples X Compounds 
