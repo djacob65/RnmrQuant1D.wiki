@@ -20,7 +20,7 @@ The file must be in TSV (Tab-Separated-Value) format. Lines starting with a # ar
 
 ### Spectra preprocessing 
 
-The preprocessing step consists in transforming the FID into the frequency domain (ppm). This step is important because it must produce perfectly phased spectra and this automatically, thus freeing itself from operator biases.
+The **preprocessing** step consists in transforming the FID into the frequency domain (ppm). This step is important because it must produce perfectly phased spectra and this automatically, thus freeing itself from operator biases.
 
 ![image](https://github.com/user-attachments/assets/cf2f8efd-cc1a-4aa5-8bc8-865f09aabe22)
 
@@ -39,7 +39,7 @@ _TODO : Documentation of the section parameters_
 
 ### Peak Fitting 
 
-The peak fitting step consists of deconvolving areas of interest in order to obtain the model of each peak in the area. The figure below shows the type of model chosen as well as its parameters:
+The **peak fitting** step consists of deconvolving areas of interest in order to obtain the model of each peak in the area. The figure below shows the type of model chosen as well as its parameters:
 
 ![image](https://github.com/user-attachments/assets/0b5863f6-1bfd-42b6-a3ee-7f470074d144)
 
@@ -64,10 +64,9 @@ The decomposition of the spectrum into a sum of model signals (e.g. pseudo-voigt
 
 The peak fitting is also preceded by a **baseline correction** (qbl in the fitting parameters)
 
-* Example of a baseline correction applied on an area of ​​interest (indicated by the double arrow in blue)
+* Example of a baseline correction applied on the chosen area of ​​interest (indicated by the double arrow in blue) - Each color represents 3 repetitions of dosed additions. 
 
-![image](https://github.com/user-attachments/assets/b06ab494-a08d-4d9c-8bd3-5bc04323a211)
-![image](https://github.com/user-attachments/assets/2b22519a-b2be-4468-b762-432e07763ba4)
+![image](https://github.com/user-attachments/assets/a901ed76-bbae-48d0-b3c8-0108f72009a9)
 
 <br>
 
