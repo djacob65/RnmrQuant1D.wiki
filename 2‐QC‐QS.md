@@ -27,6 +27,7 @@ _**Note**_: In the table below, the units of concentrations are in _**mg/l**_. B
 
 
 <br>
+<hr>
 
 * References
     * Mak JYW. Determination of Sample Concentrations by PULCON NMR Spectroscopy. Aust J Chem. 2022;75(2):160-164. [doi:10.1071/ch21149](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/)
