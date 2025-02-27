@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/cddded3a-6e14-4e3d-a72a-c8877b609633)
+![image](https://github.com/user-attachments/assets/7d63db13-80d1-4a22-9a3c-7da00aaa5345)
 
 **Package dedicated to quantification from 1D NMR spectra, including peak fitting and calibration using standard spectra.**
 
