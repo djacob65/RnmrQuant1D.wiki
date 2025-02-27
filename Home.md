@@ -1,4 +1,4 @@
-# RnmrQuant1D
+![image](https://github.com/user-attachments/assets/cddded3a-6e14-4e3d-a72a-c8877b609633)
 
 **Package dedicated to quantification from 1D NMR spectra, including peak fitting and calibration using standard spectra.**
 
