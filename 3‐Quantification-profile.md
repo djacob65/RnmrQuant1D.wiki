@@ -126,7 +126,7 @@ Rule r3 | Among doublets that have a ratio between intensities lower or equal to
 Rule r4 | Find the doublet based on the ppm0 and J parameters , then also take the two peaks of greatest intensities located between the two peaks of the doublet | ppm0 | J | dJ
 Rule r5 | Find the doublet according to the parameters ppm0 and J but with the central value ppm0 located in the interval [ppm1, ppm2]. Take the doublet with the lower intensity | ppm0 | J | ppm1,ppm2
 Rule r6 | Find the doublet according to the parameters ppm0 and J but with the J value in the interval J +/- dJ. | ppm0 | J | dJ
-Rule r7 | Find a multiplet having N peaks (nbpeaks) separated by at most D Hz (dist) and at least 1 Hz. Peaks must be contiguous. | ppm1 | ppm2 | nbpeaks
+Rule r7 | Find a multiplet having N peaks (nbpeaks) separated by at most D Hz (dist) and at least 1 Hz. Peaks must be contiguous. | ppm1 | ppm2 | nbpeaks,D
 Rule r8 | Take the highest intensity peak in the selected area. Then if the some peaks are close to the first one in intensity (ratio<2) and in distance (dist Hz) then also take these peaks. | ppm1 | ppm2 | ratio
 Rule r9 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take all peaks in the selected ppm range (ppm1,ppm2) | ppm1 | ppm2 | pzone1,pzone2,p0
 Rule 10 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take the doublet corresponding to ppm0,J. | ppm0 | J | pzone1,pzone2,p0
