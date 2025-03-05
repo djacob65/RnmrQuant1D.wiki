@@ -8,6 +8,11 @@ The file called quantification profile allows us to configure all the steps of s
 
 To set the quantification profile, it will be necessary to identify the peaks relative to the targeted chemical compounds and then to determine the corresponding areas of interest to be deconvoluted. In particular, from the NMR spectra of samples, compound-specific signals must be identified such that they do not completely overlap with other signals (see Peak quantification)
 
+* Example of complete quantification profile with its 4 sections:
+
+![image](https://github.com/user-attachments/assets/5e0d6658-fd7c-4c3c-b865-2b0164ea7fa2)
+
+
 Each profile defines the following processing sections :
    * '_**preprocess**_': the preprocessing step, namely the transformation of the FID into the frequency domain (ppm)
    * '_**fitting**_' The spectrum is divided into zones of interest, then each zone is deconvolved.
@@ -147,11 +152,5 @@ _TODO : Documentation of the section parameters_
 ![image](https://github.com/user-attachments/assets/1edb1121-fa3c-43a1-8186-3bcc56b3aa5a)
 
 _TODO : Documentation of the section parameters_
-
-<br>
-
-* Example of complete quantification profile with its 4 sections:
-
-![image](https://github.com/user-attachments/assets/5e0d6658-fd7c-4c3c-b865-2b0164ea7fa2)
 
 <br>
