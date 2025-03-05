@@ -6,11 +6,11 @@ With the help of the [NMRProFlow](https://nmrprocflow.org/) tool, we can more ea
 
 ### Find the quantification zones
 
-After loading the spectra into NMRProcFlow, we zoom in on the area corresponding to the compound '**_myo-inositol_**'. The pattern we are interested in is a triplet.
+After loading the spectra into _NMRProcFlow_, we zoom in on the area corresponding to the compound '**_myo-inositol_**'. The pattern we are interested in is a triplet.
 
 ![image](https://github.com/user-attachments/assets/9bda395b-2211-492d-9e28-3fe00e681ed5)
 
-To select the triplet via RnmrQuant1D, we could have used the dedicated pattern, namely '**_t_**' for which we specify the central PPM value (**_ppm0_**) as well as the coupling value (**_J_**). But as we can see on the spectra, there are shifts between the different samples, but especially the triplet is covered by other compounds. So here, we will rather choose the rule '**_r9_**' which does the following tasks:
+To select the triplet via _RnmrQuant1D_, we could have used the dedicated pattern, namely '**_t_**' for which we specify the central PPM value (**_ppm0_**) as well as the coupling value (**_J_**). But as we can see on the spectra, there are shifts between the different samples, but especially the triplet is covered by other compounds. So here, we will rather choose the rule '**_r9_**' which does the following tasks:
 
     * first, align the maximum intensity in a ppm zone (pzone1,pzone2) to the p0 value,
     * then take all the peaks in the selected ppm range (ppm1,ppm2)
@@ -37,17 +37,17 @@ Note :In case the alignment is not perfect, probably because the selected zone w
 
 * **2 - PPM zone selection**
 
-We have three areas to select corresponding to the 3 peaks of the triplet. For each peak, we select the area that frames it and only, avoiding selecting other peaks very close. NMRProcFlow gives the ppm values ​​when selecting with the mouse (red box). We can thus note the values ​​and report them in the quantification profile. We will thus have a line for each peak.
+We have three areas to select corresponding to the 3 peaks of the triplet. For each peak, we select the area that frames it and only, avoiding selecting other peaks very close. _NMRProcFlow_ gives the ppm values ​​when selecting with the mouse (red box). We can thus note the values ​​and report them in the quantification profile. We will thus have a line for each peak.
 
 ![image](https://github.com/user-attachments/assets/17f0fb3e-e967-4a7e-ade8-514956c24b88)
 
-This is how NMRProcFlow can help you build the quantification profile.
+This is how _NMRProcFlow_ can help you build the quantification profile.
 
 <br>
 
 ### Test the baseline correction 
 
-Finally, let's illustrate how we can test the baseline processing. We first choose the area to be processed and then we proceed to the baseline correction using the 'q-NMR' type which is the type of correction used by RnmrQuant1D. 
+Finally, let's illustrate how we can test the baseline processing. We first choose the area to be processed and then we proceed to the baseline correction using the '**_q-NMR_**' type which is the type of correction used by _RnmrQuant1D_. 
 
 ![image](https://github.com/user-attachments/assets/f62082b7-0f91-4281-952e-f8534e4d3506)
 
@@ -55,6 +55,13 @@ Finally, let's illustrate how we can test the baseline processing. We first choo
 
 ![image](https://github.com/user-attachments/assets/4d2e949b-70c2-424d-8f52-13d190f123a7)
 
-If the correction is good then we can keep the ppm limits to put them in the 'fitting' section (PPM1,PPM2).
+If the correction is good then we can keep the ppm limits to put them in the '_fitting_' section (_PPM1,PPM2_ columns).
 
 <br>
+<hr>
+
+<br>
+
+**References**
+
+* Jacob, D., Deborde, C., Lefebvre, M., Maucourt, M. and Moing, A. (2017) NMRProcFlow: A graphical and interactive tool dedicated to 1D spectra processing for NMR-based metabolomics, Metabolomics 13:36. [doi:10.1007/s11306-017-1178-y](http://link.springer.com/article/10.1007%2Fs11306-017-1178-y)
