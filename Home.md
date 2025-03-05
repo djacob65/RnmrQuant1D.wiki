@@ -21,11 +21,13 @@ The approach is based on
 
 ## Data preparation
 
-* Let's assume we have our data organized as shown in the figure below. This organization is presented here just as an illustration in order to separate the different data. But nothing prevents having a completely different organization. What is important is just to know where this or that data is stored.
+The spectra set that will serve us as an example concerns 1 wine sample on which we have added compounds dosed with 4 concentration levels. Taking into account the sample without addition, this makes 5 samples with 3 repetitions,  or **15 spectra** in total, acquired using a **noesy sequence** with presaturation on water and ethanol, on a _Burker 500MHz Advance III_ NMR spectrometer.
+
+* Let's assume we have our data organized as shown in the figure below. This organization is presented here _just as an illustration_ in order to separate the different data. But nothing prevents having a completely different organization. What is important is just to know where this or that data is stored.
 
 <table style="border: none;"><tr><td width="300px">
 <p align="center">
-<img src="https://github.com/user-attachments/assets/b7be4f21-cbac-40b6-8083-925b4580c332"/>
+<img src="https://github.com/user-attachments/assets/3238d7b6-979f-45c1-bcdc-da1c1061c57d"/>
 </td>
 <td>
 <ul>
@@ -137,7 +139,7 @@ rq1d$check_all(verbose=TRUE)
 ```
 OK: /data/Spectra contains some Bruker spectra acquired with a noesy sequence
 OK: all spectra reported in the sample table appear to match a spectrum under /data/Spectra
-OK: the sample table has at least 3 columns with one named 'F_dilution'
+OK: the sample table has at least 4 columns with one named 'F_dilution'
 OK: /data/QC-QS contains some Bruker spectra acquired with a noesy sequence
 OK: the standard profile format seems correct
 OK: the quantification profile format seems correct
@@ -153,7 +155,7 @@ Success: 0 errors,  0 warnings
 
 ```r
 # Sub-directories of the Quantification Standards (QS)
-QSname <- 'GLBBI_RB_AJdos-S1_QR20'
+QSname <- 'GLBBI_RB_AJdos-S3-b_QR20'
 QS <- rq1d$get_response_factors(rq1d$QStype, QSname, sequences=c('noesy'), thresfP=6, verbose=1)
 QS$fPUL$noesy
 ```
@@ -164,7 +166,7 @@ $CV       0.94
 
 ```r
 # Sub-directories of the Qualite Control (QC)
-QCname <- 'GLBBI_RB_AJdos-S1_QC20'
+QCname <- 'GLBBI_RB_AJdos-S3-b_QC20'
 QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, sequences=c('noesy'), thresfP=6, verbose=1)
 QC$fPUL$noesy
 ```
@@ -175,7 +177,7 @@ $CV       <NA>
 
 <br>
 
-* Compliant with the international standard [ISO 17025](https://en.wikipedia.org/wiki/ISO/IEC_17025) which demands the check and confirmation of a standard-based quantification by an independently prepared control solution, we now c**heck that the QC concentration can actually be estimated with a good precision**.
+* Compliant with the international standard [ISO 17025](https://en.wikipedia.org/wiki/ISO/IEC_17025) which demands the check and confirmation of a standard-based quantification by an independently prepared control solution, we now **check that the QC concentration can actually be estimated with a good precision**.
 
 ```r
 QC_tab <- rq1d$get_QC_estimation(QC, QS, 'noesy')
@@ -201,7 +203,7 @@ rq1d$displayWidget(fig, width='auto')
 
 ### NMR Quantification
 
-* Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to **calculate the PULCON factor**.
+* Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to **calculate the PULCON factor**. Unlike the previous step, here the result will be stored in the RnmrQuant1D instance (i.e rq1d).
 
 ```r
 # Compute the calibration factor based on the standards for Quantification (QS)
@@ -220,7 +222,7 @@ elapsed time = 2.95
 ```r
 # Compute the quantification for each sample
 ncpu <- 6
-cmpdlist <- c('acetoin', 'choline', 'fumaric acid','maleic acid')
+cmpdlist <- c('valine', 'isoleucine', 'threonine', 'citric acid', 'myo-inositol')
 zones <- NULL
 reset <- TRUE
 
@@ -229,16 +231,21 @@ rq1d$proc_Quantification(cmpdlist, zones, ncpu, reset, verbose=1)
 ```
 ```
 Do quantification ... 
-  1 out of  10 - GLBBI_RB_AJdos-S1_AA5-1 expno =  2 ...OK - duration = 4.50, remaining time =   40 sec 
-  2 out of  10 - GLBBI_RB_AJdos-S1_AA5-1 expno =  4 ...OK - duration = 4.80, remaining time =   37 sec    
-  3 out of  10 - GLBBI_RB_AJdos-S1_AA5-2 expno =  2 ...OK - duration = 3.84, remaining time =   31 sec    
-  4 out of  10 - GLBBI_RB_AJdos-S1_AA5-2 expno =  4 ...OK - duration = 5.22, remaining time =   28 sec    
-  5 out of  10 - GLBBI_RB_AJdos-S1_AA5-3 expno =  2 ...OK - duration = 4.83, remaining time =   23 sec    
-  6 out of  10 - GLBBI_RB_AJdos-S1_AA5-3 expno =  4 ...OK - duration = 4.90, remaining time =   19 sec    
-  7 out of  10 - GLBBI_RB_AJdos-S1_AA5-4 expno =  2 ...OK - duration = 5.29, remaining time =   14 sec    
-  8 out of  10 - GLBBI_RB_AJdos-S1_AA5-4 expno =  4 ...OK - duration = 3.87, remaining time =    9 sec    
-  9 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  2 ...OK - duration = 4.24, remaining time =    5 sec    
- 10 out of  10 - GLBBI_RB_AJdos-S1_AA5-5 expno =  4 ...OK - duration = 4.05, remaining time =    0 sec    
+  1 out of  15 - GLBBI_RB_AJdos-S3_AA5-10 expno =  2 ...OK - duration = 3.61, remaining time =   51 sec
+  2 out of  15 - GLBBI_RB_AJdos-S3_AA5-10 expno =  4 ...OK - duration = 4.11, remaining time =   50 sec
+  3 out of  15 - GLBBI_RB_AJdos-S3_AA5-10 expno =  6 ...OK - duration = 4.03, remaining time =   47 sec
+  4 out of  15 - GLBBI_RB_AJdos-S3_AA5-11 expno =  2 ...OK - duration = 4.19, remaining time =   44 sec
+  5 out of  15 - GLBBI_RB_AJdos-S3_AA5-11 expno =  4 ...OK - duration = 4.05, remaining time =   40 sec
+  6 out of  15 - GLBBI_RB_AJdos-S3_AA5-11 expno =  6 ...OK - duration = 3.96, remaining time =   36 sec
+  7 out of  15 - GLBBI_RB_AJdos-S3_AA5-12 expno =  2 ...OK - duration = 4.00, remaining time =   32 sec
+  8 out of  15 - GLBBI_RB_AJdos-S3_AA5-12 expno =  4 ...OK - duration = 3.90, remaining time =   28 sec
+  9 out of  15 - GLBBI_RB_AJdos-S3_AA5-12 expno =  6 ...OK - duration = 4.31, remaining time =   24 sec
+ 10 out of  15 - GLBBI_RB_AJdos-S3_AA5-13 expno =  2 ...OK - duration = 4.49, remaining time =   20 sec
+ 11 out of  15 - GLBBI_RB_AJdos-S3_AA5-13 expno =  4 ...OK - duration = 4.12, remaining time =   16 sec
+ 12 out of  15 - GLBBI_RB_AJdos-S3_AA5-13 expno =  6 ...OK - duration = 4.10, remaining time =   12 sec
+ 13 out of  15 - GLBBI_RB_AJdos-S3_AA5-1c expno =  2 ...OK - duration = 5.03, remaining time =    8 sec
+ 14 out of  15 - GLBBI_RB_AJdos-S3_AA5-1c expno =  4 ...OK - duration = 4.45, remaining time =    4 sec
+ 15 out of  15 - GLBBI_RB_AJdos-S3_AA5-1c expno =  6 ...OK - duration = 4.69, remaining time =    0 sec
 ```
 <br>
 
@@ -253,7 +260,7 @@ rq1d$save_Results(XLSOUTPUT, filelist)
 save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
 ```
 ```
-Results saved into /data/Metadata/500_AD-S1-Red_noesy_Results.xlsx 
+Results saved into /data/Metadata/500_AD-S3-Red_noesy_Results.xlsx 
 Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData 
 ```
 
@@ -261,14 +268,13 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 * **Logs files and RData** are stored under the TMPDIR (/tmp) as shown below:
 
-![image](https://github.com/user-attachments/assets/664514e1-2da7-4c49-b7ad-4458d9ece553)
-![image](https://github.com/user-attachments/assets/24ad8be4-85ae-45f3-b9b7-b7000c387224)
+![image](https://github.com/user-attachments/assets/f5aa8731-d0d2-49cd-8870-180f0673f545)
 
 <br>
 
 * **Results file in XLSX format** generated automatically with several tabs
 
-![image](https://github.com/user-attachments/assets/ddc6ce6c-6521-4662-8b02-2cc37ebe8063)
+![image](https://github.com/user-attachments/assets/fb7cd9d8-5187-447e-80e2-4cf4a92a11bf)
 
 1. The table of samples with several information including the width at half-height of the TMSP
 2. The table of integrations Samples X Compounds 
@@ -281,15 +287,15 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 <br>
 
 * We can also **check the deconvolution quality** of a particular zone
-   * R2 is R-square value of the fit
-   * Int. Diff % is the integration difference in percent between the sample spectrum and the model spectrum for the same zone.  
+   * **_R2_** is R-square value of the fit
+   * **_Int. Diff %_** is the integration difference in percent between the sample spectrum and the model spectrum for the same zone.  
 
 ```r
 out <- rq1d$get_output_results()
 rq1d$displayTable(out$fitinfos[out$fitinfos$zone==1, ], nbdec=3)
 ```
 
-![image](https://github.com/user-attachments/assets/88d38fff-5827-4aad-9d19-8b8c098bc8ca)
+![image](https://github.com/user-attachments/assets/cc0b88bc-577b-4b6e-9533-46e460e88367)
 
 <br>
 
@@ -307,7 +313,7 @@ load(file.path(RDATADIR,"RQ1D.RData"))
 rq1d$displayTable(rq1d$samples, nbdec=4)
 ```
 
-![image](https://github.com/user-attachments/assets/89c83509-7d2a-4e58-8e1e-b313f0b0af03)
+![image](https://github.com/user-attachments/assets/eb2de726-6226-4db2-b98d-730a9dfac4ce)
 
 ```r
 # Show compound list
@@ -315,14 +321,14 @@ cmpdlist <- rq1d$quantpars$cmpdlist
 cat("\ncompound list =",paste(cmpdlist, collapse=", "),"\n\n")
 ```
 ```
-compound list = acetoin, choline, fumaric acid, maleic acid 
+compound list = valine, isoleucine, threonine, citric acid, myo-inositol 
 ```
 
 <br>
 
-* Suppose we want to visually check the deconvolution for some quantifications. In the table of integrations shown below, we have framed two cells in red color, corresponding respectively to the compound 'actoin' for spectrum 3, and 'fumaric acid' for spectrum 4.
+* Suppose we want to visually check the deconvolution for some quantifications. In the table of integrations shown below, we have framed two cells in red color, corresponding respectively to the compound '**_valine_**' for spectrum **_4_**, and '**_myo-inositol_**' for spectrum **_7_**.
 
-![image](https://github.com/user-attachments/assets/4239d810-d194-4ecc-9e27-71a4f82cfd2b)
+![image](https://github.com/user-attachments/assets/6541ba8b-5523-4179-b85c-e776118a670d)
 
 <br>
 
@@ -335,31 +341,27 @@ rq1d$get_spectra_data()
 
 <br>
 
-* Visualization of the **compound 'actoin' for spectrum 3**
+* Visualization of the **compound 'valine' for spectrum 4**
 
 ```r
-# Display the  fit zone corresponding to the compound 'acetoin' for the spectrum 3
-rq1d$plot_spectra(3, 'acetoin', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
+# Display the  fit zone corresponding to the compound 'valine' for the spectrum 4
+rq1d$plot_spectra(4, 'valine', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
                   tags='id', legendhoriz=TRUE, verbose=TRUE)
 ```
 
-![image](https://github.com/user-attachments/assets/821ab988-3ff7-4c2a-bd20-dd58f8ad8912)
-
-![image](https://github.com/user-attachments/assets/e2c237ce-d5c7-4fb8-a060-c8260e25f5fd)
+![image](https://github.com/user-attachments/assets/214b594f-76b5-43e6-9bf4-7654b258dee3)
 
 <br>
 
-* Visualization of the **compound 'fumaric acid' for spectrum 4**
+* Visualization of the **compound 'myo-inositol' for spectrum 7**
 
 ```r
-# Display the  fit zone corresponding to the compound 'fumaric acid' for the spectrum 4
-rq1d$plot_spectra(4, 'fumaric acid', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
+# Display the  fit zone corresponding to the compound 'myo-inositol' for the spectrum 7
+rq1d$plot_spectra(7, 'myo-inositol', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
                   tags='id', legendhoriz=TRUE, verbose=TRUE)
 ```
 
-![image](https://github.com/user-attachments/assets/abe90865-cb0b-4a51-81e8-8463c19a9606)
-
-![image](https://github.com/user-attachments/assets/c44cd736-172b-4e8e-bce7-4b09f1fe0fcd)
+![image](https://github.com/user-attachments/assets/e598255c-e7fd-47b9-b924-ec15a140a95b)
 
 <br>
 <hr>
