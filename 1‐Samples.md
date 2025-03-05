@@ -1,8 +1,6 @@
 ### Samples file (samples)
 
-* The samples table allow us to make the correspondence between samples and spectra. It must have **_at least 4 columns_** namely : '_**Spectrum**_' (the name of sample spectrum), '_**Samplecode**_' (the name of the repetition; if there's no repetition, it can be the spectrum name), '_**EXPNO**_' (the experience number) and '_**F_dilution**_' (the dilution factor of the corresponding sample). One can have additionnal columns but they are not taken into account. Below, an example of a such samples table :
-
-![image](https://github.com/user-attachments/assets/d8a5d16d-124f-4b8f-bc28-8ef831437313)
+* The samples table allow us to make the correspondence between samples and spectra. It must have **_at least 4 columns_** namely : '_**Spectrum**_' (the name of sample spectrum), '_**Samplecode**_' (the name of the repetition; if there's no repetition, it can be the spectrum name), '_**EXPNO**_' (the experience number) and '_**F_dilution**_' (the dilution factor of the corresponding sample). One can have additionnal columns but they are not taken into account.
 
 
 #### Method  to generate the sample table
@@ -20,7 +18,7 @@ SAMPLE_FILENAME <- '/data/Metadata/samples.txt'
 write.table(samples, file = SAMPLE_FILENAME, quote = F, sep = "\t", row.names = FALSE, col.names = TRUE)
 ```
 
-![image](https://github.com/user-attachments/assets/15a39987-7a7c-4e34-87e0-193876bdba2a)
+![image](https://github.com/user-attachments/assets/5333a39e-0e36-4eee-8a98-7981afa7fdad)
 
 <br>
 
@@ -32,7 +30,9 @@ fdils <- data.frame(read.table(FDILFILE, header=T, sep="\t", dec=".", stringsAsF
 fdils
 ```
 
-![image](https://github.com/user-attachments/assets/6f6100c9-1788-44b2-98a1-efb9a1a1054e)
+![image](https://github.com/user-attachments/assets/39f0145c-b43c-4a6f-8ea1-89401c911a0a)
+
+<br>
 
 *  We can therefore add the dilution factor column to the sample table:
 
@@ -44,5 +44,5 @@ rownames(samples) <- 1:nrow(samples)
 samples
 ```
 
-![image](https://github.com/user-attachments/assets/4b75c5bb-9e7c-4daf-8c24-f1c86a1aaa3b)
+![image](https://github.com/user-attachments/assets/eacc8c82-2b27-477b-a528-2d62fc3fefc5)
 
