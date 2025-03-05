@@ -31,7 +31,7 @@ In order to improve the 0th order phasing, the average value around the TMSP sig
 
 * Example of '_**preprocess**_' section 
 
-![image](https://github.com/user-attachments/assets/363ea096-c9c8-4205-bbc8-acbb2aa2bd62)
+![image](https://github.com/user-attachments/assets/5365fe1d-f66f-4424-87c5-25ab7a44b59c)
 
 _TODO : Documentation of the section parameters_
 
@@ -147,5 +147,11 @@ _TODO : Documentation of the section parameters_
 ![image](https://github.com/user-attachments/assets/1edb1121-fa3c-43a1-8186-3bcc56b3aa5a)
 
 _TODO : Documentation of the section parameters_
+
+<br>
+
+* Example of complete quantification profile with its 4 sections:
+
+![image](https://github.com/user-attachments/assets/5e0d6658-fd7c-4c3c-b865-2b0164ea7fa2)
 
 <br>
