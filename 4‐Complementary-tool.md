@@ -1,45 +1,60 @@
 ## NMRProcFlow as a tool to facilitate the construction of the quantification profile
 
-TODO : Describe how, with the help of the [NMRProFlow](https://nmrprocflow.org/) tool, we can more easily find/check the right patterns or rules to identify a targeted compound of interest, and determine the corresponding area of ​​interest to deconvolve.
-
-See [NMRProcFlow documentation](https://nmrprocflow.org/)
+With the help of the [NMRProFlow](https://nmrprocflow.org/) tool, we can more easily find/check the right patterns or rules to identify a targeted compound of interest, and determine the corresponding area of ​​interest to deconvolve.
 
 <br>
 
 ### Find the quantification zones
 
-![image](https://github.com/user-attachments/assets/42741f35-f160-4be8-a858-1cd0b1f87ace)
+After loading the spectra into NMRProcFlow, we zoom in on the area corresponding to the compound '**_myo-inositol_**'. The pattern we are interested in is a triplet.
+
+![image](https://github.com/user-attachments/assets/9bda395b-2211-492d-9e28-3fe00e681ed5)
+
+To select the triplet via RnmrQuant1D, we could have used the dedicated pattern, namely '**_t_**' for which we specify the central PPM value (**_ppm0_**) as well as the coupling value (**_J_**). But as we can see on the spectra, there are shifts between the different samples, but especially the triplet is covered by other compounds. So here, we will rather choose the rule '**_r9_**' which does the following tasks:
+
+    * first, align the maximum intensity in a ppm zone (pzone1,pzone2) to the p0 value,
+    * then take all the peaks in the selected ppm range (ppm1,ppm2)
 
 <br>
 
 * **1 - PPM calibration**
 
+To align the maximum intensity in a ppm zone (_pzone1, pzone2_) to the _p0_ value, we will calibrate all the spectra. The calibration ppm value will of course be _p0_.
+In our case, we will calibrate on the peak that is not overlapped by others compounds. We select with the mouse the zone including the same peak present on all the spectra then copy-paste the selected values ​​in the corresponding box of the form (see '[Interactive data processing](https://nmrprocflow.org/c3)' on how to process). We then put in the _p0_ value in the corresponding box. Finally we launch the alignment.
+
+
 ![image](https://github.com/user-attachments/assets/77a379b8-3dcd-4ff5-bdc4-0d5f21817b35)
 
 <br>
 
+If the alignment seems correct, then we have our parameters to put in _P3_ column, namely _pzone1_, _pzone2_ and _p0_. Here the values ​​are _3.272, 3.282_ and _3.278_.
+
 ![image](https://github.com/user-attachments/assets/82028b67-eeae-4e3d-8877-24a270a3be9c)
 
-<br>
-
-![image](https://github.com/user-attachments/assets/1fe6e166-b4fd-4f26-8f84-f0f63aab4340)
-
-See [Interactive data processing](https://nmrprocflow.org/c3)
+Note :In case the alignment is not perfect, probably because the selected zone was not the right one, then we have to go back (Undo) and redo again.
 
 <br>
 
 * **2 - PPM zone selection**
 
+We have three areas to select corresponding to the 3 peaks of the triplet. For each peak, we select the area that frames it and only, avoiding selecting other peaks very close. NMRProcFlow gives the ppm values ​​when selecting with the mouse (red box). We can thus note the values ​​and report them in the quantification profile. We will thus have a line for each peak.
+
 ![image](https://github.com/user-attachments/assets/17f0fb3e-e967-4a7e-ade8-514956c24b88)
+
+This is how NMRProcFlow can help you build the quantification profile.
 
 <br>
 
 ### Test the baseline correction 
+
+Finally, let's illustrate how we can test the baseline processing. We first choose the area to be processed and then we proceed to the baseline correction using the 'q-NMR' type which is the type of correction used by RnmrQuant1D. 
 
 ![image](https://github.com/user-attachments/assets/f62082b7-0f91-4281-952e-f8534e4d3506)
 
 <br>
 
 ![image](https://github.com/user-attachments/assets/4d2e949b-70c2-424d-8f52-13d190f123a7)
+
+If the correction is good then we can keep the ppm limits to put them in the 'fitting' section (PPM1,PPM2).
 
 <br>
