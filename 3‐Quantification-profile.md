@@ -82,7 +82,7 @@ The model spectrum (blue) here completely overlaps the original spectrum (orange
 
 * Example of '_**fitting**_' section 
 
-![image](https://github.com/user-attachments/assets/1f3c840c-02c0-4618-b3c8-dc4c481a0743)
+![image](https://github.com/user-attachments/assets/341a019d-a115-405c-aabd-bb633dedc094)
 
 _TODO : Documentation of the section parameters_
 
@@ -136,7 +136,7 @@ Rule 11 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) t
 
 * Example of '_**quantif**_' section 
 
-![image](https://github.com/user-attachments/assets/b64da210-11e0-4df3-ab6e-b42883886d37)
+![image](https://github.com/user-attachments/assets/76cde74a-2daf-4d72-a31c-8100f9b4c60d)
 
 _TODO : Documentation of the section parameters_
 
@@ -144,7 +144,7 @@ _TODO : Documentation of the section parameters_
 
 * Example of '_**compound**_' section 
 
-![image](https://github.com/user-attachments/assets/5f4802ca-fa96-46b9-b1aa-a43b533c190a)
+![image](https://github.com/user-attachments/assets/1edb1121-fa3c-43a1-8186-3bcc56b3aa5a)
 
 _TODO : Documentation of the section parameters_
 
