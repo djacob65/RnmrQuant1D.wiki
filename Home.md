@@ -274,7 +274,7 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 * **Logs files and RData** are stored under the _TMPDIR_ (/tmp) as shown below:
 
-![image](https://github.com/user-attachments/assets/f5aa8731-d0d2-49cd-8870-180f0673f545)
+![image](https://github.com/user-attachments/assets/cdb1a25f-9307-45be-a8c3-858118b2c8d8)
 
 <br>
 
