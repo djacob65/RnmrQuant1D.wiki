@@ -54,6 +54,8 @@ The spectra set that will serve us as an example concerns 1 wine sample on which
 
 ## Usage
 
+* **_Note_**: Using a notebook application like [Jupyter](https://jupyter.org/) is very relevant for this type of processing. Indeed, not only does it allow us to easily replay the workflow after changing one or two parameters, but it also allows us to easily save the notebook by preserving the outputs produced with the code and parameters.
+
 ### Initialization
 
 * From the data organization shown above, we can initialize a whole set of variables each corresponding to either a directory, a file name, or a context information. It is also necessary to read the metadata files ([samples](https://github.com/djacob65/RnmrQuant1D/wiki/1%E2%80%90Samples) and [QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/2%E2%80%90QC%E2%80%90QS)) and the [quantification profile](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantification-profile).
