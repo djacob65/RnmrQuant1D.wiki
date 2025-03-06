@@ -173,7 +173,11 @@ This section is used to define the different compounds to be identified for inte
 
 ![image](https://github.com/user-attachments/assets/1edb1121-fa3c-43a1-8186-3bcc56b3aa5a)
 
-_TODO : Documentation of the section parameters_
+This section gives the molar mass (MW) of the targeted chemical compounds. It has one row per compound.
+
+* The first column must contain the keyword '**_compound_**'.
+* The second column must contain the name of the compound.
+* The **_MW_** parameter gives the molar mass.
 
 <br>
 
