@@ -38,8 +38,15 @@ In order to improve the 0th order phasing, the average value around the _TMSP_ s
 
 ![image](https://github.com/user-attachments/assets/5365fe1d-f66f-4424-87c5-25ab7a44b59c)
 
-_TODO : Documentation of the section parameters_
+This section has only one line.
 
+* The first column must contain the keyword '**_preprocess_**'.
+* The **_LB_** parameter corresponds to the Line Broadening to be applied to the _FID_.
+* The **_ZFFAC_** parameter corresponds to the Zero Filling. For example, 2 means that the length of the _FID_ is doubled by filling with zeros, and 4 indicates that the operation is repeated.
+* The **_PHC0_** parameter is the value of the zero-order phasing. If zero, then this value will be automatically estimated.
+* The **_MVPZTSP_** parameter indicates that the zero-order phasing will be improved by canceling the average value around the _TMSP_ signal.
+* The **_DHZPZRANGE_** parameter allows to specify the width of the spectrum in Hz after the _TMSP_ signal that must have a zero average.
+ 
 <br>
 
 ### Peak Fitting 
