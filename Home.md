@@ -180,12 +180,11 @@ $CV       <NA>
 * Compliant with the international standard [ISO 17025](https://en.wikipedia.org/wiki/ISO/IEC_17025) which demands the check and confirmation of a standard-based quantification by an independently prepared control solution, we now **check that the QC concentration can actually be estimated with a good precision**.
 
 ```r
-QC_tab <- rq1d$get_QC_estimation(QC, QS, 'noesy')
+QC_tab <- rq1d$get_QC_estimation(QC, QS, 'noesy', merge=TRUE)
 rq1d$displayTable(QC_tab, nbdec=3)
 ```
 
-![image](https://github.com/user-attachments/assets/e7e2fa13-a128-4453-8a70-b68f4f96cdfa)
-![image](https://github.com/user-attachments/assets/67d54845-435c-4056-90b7-e13d4a9c354a)
+![image](https://github.com/user-attachments/assets/42d418bd-9265-41a7-ac01-6656e5bad613)
 
 <br>
 
@@ -196,7 +195,7 @@ fig <- rq1d$plot_QC_estimation(QC_tab, 'noesy')
 rq1d$displayWidget(fig, width='auto')
 ```
 
-![image](https://github.com/user-attachments/assets/8f326f09-1bd2-457a-8ca1-6ca58aeeefe4)
+![image](https://github.com/user-attachments/assets/77c5a170-05a3-4612-9719-d2a072ad1d3e)
 
 
 <br>
