@@ -312,7 +312,7 @@ rq1d$displayTable(out$fitinfos[out$fitinfos$zone==1, ], nbdec=3)
 ```r
 library(RnmrQuant1D)
 
-RDATADIR <- 'tmp/RData';
+RDATADIR <- 'tmp/RData/noesy';
 load(file.path(RDATADIR,"RQ1D.RData"))
 
 # Display samples table
