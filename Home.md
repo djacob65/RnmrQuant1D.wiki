@@ -8,7 +8,7 @@ This package was initially developed as part of an [ANR project on wine authenti
 
 ## Workflow for the automatic quantification
 
-The figure below shows the complete workflow for automatic quantification of compounds implemented in the RnmrQuant1D package. 
+The figure below shows the complete workflow for automatic quantification of compounds implemented in the _RnmrQuant1D_ package. 
 
 ![image](https://github.com/user-attachments/assets/964db6a2-1c56-4796-a70d-2a66bc0728e4)
 
@@ -21,7 +21,7 @@ The approach is based on
 
 ## Data preparation
 
-The spectra set that will serve us as an example concerns 1 wine sample on which we have added compounds dosed with 4 concentration levels. Taking into account the sample without addition, this makes 5 samples with 3 repetitions,  or **15 spectra** in total, acquired using a **noesy sequence** with presaturation on water and ethanol, on a _Burker 500MHz Advance III_ NMR spectrometer.
+The spectra set that will serve us as an example concerns 1 wine sample on which we have added compounds dosed with 4 concentration levels. Taking into account the sample without addition, this makes 5 samples with 3 repetitions,  or **15 spectra** in total, acquired using a **noesy sequence** with presaturation on water and ethanol, on a _Bruker 500MHz Advance III_ NMR spectrometer.
 
 * Let's assume we have our data organized as shown in the figure below. This organization is presented here _just as an illustration_ in order to separate the different data. But nothing prevents having a completely different organization. What is important is just to know where this or that data is stored.
 
@@ -31,9 +31,9 @@ The spectra set that will serve us as an example concerns 1 wine sample on which
 </td>
 <td>
 <ul>
-<li><b>Spectra</b>: set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
-<li><b>QC-QS</b>: QC-QS: set of spectra concerning quality control (QC) and quantification standards (QS). Similarly, there may be several repetitions acquired according to one or more sequences (zgpr, noesy).</li>
-<li><b>Metadata</b>: Files describing the spectral data, namely the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/1%E2%80%90Samples" target="_about">samples</a> and the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/2%E2%80%90QC%E2%80%90QS" target="_about">QC-QS</a>. Both of these files are in TSV (tab separated values) format.</li>
+<li><b>Spectra</b>: set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (<i>zgpr</i>, <i>noesy</i>).</li>
+<li><b>QC-QS</b>: QC-QS: set of spectra concerning quality control (QC) and quantification standards (QS). Similarly, there may be several repetitions acquired according to one or more sequences (<i>zgpr</i>, <i>noesy</i>).</li>
+<li><b>Metadata</b>: Files describing the spectral data, namely the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/1%E2%80%90Samples" target="_about">samples</a> and the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/2%E2%80%90QC%E2%80%90QS" target="_about">QC-QS</a>. Both of these files are in <i>TSV</i> (tab separated values) format.</li>
 <li><b>Profiles</b>: Files containing the parameters for deconvolution and quantification, zone by zone. These files will be called <a href="https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90quantification-profile" target="_about">"quantification profile"</a> hereinafter.</li>
 </ul>
 </td></tr></table>
@@ -46,7 +46,7 @@ The spectra set that will serve us as an example concerns 1 wine sample on which
 <td>
 <ul>
 <li><b>log</b>: Directory used to store all the log files corresponding to the processing of the samples. There is one log file per sample and they are all in plain text format (.txt)</li>
-<li><b>RData</b>: Directory used to store the results of deconvolution and quantification for each sample. In addition to the RData files linked to the results (one file per sample), an additional RData file is used to store the context of the object used to generate the results. By storing the results in this way, it is possible to exploit them later in a new session. In order to properly separate the results for each sequence (e.g. zgpr, noesy) it is strongly recommended to create a subdirectory for each of the sequences.</li>
+<li><b>RData</b>: Directory used to store the results of deconvolution and quantification for each sample. In addition to the <i>RData</i> files linked to the results (one file per sample), an additional <i>RData</i> file is used to store the context of the object used to generate the results. By storing the results in this way, it is possible to exploit them later in a new session. In order to properly separate the results for each sequence (e.g. <i>zgpr</i>, <i>noesy</i>) it is strongly recommended to create a subdirectory for each of the sequences.</li>
 </ul>
 </td></tr></table>
 
@@ -72,7 +72,7 @@ Sequence <- 'noesy';
 Type <- 'Red'
 
 # The profile file - in the form of profile-<Type>-<Sequence>-<Field>.txt
-PROFILE_FILENAME <- paste0(paste(c('profile-AJdos',Type,Sequence,Field),collapse='-'),'.txt')
+PROFILE_FILENAME <- paste0(paste(c('profile',Type,Sequence,Field),collapse='-'),'.txt')
 PROFILE <- file.path(PROFILEDIR, PROFILE_FILENAME)
 
 # Read the calibration profile
@@ -81,7 +81,7 @@ STDS_FILE <- file.path(PROFILEDIR,STDS_FILENAME)
 stds_profil <- data.frame(read.table(STDS_FILE, header=T, sep="\t", dec=".", stringsAsFactors=F))
 
 # Read the sample file
-# Must contain at least 3 columns, namely Spectrum, Samplecode and F_dilution
+# Must contain at least 4 columns, namely Spectrum, Samplecode, EXPNO and F_dilution
 SAMPLE_FILENAME <- 'samples.txt'
 SAMPLEFILE  <- file.path(METADATADIR, SAMPLE_FILENAME)
 samples <- utils::read.table(SAMPLEFILE, sep="\t", header=T,stringsAsFactors=FALSE)
@@ -100,7 +100,7 @@ XLSOUTPUT <- file.path(METADATADIR,XLSOUTPUT_FILENAME)
 
 ### Create and populate a new instance
 
-* From the previously initialized variables, we should create a new instance of the RnmrQuant1D object and populate it with these variables.
+* From the previously initialized variables, we should create a new instance of the _RnmrQuant1D_ object and populate it with these variables.
 
 ```r
 library(RnmrQuant1D)
@@ -130,7 +130,7 @@ rq1d$Type <- Type
 
 ### Data checking
 
-* We need to check with the 'check_all' method (with verbose set to TRUE) if all the data mentioned in the instance are correct and consistent.
+* We need to check with the '_check_all_' method (with _verbose_ set to _TRUE_) if all the data mentioned in the instance are correct and consistent.
 
 ```r
 # Check if data is OK
@@ -203,7 +203,7 @@ rq1d$displayWidget(fig, width='auto')
 
 ### NMR Quantification
 
-* Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to **calculate the PULCON factor**. Unlike the previous step, here the result will be stored in the RnmrQuant1D instance (i.e rq1d).
+* Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to **calculate the PULCON factor**. Unlike the previous step, here the result will be stored in the _RnmrQuant1D_ instance (i.e _rq1d_).
 
 ```r
 # Compute the calibration factor based on the standards for Quantification (QS)
@@ -249,7 +249,7 @@ Do quantification ...
 ```
 <br>
 
-* We now **save all results into a workbook** (XLSX file) and also the whole context of the RnmrQuant1D instance into a RData file.
+* We now **save all results into a workbook** (_XLSX_ file) and also the whole context of the _RnmrQuant1D_ instance into a _RData_ file.
 
 ```r
 # Save all results as a Workbook file (XLSX format)
@@ -266,7 +266,7 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 <br>
 
-* **Logs files and RData** are stored under the TMPDIR (/tmp) as shown below:
+* **Logs files and RData** are stored under the _TMPDIR_ (/tmp) as shown below:
 
 ![image](https://github.com/user-attachments/assets/f5aa8731-d0d2-49cd-8870-180f0673f545)
 
