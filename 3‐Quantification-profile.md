@@ -38,7 +38,7 @@ In order to improve the 0th order phasing, the average value around the _TMSP_ s
 
 ![image](https://github.com/user-attachments/assets/5365fe1d-f66f-4424-87c5-25ab7a44b59c)
 
-This section has only one line.
+This section is used to define the preprocessing of spectra. It must have only one line.
 
 * The first column must contain the keyword '**_preprocess_**'.
 * The **_LB_** parameter corresponds to the Line Broadening to be applied to the _FID_.
@@ -96,7 +96,16 @@ The model spectrum (_blue_) here completely overlaps the original spectrum (_ora
 
 ![image](https://github.com/user-attachments/assets/341a019d-a115-405c-aabd-bb633dedc094)
 
-_TODO : Documentation of the section parameters_
+This section is used to define the different areas to deconvolve. It can have several lines, and each line has 9 columns.
+
+* The first column must contain the keyword '**_fitting_**'.
+* The **_PPM1_** and **_PPM2_** parameters define the boundaries of the zone to deconvolve.
+* The **_obl_** parameter is used to set the order of the  polynome of the baseline to include in the model to optimize. A value equal to 0 means that there is no baseline to add. This parameter is used for zones to deconvolve at the foot of large peaks. In this case, an order between 6 and 12 is set.
+* The **_qbl_** parameter (0 or 1) indicates that a baseline processing will be performed before deconvolution. This type of processing is very effective on small zones and when both ends must be close to zero.
+* The **_asym_** parameter is used to set the maximum value of the asymmetry of the peaks. See above.
+* The **_etamin_** parameter allows to set the minimal Lorentzian proportion in the pseudo-voigt function. See above.
+* The **_addpeaks_** parameter indicates that peaks can be added after a first peak picking if necessary.
+* The **_zone_** parameter must correspond to a quantization zone. See below.
 
 <br>
 
