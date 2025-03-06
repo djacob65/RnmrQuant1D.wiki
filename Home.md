@@ -215,6 +215,8 @@ fP = 110277 ,  CV = 0.94
 elapsed time = 2.95 
 ```
 
+See an [example of log for QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/5%E2%80%90Example-of-log-for-QC%E2%80%90QS)
+
 <br>
 
 * Then we can proceed to **calculate all or part of the targeted compound concentration** in the samples relying on the [quantification profile](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantification-profile).
@@ -247,6 +249,9 @@ Do quantification ...
  14 out of  15 - GLBBI_RB_AJdos-S3_AA5-1c expno =  4 ...OK - duration = 4.45, remaining time =    4 sec
  15 out of  15 - GLBBI_RB_AJdos-S3_AA5-1c expno =  6 ...OK - duration = 4.69, remaining time =    0 sec
 ```
+
+See an [example of log for samples](https://github.com/djacob65/RnmrQuant1D/wiki/6%E2%80%90Example-of-log-for-samples)
+
 <br>
 
 * We now **save all results into a workbook** (_XLSX_ file) and also the whole context of the _RnmrQuant1D_ instance into a _RData_ file.
