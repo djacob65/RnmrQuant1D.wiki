@@ -154,3 +154,7 @@ _TODO : Documentation of the section parameters_
 _TODO : Documentation of the section parameters_
 
 <br>
+
+In the [Complementary tool](https://github.com/djacob65/RnmrQuant1D/wiki/4%E2%80%90Complementary-tool) page we show, using the _NMRProcFlow_ tool, how we can more easily find/verify the right models or rules to identify a targeted compound of interest.
+
+<br>
