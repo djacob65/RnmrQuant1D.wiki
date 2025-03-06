@@ -159,8 +159,14 @@ Rule 11 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) t
 
 ![image](https://github.com/user-attachments/assets/76cde74a-2daf-4d72-a31c-8100f9b4c60d)
 
-_TODO : Documentation of the section parameters_
+This section is used to define the different compounds to be identified for integration followed by quantification. It can have several lines, and each line has 9 columns. A compound can be defined on several lines, and several compounds can be on the same zone.
 
+* The first column must contain the keyword '**_quantif_**'.
+* The second column must contain the name of the compound. This name must also be present in the '**_compound_**' section. See below.
+* The **_Pattern_**, **_P1_**, **_P2_** and **_P3_** parameters are used to define the methods for identifying the compound on the zone. See the table of patterns and rules above.
+* The **_Np_** parameter defines the number of protons corresponding to the identified pattern of the compound.
+* The **_Factor_** parameter is used to apply a correction factor to the integral of the peaks included in the pattern.
+* The **_zone_** parameter must correspond to a deconvolution zone. See above.
 <br>
 
 * Example of '_**compound**_' section 
