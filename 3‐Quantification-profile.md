@@ -105,7 +105,7 @@ This section is used to define the different areas to deconvolve. It can have se
 * The **_asym_** parameter is used to set the maximum value of the asymmetry of the peaks. See above.
 * The **_etamin_** parameter allows to set the minimal Lorentzian proportion in the pseudo-voigt function. See above.
 * The **_addpeaks_** parameter indicates that peaks can be added after a first peak picking if necessary.
-* The **_zone_** parameter must correspond to a quantization zone. See below.
+* The **_zone_** parameter must correspond to a quantification zone. See below.
 
 <br>
 
