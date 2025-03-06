@@ -6,7 +6,7 @@ The file called quantification profile allows us to configure all the steps of s
    * Sequence (ZGPR, NOESY)
    * NMR Field (400MHz, 500MHz, …)
 
-To set the quantification profile, it will be necessary to identify the peaks relative to the targeted chemical compounds and then to determine the corresponding areas of interest to be deconvoluted. In particular, from the NMR spectra of samples, compound-specific signals must be identified such that they do not completely overlap with other signals (see Peak quantification)
+To set the quantification profile, it will be necessary to identify the peaks relative to the targeted chemical compounds and then to determine the corresponding zones of interest to be deconvoluted. In particular, from the NMR spectra of samples, compound-specific signals must be identified such that they do not completely overlap with other signals (see _Peak quantification_)
 
 * Example of complete quantification profile with its 4 sections:
 
@@ -14,22 +14,22 @@ To set the quantification profile, it will be necessary to identify the peaks re
 
 
 Each profile defines the following processing sections :
-   * '_**preprocess**_': the preprocessing step, namely the transformation of the FID into the frequency domain (ppm)
+   * '_**preprocess**_': the preprocessing step, namely the transformation of the _FID_ into the frequency domain (_ppm_)
    * '_**fitting**_' The spectrum is divided into zones of interest, then each zone is deconvolved.
-   * '_**quantif**_': In each of the deconvolved areas of interest, we search for compounds based on shape and location specifications defined by patterns or rules.
-   * '_**compound**_' : gives the molar mass (MW) for the targeted chemical compounds
+   * '_**quantif**_': In each of the deconvolved zones of interest, we search for compounds based on shape and location specifications defined by patterns or rules.
+   * '_**compound**_' : gives the molar mass (_MW_) for the targeted chemical compounds
 
-The file must be in TSV (Tab-Separated-Value) format. Lines starting with a # are ignored. Therefore, for ease of reading, each section has a line starting with a # to describe the columns.
+The file must be in _TSV_ (Tab-Separated-Value) format. Lines starting with a _#_ are ignored. Therefore, for ease of reading, each section has a line starting with a _#_ to describe the columns.
 
 <br>
 
 ### Spectra preprocessing 
 
-The **preprocessing** step consists in transforming the FID into the frequency domain (ppm). This step is important because it must produce perfectly phased spectra and this automatically, thus freeing itself from operator biases.
+The **preprocessing** step consists in transforming the _FID_ into the frequency domain (_ppm_). This step is important because it must produce perfectly phased spectra and this automatically, thus freeing itself from operator biases.
 
 ![image](https://github.com/user-attachments/assets/cf2f8efd-cc1a-4aa5-8bc8-865f09aabe22)
 
-In order to improve the 0th order phasing, the average value around the TMSP signal (1) must be as close as possible to zero (parameter MVPZTSP). Similarly, the average value near zero (2) over a fixed width (parameter DHZPZRANGE) must be as close as possible to zero.
+In order to improve the 0th order phasing, the average value around the _TMSP_ signal (1) must be as close as possible to zero (parameter _MVPZTSP_). Similarly, the average value near zero (2) over a fixed width (parameter _DHZPZRANGE_) must be as close as possible to zero.
 
 
 <br>
@@ -44,15 +44,15 @@ _TODO : Documentation of the section parameters_
 
 ### Peak Fitting 
 
-The **peak fitting** step consists of deconvolving areas of interest in order to obtain the model of each peak in the area. The figure below shows the type of model chosen as well as its parameters:
+The **peak fitting** step consists of deconvolving zones of interest in order to obtain the model of each peak in the zone. The figure below shows the type of model chosen as well as its parameters:
 
 ![image](https://github.com/user-attachments/assets/0b5863f6-1bfd-42b6-a3ee-7f470074d144)
 
-The model chosen for the peaks is a pseudo-voigt which is a mixture by summation of a Lorentzian and a Gausian. A parameter allows us to fix the proportion of Lorentzian and therefore by complement to 1, that of the Gausian. Furthermore, the peaks in certain areas impacted by the sequences involving one or more presaturations, may not be symmetrical. This is why a parameter was introduced into the model to take into account a possible asymmetry of the peaks (A.L. Stancik, E.B. Brauns (2008) Vibrational Spectroscopy [doi:10.1016/j.vibspec.2008.02.009](https://doi.org/10.1016/j.vibspec.2008.02.009)).
+The model chosen for the peaks is a pseudo-voigt which is a mixture by summation of a Lorentzian and a Gausian. A parameter allows us to fix the proportion of Lorentzian and therefore by complement to 1, that of the Gausian. Furthermore, the peaks in certain zones impacted by the sequences involving one or more presaturations, may not be symmetrical. This is why a parameter was introduced into the model to take into account a possible asymmetry of the peaks (A.L. Stancik, E.B. Brauns (2008) Vibrational Spectroscopy [doi:10.1016/j.vibspec.2008.02.009](https://doi.org/10.1016/j.vibspec.2008.02.009)).
 
 <br>
 
-The peak fitting is preceded by a **Peak picking** based on the second derivate methode.
+The _peak fitting_ is preceded by a **Peak picking** based on the second derivate methode.
 
 <center>
 <table style="border: none;"><tr><td width="300px">
@@ -61,27 +61,27 @@ The peak fitting is preceded by a **Peak picking** based on the second derivate 
 </p>
 </td>
 <td width="300px">
-The decomposition of the spectrum into a sum of model signals (e.g. pseudo-voigt) involves the recognition of the number and position of peaks. This process is achieved using a fast algorithm based on knowledge of the first and second derivatives of the data and on a limited local adjustment.
+The decomposition of the spectrum into a sum of model signals (<i>e.g.</i> pseudo-voigt) involves the recognition of the number and position of peaks. This process is achieved using a fast algorithm based on knowledge of the first and second derivatives of the data and on a limited local adjustment.
 </td></tr></table>
 </center>
 
 <br>
 
-The peak fitting is also preceded by a **baseline correction** (qbl in the fitting parameters)
+The _peak fitting_ is also preceded by a **baseline correction** (_qbl_ in the fitting parameters)
 
-* Example of a baseline correction applied on the chosen area of ​​interest (indicated by the double arrow in blue) - Each color represents 3 repetitions of dosed additions. 
+* Example of a baseline correction applied on the chosen zone of ​​interest (indicated by the double arrow in blue) - Each color represents 3 repetitions of dosed additions. 
 
 ![image](https://github.com/user-attachments/assets/a534f641-b38f-41e1-b402-12912fb941f2)
 
 <br>
 
-The **areas of interest** should be chosen as small as possible but ensuring that each end of the area corresponds to the baseline, i.e. does not intersect a peak. Indeed a baseline correction will be performed on this area considering that the ends belong to the baseline.
+The **zones of interest** should be chosen as small as possible but ensuring that each end of the zone corresponds to the baseline, _i.e._ does not intersect a peak. Indeed a baseline correction will be performed on this zone considering that the ends belong to the baseline.
 
-* Example of deconvolved area of ​​interest.
+* Example of deconvolved zone of ​​interest.
 
 ![image](https://github.com/user-attachments/assets/7cc87312-706b-40f5-9f37-850b26156611)
 
-The model spectrum (blue) here completely overlaps the original spectrum (orange). The residual signal is in pink.
+The model spectrum (_blue_) here completely overlaps the original spectrum (_orange_). The residual signal is in _pink_.
 
 <br>
 
@@ -95,13 +95,13 @@ _TODO : Documentation of the section parameters_
 
 ### Peak Quantification
 
-Once the area of ​​interest has been deconvoluted, it is possible to search the list of peaks in this area for the targeted chemical compound(s).
+Once the zone of ​​interest has been deconvoluted, it is possible to search the list of peaks in this zone for the targeted chemical compound(s).
 
 <b>Warning</b>: It would be tempting to hypothesize that each resonance resulting from the deconvolution corresponds exactly to the partial or total signature of one of the compounds included in the mixture. But we know that this is not entirely true. Indeed there are many peaks that are either too small at the feet of the large ones, or too overlapped with others, or both, that deconvolution is ineffective in discriminating. 
 
-<b>Advice</b>: This is also why the chosen resonances (i.e. the peaks) resulting from deconvolution on which we will rely to identify and then quantify a targeted compound of interest must not be completely overlapped with another resonance that does not belong to the spectral signature of the targeted compound, nor too small at the foot of a large one to be able to be accurately deconvoluted. Similarly, they must respect an intensity level compatible with their quantification (LOQ).
+<b>Advice</b>: This is also why the chosen resonances (_i.e._ the peaks) resulting from deconvolution on which we will rely to identify and then quantify a targeted compound of interest must not be completely overlapped with another resonance that does not belong to the spectral signature of the targeted compound, nor too small at the foot of a large one to be able to be accurately deconvoluted. Similarly, they must respect an intensity level compatible with their quantification (LOQ).
 
-* Example of area of ​​interest with targeted chemical compounds identified
+* Example of zone of ​​interest with targeted chemical compounds identified
 
 ![image](https://github.com/user-attachments/assets/8e9432fd-6cfe-44f1-a738-ca11c5b613c3)
 
@@ -132,7 +132,7 @@ Rule r4 | Find the doublet based on the ppm0 and J parameters , then also take t
 Rule r5 | Find the doublet according to the parameters ppm0 and J but with the central value ppm0 located in the interval [ppm1, ppm2]. Take the doublet with the highest intensity | ppm0 | J | ppm1,ppm2
 Rule r6 | Find the doublet according to the parameters ppm0 and J but with the J value in the interval J +/- dJ. | ppm0 | J | dJ
 Rule r7 | Find a multiplet having N peaks (nbpeaks) separated by at most D Hz (dist) and at least 1 Hz. Peaks must be contiguous. | ppm1 | ppm2 | nbpeaks,D
-Rule r8 | Take the highest intensity peak in the selected area. Then if the some peaks are close to the first one in intensity (ratio<2) and in distance (dist Hz) then also take these peaks. | ppm1 | ppm2 | ratio
+Rule r8 | Take the highest intensity peak in the selected zone. Then if the some peaks are close to the first one in intensity (ratio<2) and in distance (dist Hz) then also take these peaks. | ppm1 | ppm2 | ratio
 Rule r9 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take all peaks in the selected ppm range (ppm1,ppm2) | ppm1 | ppm2 | pzone1,pzone2,p0
 Rule 10 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take the doublet corresponding to ppm0,J. | ppm0 | J | pzone1,pzone2,p0
 Rule 11 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take the highest peak in the selected ppm range (ppm1,ppm2) | ppm1 | ppm2 | pzone1,pzone2,p0
