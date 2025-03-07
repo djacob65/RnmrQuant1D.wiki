@@ -218,7 +218,7 @@ fP = 110277 ,  CV = 0.94
 elapsed time = 2.95 
 ```
 
-See an [example of log for QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/5%E2%80%90Example-of-log-for-QC%E2%80%90QS)
+See an [example of log for QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/A1%E2%80%90Example-of-log-for-QC%E2%80%90QS)
 
 <br>
 
@@ -253,7 +253,7 @@ Do quantification ...
  15 out of  15 - GLBBI_RB_AJdos-S3_AA5-1c expno =  6 ...OK - duration = 4.69, remaining time =    0 sec
 ```
 
-See an [example of log for samples](https://github.com/djacob65/RnmrQuant1D/wiki/6%E2%80%90Example-of-log-for-samples)
+See an [example of log for samples](https://github.com/djacob65/RnmrQuant1D/wiki/A2%E2%80%90Example-of-log-for-samples)
 
 <br>
 
