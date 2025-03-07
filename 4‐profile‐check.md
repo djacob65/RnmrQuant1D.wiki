@@ -79,7 +79,7 @@ OK: the quantification profile format seems correct
 
 * **Step 4 : Select the zones, then launch the processing**
 
-    * Selecting only one area at a time allows you to check each compound separately. However, it is possible to select multiple adjacent areas.
+    * Selecting only one zone at a time allows you to check each compound separately. However, it is possible to select multiple adjacent zones.
 
 ```r
 zones <- 5
