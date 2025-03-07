@@ -181,6 +181,10 @@ This section gives the molar mass (MW) of the targeted chemical compounds. It ha
 
 <br>
 
+### **Additional information** 
+
+In the [profile-check](https://github.com/djacob65/RnmrQuant1D/wiki/4%E2%80%90profile%E2%80%90check) page, we show how to only perform a quantification profile check by integrating the patterns and visualizing them.
+
 In the [Complementary tool](https://github.com/djacob65/RnmrQuant1D/wiki/5%E2%80%90Complementary-tool) page we show, using the _NMRProcFlow_ tool, how we can more easily find/verify the right models or rules to identify a targeted compound of interest.
 
 <br>
