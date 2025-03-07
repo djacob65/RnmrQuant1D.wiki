@@ -166,6 +166,8 @@ plotfunc(L,i); plotfunc(L,i); plotfunc(L,i); plotfunc(L,i); plotfunc(L,i)
 
 ![image](https://github.com/user-attachments/assets/39fd170b-7fc4-49c4-a931-d727398f90da)
 
+_Note : The figure does not represent the actual output which consists of having all spectra one after the other. In order to reduce the size of the figure, the spectra were concatenated in two columns (one for each sample)._
+
 <br>
 
 * **Step 9 : Show a summary table about the deconvolution results**
