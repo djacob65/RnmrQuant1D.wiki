@@ -23,6 +23,8 @@ The approach is based on
 
 The spectra set that will serve us as an example concerns 1 wine sample on which we have added compounds dosed with 4 concentration levels. Taking into account the sample without addition, this makes 5 samples with 3 repetitions,  or **15 spectra** in total, acquired using a **noesy sequence** with presaturation on water and ethanol, on a _Bruker 500MHz Advance III_ NMR spectrometer.
 
+The spectra set can be downloaded at https://sourceforge.net/projects/wapnmr/files/
+
 * Let's assume we have our data organized as shown in the figure below. This organization is presented here _just as an illustration_ in order to separate the different data. But nothing prevents having a completely different organization. What is important is just to know where this or that data is stored.
 
 <table style="border: none;"><tr><td width="300px">
