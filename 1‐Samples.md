@@ -11,7 +11,7 @@
 library(RnmrQuant1D)
 
 rq1d <- RnmrQuant1D$new()
-rq1d$RAWDIR <- 'C:/data/Spectra'
+rq1d$RAWDIR <- '/data/Spectra'
 samples <- rq1d$get_samples_table(sequence='noesy')
 
 SAMPLE_FILENAME <- '/data/Metadata/samples.txt'
