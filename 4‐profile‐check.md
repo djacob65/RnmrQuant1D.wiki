@@ -144,7 +144,10 @@ cat("Repetition CV (%)\n"); print(round(M,2))
    * To view a spectrum in the zone(s) concerned, simply specify the order number of the spectrum in the sample table.
 
 ```r
-width <- 'auto'; plotTrueSpec <- plotzones <- FALSE; TAGS <- 'id'; verbose <- TRUE
+width <- 'auto'
+plotTrueSpec <- plotzones <- FALSE
+TAGS <- 'id'
+verbose <- TRUE
 
 L <- length(unique(samples[,2]))
 i <- 1;
