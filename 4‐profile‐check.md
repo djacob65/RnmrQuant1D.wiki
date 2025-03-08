@@ -127,11 +127,7 @@ cat("SNR:\n"); round(SNR)
 
     * if samples have repetitions, _i.e._ many _EXPNO_ for the same sequence
 ```r
-R <- 3 # number of repetitions
-k <- 1:(nrow(INT)/R); V <- cbind((k-1)*R + 1,k*R); V <- t(apply(V,1,function(v) v[1]:v[2]))
-M <- NULL; for (k in 1:ncol(INT)) M <- cbind(M, apply(V,1, function(x) 100*sd(INT[x, k])/mean(INT[x, k])))
-colnames(M) <- colnames(INT)
-rownames(M) <- unique(samples[,1])
+M <- rq1d$get_Matrix_CV(INT, nbrep=3)
 cat("Repetition CV (%)\n"); print(round(M,2))
 ```
 
