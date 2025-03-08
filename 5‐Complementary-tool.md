@@ -53,7 +53,7 @@ This is how _NMRProcFlow_ can help you build the quantification profile.
 
 ### Test the baseline correction 
 
-Finally, let's illustrate how we can test the baseline processing. We first choose the area to be processed and then we proceed to the baseline correction using the '**_q-NMR_**' type which is the type of correction used by _RnmrQuant1D_. 
+Finally, let's illustrate how we can test the baseline processing. We first choose the area to be processed and then we proceed to the baseline correction using the '**_q-NMR_**' type which is the type of correction used by _RnmrQuant1D_ (_qbl_ parameter in the _fitting_ section). 
 
 ![image](https://github.com/user-attachments/assets/f62082b7-0f91-4281-952e-f8534e4d3506)
 
