@@ -9,14 +9,14 @@ With the help of the [NMRProcFlow](https://nmrprocflow.org/) tool, we can more e
 
 * **The spectra used as an example**
 
-The set of spectra that will serve as an example concerns 50 wine samples with 3 repetitions each, or 150 spectra acquired using a _noesy sequence_ with presaturation on water and ethanol, on a _Bruker 500MHz Advance III_ NMR spectrometer. Depending on the samples, measured compounds were added according to 4 concentration levels.
+The set of spectra that serve as an example concerns 50 wine samples with 3 repetitions each, or 150 spectra acquired using a _noesy sequence_ with presaturation on water and ethanol, on a _Bruker 500MHz Advance III_ NMR spectrometer. Depending on the samples, measured compounds were added according to 4 concentration levels.
 
 
 After loading the spectra into _NMRProcFlow_, we zoom in on the area corresponding to the compound '**_myo-inositol_**'. The pattern we are interested in is a triplet.
 
 ![image](https://github.com/user-attachments/assets/9bda395b-2211-492d-9e28-3fe00e681ed5)
 
-To select the triplet via _RnmrQuant1D_, we could have used the dedicated pattern, namely '**_t_**' for which we specify the central PPM value (**_ppm0_**) as well as the coupling value (**_J_**). But as we can see on the spectra, there are shifts between the different samples, but especially the triplet is covered by other compounds. So here, we will rather choose the rule '**_r9_**' which does the following tasks:
+To select the triplet via _RnmrQuant1D_, we could have used the dedicated pattern, namely '**_t_**' for which we specify the central PPM value (**_ppm0_**) as well as the coupling value (**_J_**). But as we can see on the spectra, there are shifts between the different samples, but especially the triplet is covered by other compounds. So here, we rather choose the rule '**_r9_**' which does the following tasks:
 
     * first, align the maximum intensity in a ppm zone (pzone1,pzone2) to the p0 value,
     * then take all the peaks in the selected ppm range (ppm1,ppm2)
@@ -25,8 +25,8 @@ To select the triplet via _RnmrQuant1D_, we could have used the dedicated patter
 
 * **1 - PPM calibration**
 
-To align the maximum intensity in a ppm zone (_pzone1, pzone2_) to the _p0_ value, we will calibrate all the spectra. The calibration ppm value will of course be _p0_.
-In our case, we will calibrate on the peak that is not overlapped by others compounds. We select with the mouse the zone including the same peak present on all the spectra then copy-paste the selected values ​​in the corresponding box of the form (see '[Interactive data processing](https://nmrprocflow.org/c3)' on how to process). We then put in the _p0_ value in the corresponding box. Finally we launch the alignment.
+To align the maximum intensity in a ppm zone (_pzone1, pzone2_) to the _p0_ value, we calibrate all the spectra. The calibration ppm value is of course be _p0_.
+In our case, we calibrate on the peak that is not overlapped by others compounds. We select with the mouse the zone including the same peak present on all the spectra then copy-paste the selected values ​​in the corresponding box of the form (see '[Interactive data processing](https://nmrprocflow.org/c3)' on how to process). We then put in the _p0_ value in the corresponding box. Finally we launch the alignment.
 
 
 ![image](https://github.com/user-attachments/assets/482fc102-5ceb-4aa7-92f2-620d2dc9c3a6)
@@ -43,7 +43,7 @@ Note: In case the alignment is not perfect, probably because the selected area w
 
 * **2 - PPM zone selection**
 
-We have three areas to select corresponding to the 3 peaks of the triplet. For each peak, we select the area that frames it and only, avoiding selecting other peaks very close. _NMRProcFlow_ gives the ppm values ​​when selecting with the mouse (red box). We can thus note the values ​​and report them in the quantification profile. We will thus have a line for each peak.
+We have three areas to select corresponding to the 3 peaks of the triplet. For each peak, we select the area that frames it and only, avoiding selecting other peaks very close. _NMRProcFlow_ gives the ppm values ​​when selecting with the mouse (red box). We can thus note the values ​​and report them in the quantification profile. We thus have a line for each peak.
 
 ![image](https://github.com/user-attachments/assets/17f0fb3e-e967-4a7e-ade8-514956c24b88)
 
