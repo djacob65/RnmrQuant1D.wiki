@@ -21,7 +21,7 @@ The approach is based on
 
 ## Data preparation
 
-The spectra set that will serve us as an example concerns 1 wine sample on which we have added compounds dosed with 4 concentration levels. Taking into account the sample without addition, this makes 5 samples with 3 repetitions,  or **15 spectra** in total, acquired using a **noesy sequence** with presaturation on water and ethanol, on a _Bruker 500MHz Advance III_ NMR spectrometer.
+The spectra set that serve us as an example concerns 1 wine sample on which we have added compounds dosed with 4 concentration levels. Taking into account the sample without addition, this makes 5 samples with 3 repetitions,  or **15 spectra** in total, acquired using a **noesy sequence** with presaturation on water and ethanol, on a _Bruker 500MHz Advance III_ NMR spectrometer.
 
 The spectra set can be downloaded at https://sourceforge.net/projects/wapnmr/files/
 
@@ -155,7 +155,7 @@ Success: 0 errors,  0 warnings
 
 ### QC-QS checking
 
-* To be able to achieve insights into the quantitative composition of samples,  we will proceed to calculate the [PULCON](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) correction factor for samples of both quantification standards (QS) and quality controls (QC). See [QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS).
+* To be able to achieve insights into the quantitative composition of samples,  we proceed to calculate the [PULCON](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) correction factor for samples of both quantification standards (QS) and quality controls (QC). See [QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS).
 
 ```r
 # Sub-directories of the Quantification Standards (QS)
