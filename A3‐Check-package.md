@@ -11,7 +11,7 @@ Setting env vars:
 • CXX20FLAGS: -Wall -pedantic -fdiagnostics-color=always
 
 ── R CMD build ───────────────────────────────────────────────────────────────────────────────────────────
-✔  checking for file '/Workdir/git/RnmrQuant1D/RnmrQuant1D_bb/DESCRIPTION' ...
+✔  checking for file 'C:/Workdir/git/RnmrQuant1D/RnmrQuant1D_bb/DESCRIPTION' ...
 ─  preparing 'RnmrQuant1D': (377ms)
 ✔  checking DESCRIPTION meta-information ...
 ─  checking for LF line-endings in source and make files and shell scripts
@@ -27,7 +27,7 @@ Setting env vars:
 • NOT_CRAN                                     : true
 
 ── R CMD check ───────────────────────────────────────────────────────────────────────────────────────────
-─  using log directory '/Workdir/git/RnmrQuant1D/RnmrQuant1D.Rcheck'
+─  using log directory 'C:/Workdir/git/RnmrQuant1D/RnmrQuant1D.Rcheck'
 ─  using R version 4.3.1 (2023-06-16 ucrt)
 ─  using platform: x86_64-w64-mingw32 (64-bit)
 ─  R was compiled by
@@ -80,11 +80,7 @@ Setting env vars:
 ─  checking examples ... NONE
 ✔  checking for non-standard things in the check directory
 ✔  checking for detritus in the temp directory
-   
-   See
-     '/Workdir/git/RnmrQuant1D/RnmrQuant1D.Rcheck/00check.log'
-   for details.
-   
+
    
 ── R CMD check results ────────────────────────────────────────────────────────────────────────────────
 RnmrQuant1D 0.1.0 
