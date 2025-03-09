@@ -153,60 +153,9 @@ Success: 0 errors,  0 warnings
 
 <br>
 
-### QC-QS checking
-
-* To be able to achieve insights into the quantitative composition of samples,  we proceed to calculate the [PULCON](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) correction factor for samples of both quantification standards (QS) and quality controls (QC). See [QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/QC%E2%80%90QS).
-
-```r
-# Sub-directories of the Quantification Standards (QS)
-QSname <- 'GLBBI_RB_AJdos-S3-b_QR20'
-QS <- rq1d$get_response_factors(rq1d$QStype, QSname, sequences=c('noesy'), thresfP=6, verbose=1)
-QS$fPUL$noesy
-```
-```
-$mean     110277.205683333
-$CV       0.94
-```
-
-```r
-# Sub-directories of the Qualite Control (QC)
-QCname <- 'GLBBI_RB_AJdos-S3-b_QC20'
-QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, sequences=c('noesy'), thresfP=6, verbose=1)
-QC$fPUL$noesy
-```
-```
-$mean     110165.096425
-$CV       <NA>
-```
-
-<br>
-
-* Compliant with the international standard [ISO 17025](https://en.wikipedia.org/wiki/ISO/IEC_17025) which demands the check and confirmation of a standard-based quantification by an independently prepared control solution, we now **check that the QC concentration can actually be estimated with a good precision**.
-
-```r
-QC_tab <- rq1d$get_QC_estimation(QC, QS, 'noesy', merge=TRUE)
-rq1d$displayTable(QC_tab, nbdec=3)
-```
-
-![image](https://github.com/user-attachments/assets/42d418bd-9265-41a7-ac01-6656e5bad613)
-
-<br>
-
-* We can **plot the regression result** for the QC concentration estimation
-
-```r
-fig <- rq1d$plot_QC_estimation(QC_tab, 'noesy')
-rq1d$displayWidget(fig, width='auto')
-```
-
-![image](https://github.com/user-attachments/assets/77c5a170-05a3-4612-9719-d2a072ad1d3e)
-
-
-<br>
-
 ### NMR Quantification
 
-* Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to **calculate the PULCON factor**. Unlike the previous step, here the result will be stored in the _RnmrQuant1D_ instance (i.e _rq1d_).
+* Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the [PULCON method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) (Pulse Length Based Concentration Determination). So we first need to **calculate the PULCON factor**. The results are stored in the _RnmrQuant1D_ instance (i.e _rq1d_).
 
 ```r
 # Compute the calibration factor based on the standards for Quantification (QS)
