@@ -28,7 +28,13 @@ _**Note**_: In the table below, the units of concentrations are in _**mg/l**_. B
 <br>
 <br>
 
-### Example of RnmrQuant1D session
+### Example of RnmrQuant1D session for QC-QS checking
+
+* To be able to achieve insights into the quantitative composition of samples,  we proceed to calculate the [PULCON](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) correction factor for samples of both quantification standards (QS) and quality controls (QC).
+
+* Then, to be compliant with the international standard [ISO 17025](https://en.wikipedia.org/wiki/ISO/IEC_17025) which demands the check and confirmation of a standard-based quantification by an independently prepared control solution, we now **check that the QC concentration can actually be estimated with a good precision**.
+
+<br>
 
 * **Step 1** : Initialization
 
@@ -111,7 +117,10 @@ noesy ...
 QC_tab <- rq1d$get_QC_estimation(QC, QS, rq1d$sequence)
 fig <- rq1d$plot_QC_estimation(QC_tab, rq1d$sequence)
 
+# Display the estimation table
 rq1d$displayTable(QC_tab, nbdec=3)
+
+# plot the regression result for the QC concentration estimation
 rq1d$displayWidget(fig, width=width)
 ```
 ```
