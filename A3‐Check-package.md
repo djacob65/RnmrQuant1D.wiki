@@ -1,7 +1,7 @@
 ```
 ==> devtools::check(document = FALSE)
 
-══ Building ═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+══ Building ══════════════════════════════════════════════════════════════════════════════════════════════
 Setting env vars:
 • CFLAGS    : -Wall -pedantic -fdiagnostics-color=always
 • CXXFLAGS  : -Wall -pedantic -fdiagnostics-color=always
@@ -10,7 +10,7 @@ Setting env vars:
 • CXX17FLAGS: -Wall -pedantic -fdiagnostics-color=always
 • CXX20FLAGS: -Wall -pedantic -fdiagnostics-color=always
 
-── R CMD build ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+── R CMD build ───────────────────────────────────────────────────────────────────────────────────────────
 ✔  checking for file '/Workdir/git/RnmrQuant1D/RnmrQuant1D_bb/DESCRIPTION' ...
 ─  preparing 'RnmrQuant1D': (377ms)
 ✔  checking DESCRIPTION meta-information ...
@@ -18,7 +18,7 @@ Setting env vars:
 ─  checking for empty or unneeded directories
 ─  building 'RnmrQuant1D_0.1.0.tar.gz'
    
-══ Checking ═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+══ Checking ══════════════════════════════════════════════════════════════════════════════════════════════
 Setting env vars:
 • _R_CHECK_CRAN_INCOMING_REMOTE_               : FALSE
 • _R_CHECK_CRAN_INCOMING_                      : FALSE
@@ -26,7 +26,7 @@ Setting env vars:
 • _R_CHECK_PACKAGES_USED_IGNORE_UNUSED_IMPORTS_: FALSE
 • NOT_CRAN                                     : true
 
-── R CMD check ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+── R CMD check ───────────────────────────────────────────────────────────────────────────────────────────
 ─  using log directory '/Workdir/git/RnmrQuant1D/RnmrQuant1D.Rcheck'
 ─  using R version 4.3.1 (2023-06-16 ucrt)
 ─  using platform: x86_64-w64-mingw32 (64-bit)
@@ -86,7 +86,7 @@ Setting env vars:
    for details.
    
    
-── R CMD check results ───────────────────────────────────────────────────────────────────────────────────────────────
+── R CMD check results ────────────────────────────────────────────────────────────────────────────────
 RnmrQuant1D 0.1.0 
 Duration: 29.5s
 
