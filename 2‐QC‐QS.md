@@ -26,6 +26,104 @@ K must in principle be identical for all spectra (samples, QC & QS)
 _**Note**_: In the table below, the units of concentrations are in _**mg/l**_. But whatever the unit, care must be taken to ensure that there is consistency in all the data.
 
 <br>
+<br>
+
+### Example of RnmrQuant1D session
+
+* **Step 1** : Initialization
+
+```r
+library(RnmrQuant1D)
+
+# Create a new RnmrQuant1D instance 
+rq1d <- RnmrQuant1D$new()
+
+# Path of the QC-QS spectra directory 
+rq1d$QSDIR <- '/data/QC-QS'
+
+# NMR sequence
+rq1d$sequence <- 'noesy'
+
+# Read the calibration profile
+STDS_FILE <- '/data/Metadata/standards-QC-QS.txt'
+rq1d$stds_profil <- data.frame(read.table(STDS_FILE, header=T, sep="\t", dec=".", stringsAsFactors=F))
+
+# QC & QS names
+QSname <- 'GLBBI_RB_AJdos-S3-b_QR20'
+QCname <- 'GLBBI_RB_AJdos-S3-b_QC20'
+
+# Check if all input data are OK
+rq1d$check_stds(QCname, QSname, verbose=TRUE)
+```
+```
+OK: /data/QC-QS contains some Bruker spectra acquired with a noesy sequence
+OK: the standard profile format seems correct
+OK: some spectra under /data/QC-QS correspond to GLBBI_RB_AJdos-S3-b_QC20
+OK: some spectra under /data/QC-QS correspond to GLBBI_RB_AJdos-S3-b_QR20
+```
+
+<br>
+
+* **Step 2** : Compute the PULCON factor for the QS
+
+```r
+cat("PULCON Factor for QS\n")
+QS <- rq1d$get_response_factors(rq1d$QStype, QSname, rq1d$sequence, thresfP=6, deconv=TRUE, verbose=1)
+rq1d$displayTable(rq1d$get_factor_table(QS, rq1d$QStype, rq1d$sequence), nbdec=2)
+QS$fPUL[[rq1d$sequence]]
+cat("\n")
+
+```
+```
+PULCON Factor for QS
+GLBBI_RB_AJdos-S3-b_QR20 ...
+noesy ...
+```
+![image](https://github.com/user-attachments/assets/d10393d7-4825-4831-b680-f20a9ad1914a)
+
+![image](https://github.com/user-attachments/assets/bcbd35ef-1561-4ecd-9fd9-47e94a327d6f)
+
+<br>
+
+* **Step 3** : Compute the PULCON factor for the QC
+
+```r
+cat("PULCON Factor for QC\n")
+QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, rq1d$sequence, thresfP=6, deconv=TRUE, verbose=1)
+rq1d$displayTable(rq1d$get_factor_table(QC, rq1d$QCtype, rq1d$sequence), nbdec=2)
+QC$fPUL[[rq1d$sequence]]
+cat("\n")
+```
+```
+PULCON Factor for QC
+GLBBI_RB_AJdos-S3-b_QC20 ...
+noesy ...
+```
+![image](https://github.com/user-attachments/assets/18c53a2d-fd87-457a-94b4-50e419faf644)
+
+![image](https://github.com/user-attachments/assets/f1798b10-b5ba-44c2-a063-96c468b35972)
+
+<br>
+
+* **Step 4** : Estimation of the compound concentrations (QC) based on the PULCON factor (QS) 
+
+```r
+QC_tab <- rq1d$get_QC_estimation(QC, QS, rq1d$sequence)
+fig <- rq1d$plot_QC_estimation(QC_tab, rq1d$sequence)
+
+rq1d$displayTable(QC_tab, nbdec=3)
+rq1d$displayWidget(fig, width=width)
+```
+```
+Quality Control for noesy sequence
+R-squared = 0.995 
+Rate = 0.9728 , Intercept = 0.0218 
+```
+![image](https://github.com/user-attachments/assets/0393269c-3339-4c04-88f0-edaadca692a1)
+
+![image](https://github.com/user-attachments/assets/c677ec62-82f5-4404-9da5-a7b12f632917)
+
+<br>
 <hr>
 
 * References
