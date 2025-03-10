@@ -76,7 +76,7 @@ OK: some spectra under /data/QC-QS correspond to GLBBI_RB_AJdos-S3-b_QR20
 cat("PULCON Factor for QS\n")
 QS <- rq1d$get_response_factors(rq1d$QStype, QSname, thresfP=6, deconv=TRUE, verbose=1)
 rq1d$displayTable(rq1d$get_factor_table(QS), nbdec=2)
-QS$fPUL[[rq1d$sequence]]
+QS$fPUL
 cat("\n")
 
 ```
@@ -97,7 +97,7 @@ noesy ...
 cat("PULCON Factor for QC\n")
 QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, thresfP=6, deconv=TRUE, verbose=1)
 rq1d$displayTable(rq1d$get_factor_table(QC), nbdec=2)
-QC$fPUL[[rq1d$sequence]]
+QC$fPUL
 cat("\n")
 ```
 ```
