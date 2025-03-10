@@ -1181,7 +1181,7 @@
 
 <h5>Returns</h5>
 
-<p>a <a href="https://plotly.com/r/">plotly</a> graph
+<p>Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or display the image (png,svg, ...)
 </p>
 
 
