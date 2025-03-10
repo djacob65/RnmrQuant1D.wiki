@@ -289,7 +289,7 @@ compound list = valine, isoleucine, threonine, citric acid, myo-inositol
 
 <br>
 
-* We must first **retrieve into memory all the spectral data** stored on disk (see above).
+* We must first **retrieve into the RnmrQuant1D instance (rq1d object) all the spectral data** stored on disk (see above).
 
 ```r
 # Get all spectra data into memory
