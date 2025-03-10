@@ -86,10 +86,6 @@ Setting env vars:
 RnmrQuant1D 0.1.0 
 Duration: 29.5s
 
-❯ checking dependencies in R code ... NOTE
-  Dépendance d'espace de nom dans le champ Imports non importé depuis : 'Rnmr1D'
-    All declared Imports should be used.
-
 0 errors ✔ | 0 warnings ✔ | 0 notes ✔
 
 R CMD check succeeded
