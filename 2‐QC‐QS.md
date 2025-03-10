@@ -74,7 +74,7 @@ OK: some spectra under /data/QC-QS correspond to GLBBI_RB_AJdos-S3-b_QR20
 
 ```r
 cat("PULCON Factor for QS\n")
-QS <- rq1d$get_response_factors(rq1d$QStype, QSname, rq1d$sequence, thresfP=6, deconv=TRUE, verbose=1)
+QS <- rq1d$get_response_factors(rq1d$QStype, QSname, thresfP=6, deconv=TRUE, verbose=1)
 rq1d$displayTable(rq1d$get_factor_table(QS), nbdec=2)
 QS$fPUL[[rq1d$sequence]]
 cat("\n")
@@ -95,7 +95,7 @@ noesy ...
 
 ```r
 cat("PULCON Factor for QC\n")
-QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, rq1d$sequence, thresfP=6, deconv=TRUE, verbose=1)
+QC <- rq1d$get_response_factors(rq1d$QCtype, QCname, thresfP=6, deconv=TRUE, verbose=1)
 rq1d$displayTable(rq1d$get_factor_table(QC), nbdec=2)
 QC$fPUL[[rq1d$sequence]]
 cat("\n")
@@ -114,8 +114,8 @@ noesy ...
 * **Step 4** : Estimation of the compound concentrations (QC) based on the PULCON factor (QS) 
 
 ```r
-QC_tab <- rq1d$get_QC_estimation(QC, QS, rq1d$sequence)
-fig <- rq1d$plot_QC_estimation(QC_tab, rq1d$sequence)
+QC_tab <- rq1d$get_QC_estimation(QC, QS)
+fig <- rq1d$plot_QC_estimation(QC_tab)
 
 # Display the estimation table
 rq1d$displayTable(QC_tab, nbdec=3)
