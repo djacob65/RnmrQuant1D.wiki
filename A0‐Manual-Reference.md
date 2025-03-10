@@ -1150,7 +1150,7 @@
 
 <h4>Method <code>displayWidget()</code></h4>
 
-<p>Display a widget (e.g. a plotly graph) -  depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or display the image (png,svg, ...)
+<p>Displays a widget (e.g. a plotly graph) -  Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or displays the image (png,svg, ...)
 </p>
 
 
@@ -1181,7 +1181,7 @@
 
 <h5>Returns</h5>
 
-<p>Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or display the image (png,svg, ...)
+<p>Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or displays the image (png,svg, ...)
 </p>
 
 
@@ -1192,7 +1192,7 @@
 
 <h4>Method <code>saveWidgetFix()</code></h4>
 
-<p>Save a widget (e.g. a plotly graph) into a file - A wrapper to saveWidget which compensates for arguable BUG in htmlwidgets::saveWidget which requires 'file' to be in current working directory.
+<p>Saves a widget (e.g. a plotly graph) into a file - A wrapper to saveWidget which compensates for arguable BUG in htmlwidgets::saveWidget which requires 'file' to be in current working directory.
 </p>
 
 
@@ -1260,7 +1260,7 @@
 
 <h5>Returns</h5>
 
-<p>Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or display the image (png,svg, ...)
+<p>Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or displays the image (png,svg, ...)
 </p>
 
 
