@@ -1263,6 +1263,8 @@
 <p>Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or displays the image (png,svg, ...)
 </p>
 
+<br>
+<hr>
 
 <h3>References</h3>
 
