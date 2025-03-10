@@ -213,7 +213,7 @@ See an [example of log for samples](https://github.com/djacob65/RnmrQuant1D/wiki
 filelist <- list(SAMPLEFILE=SAMPLEFILE, PROFILE=PROFILE, STDS_FILE=STDS_FILE)
 rq1d$save_Results(XLSOUTPUT, filelist)
 
-# Save the RnmrQuant1D instance (rq1d object) into a Rdata file
+# Save the RnmrQuant1D instance (rq1d object) into a RData file
 save(rq1d, file=file.path(RDATADIR,"RQ1D.RData"))
 ```
 ```
@@ -223,7 +223,7 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 <br>
 
-* **Logs files and RData** are stored under the _TMPDIR_ (/tmp) as shown below:
+* **Logs and RData files** are stored under the _TMPDIR_ (/tmp) as shown below:
 
 ![image](https://github.com/user-attachments/assets/cdb1a25f-9307-45be-a8c3-858118b2c8d8)
 
