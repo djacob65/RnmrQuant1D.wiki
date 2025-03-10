@@ -104,7 +104,7 @@ user     system     elapsed
 ```r
 XLSOUTPUT_FILENAME <- paste0('Output_',Type,'_',Sequence,'_Integral.xlsx')
 XLSOUTPUT <- file.path('/data/Metadata',XLSOUTPUT_FILENAME)
-rq1d$save_Matrices2(XLSOUTPUT, filelist=list(SAMPLEFILE=SAMPLEFILE, PROFILE=PROFILE))
+rq1d$save_Matrices(XLSOUTPUT, filelist=list(SAMPLEFILE=SAMPLEFILE, PROFILE=PROFILE))
 ```
 
 <br>
