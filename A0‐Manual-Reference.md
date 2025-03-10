@@ -2,12 +2,13 @@
 
 <table style="width: 100%;"><tr><td>RnmrQuant1D</td><td style="text-align: right;">R Documentation</td></tr></table>
 
-<h2 id='readProfile'>RnmrQuant1D</h2>
+<h2 id='RnmrQuant1D'>RnmrQuant1D</h2>
 
 <h3>Author(s)</h3>
 
 <p>Daniel Jacob - (C) INRAE 2025
 </p>
+
 
 <h3>Description</h3>
 
@@ -44,13 +45,15 @@
 </dd>
 <dt><code>profil</code></dt><dd><p>The quantification profile obtained by the <a href="#method-RnmrQuant1D-readProfile"><code>readProfile()</code></a> method (required).</p>
 </dd>
-<dt><code>stds_profil</code></dt><dd><p>The calibration profile. It can either a matrix or a data.frame (required)</p>
-</dd>
-<dt><code>Field</code></dt><dd><p>The instrument Field (recommended for tracing)</p>
+<dt><code>stds_profil</code></dt><dd><p>The calibration profile as a data.frame (required)</p>
 </dd>
 <dt><code>sequence</code></dt><dd><p>The instrument sequence (required)</p>
 </dd>
+<dt><code>Field</code></dt><dd><p>The instrument Field (recommended for tracing)</p>
+</dd>
 <dt><code>Type</code></dt><dd><p>The sample type (recommended for tracing)</p>
+</dd>
+<dt><code>OutType</code></dt><dd><p>specifies the output type for plotly graphs and data tables. The value can be &quot;html&quot;, &quot;png&quot;, &quot;jpeg&quot;, or &quot;svg&quot;</p>
 </dd>
 </dl>
 
@@ -113,7 +116,7 @@
 <li> <p><a href="#method-RnmrQuant1D-get_Matrix_CV"><code>RnmrQuant1D$get_Matrix_CV()</code></a>
 </p>
 </li>
-<li> <p><a href="#method-RnmrQuant1D-save_Matrices2"><code>RnmrQuant1D$save_Matrices2()</code></a>
+<li> <p><a href="#method-RnmrQuant1D-save_Matrices"><code>RnmrQuant1D$save_Matrices()</code></a>
 </p>
 </li>
 <li> <p><a href="#method-RnmrQuant1D-view_spectra"><code>RnmrQuant1D$view_spectra()</code></a>
@@ -124,20 +127,34 @@
 </li>
 <li> <p><a href="#method-RnmrQuant1D-proc_Quantification"><code>RnmrQuant1D$proc_Quantification()</code></a>
 </p>
+</li>
+<li> <p><a href="#method-RnmrQuant1D-get_output_results"><code>RnmrQuant1D$get_output_results()</code></a>
+</p>
+</li>
+<li> <p><a href="#method-RnmrQuant1D-get_spectra_data"><code>RnmrQuant1D$get_spectra_data()</code></a>
+</p>
+</li>
+<li> <p><a href="#method-RnmrQuant1D-save_Results"><code>RnmrQuant1D$save_Results()</code></a>
+</p>
+</li>
+<li> <p><a href="#method-RnmrQuant1D-plot_spectra"><code>RnmrQuant1D$plot_spectra()</code></a>
+</p>
+</li>
+<li> <p><a href="#method-RnmrQuant1D-displayWidget"><code>RnmrQuant1D$displayWidget()</code></a>
+</p>
+</li>
+<li> <p><a href="#method-RnmrQuant1D-saveWidgetFix"><code>RnmrQuant1D$saveWidgetFix()</code></a>
+</p>
+</li>
+<li> <p><a href="#method-RnmrQuant1D-displayTable"><code>RnmrQuant1D$displayTable()</code></a>
+</p>
 </li></ul>
 
 
 
-<details><summary>Inherited methods</summary>
+<details open><summary>Inherited methods</summary>
 <ul>
-<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="displayTable"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-displayTable'><code>RnmrQuant1D::internalClass$displayTable()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="displayWidget"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-displayWidget'><code>RnmrQuant1D::internalClass$displayWidget()</code></a></span></li>
 <li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="get_Matrix_Stats"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-get_Matrix_Stats'><code>RnmrQuant1D::internalClass$get_Matrix_Stats()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="get_output_results"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-get_output_results'><code>RnmrQuant1D::internalClass$get_output_results()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="get_spectra_data"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-get_spectra_data'><code>RnmrQuant1D::internalClass$get_spectra_data()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="plot_spectra"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-plot_spectra'><code>RnmrQuant1D::internalClass$plot_spectra()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="saveWidgetFix"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-saveWidgetFix'><code>RnmrQuant1D::internalClass$saveWidgetFix()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="save_Results"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-save_Results'><code>RnmrQuant1D::internalClass$save_Results()</code></a></span></li>
 </ul>
 </details>
 
@@ -184,7 +201,7 @@
 
 <h4>Method <code>check_samples()</code></h4>
 
-<p>Check if the sample table format is right and if sample names correspond to spectra under the RAWDIR directory
+<p>Checks if the sample table format is right and if sample names correspond to spectra under the RAWDIR directory
 </p>
 
 
@@ -222,7 +239,7 @@
 
 <h4>Method <code>check_stds()</code></h4>
 
-<p>Check if the calibration profile is OK
+<p>Checks if the calibration profile is OK
 </p>
 
 
@@ -266,7 +283,7 @@
 
 <h4>Method <code>check_profil()</code></h4>
 
-<p>Check if the quantification profile is OK
+<p>Checks if the quantification profile is OK
 </p>
 
 
@@ -304,7 +321,7 @@
 
 <h4>Method <code>check_outdir()</code></h4>
 
-<p>Check if output directories (TMPDIR &amp; RDATADIR) are OK
+<p>Checks if output directories (TMPDIR &amp; RDATADIR) are OK
 </p>
 
 
@@ -342,7 +359,7 @@
 
 <h4>Method <code>check_all()</code></h4>
 
-<p>Check many things : directories, profiles (quantification &amp; calibration), ...
+<p>Checks many things : directories, profiles (quantification &amp; calibration), ...
 </p>
 
 
@@ -380,7 +397,7 @@
 
 <h4>Method <code>get_samples_table()</code></h4>
 
-<p>Generate the sample table for the corresponding sequence.
+<p>Generates the sample table for the corresponding sequence.
 </p>
 
 
@@ -420,7 +437,7 @@
 
 <h4>Method <code>readProfile()</code></h4>
 
-<p>Read the quantification profile. See the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/">wiki page</a> for having more details.
+<p>Reads the quantification profile. See the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/">wiki page</a> for having more details.
 </p>
 
 
@@ -458,7 +475,7 @@
 
 <h4>Method <code>get_response_factors()</code></h4>
 
-<p>Calculate the response factors according to the sample type ('QC' or 'QS').
+<p>Calculates the response factors according to the sample type ('QC' or 'QS').
 </p>
 
 
@@ -467,7 +484,6 @@
 <div class="r"><pre>RnmrQuant1D$get_response_factors(
   sampletype,
   samplename,
-  sequences = NULL,
   thresfP = 5,
   deconv = TRUE,
   verbose = 1
@@ -483,8 +499,6 @@
 <dt><code>sampletype</code></dt><dd><p>the sample type : 'QC' for Quality Control, or 'QS' for Quantification Standards.</p>
 </dd>
 <dt><code>samplename</code></dt><dd><p>a valid sample name under the spectra directory (QSDIR)</p>
-</dd>
-<dt><code>sequences</code></dt><dd><p>If specified, take samples defined for these NMR sequences. Otherwise, takes samples for the one defined in the instance.</p>
 </dd>
 <dt><code>thresfP</code></dt><dd><p>defines the threshold of the CV (in percentage) of the response factor below which the spectrum (repetition) will not be taken into consideration.</p>
 </dd>
@@ -513,13 +527,13 @@
 
 <h4>Method <code>get_factor_table()</code></h4>
 
-<p>Return the factor table according to the sample type ('QC' or 'QS').
+<p>Returns the factor table according to the sample type ('QC' or 'QS').
 </p>
 
 
 <h5>Usage</h5>
 
-<div class="r"><pre>RnmrQuant1D$get_factor_table(QS, sequence = NULL)</pre></div>
+<div class="r"><pre>RnmrQuant1D$get_factor_table(QS)</pre></div>
 
 
 
@@ -529,8 +543,6 @@
 
 <dl>
 <dt><code>QS</code></dt><dd><p>a response factor object returned by <a href="#method-RnmrQuant1D-get_response_factors"><code>get_response_factors()</code></a>.</p>
-</dd>
-<dt><code>sequence</code></dt><dd><p>If specified, take this NMR sequences. Otherwise, takes the one defined in the instance.</p>
 </dd>
 <dt><code>self</code></dt><dd><p>The RnmrQuant1D instance</p>
 </dd>
@@ -559,13 +571,7 @@
 
 <h5>Usage</h5>
 
-<div class="r"><pre>RnmrQuant1D$get_QC_estimation(
-  QC,
-  QS,
-  sequence = NULL,
-  merge = TRUE,
-  verbose = 1
-)</pre></div>
+<div class="r"><pre>RnmrQuant1D$get_QC_estimation(QC, QS, merge = TRUE, verbose = 1)</pre></div>
 
 
 
@@ -577,8 +583,6 @@
 <dt><code>QC</code></dt><dd><p>a response factor object for a QC type returned by <a href="#method-RnmrQuant1D-get_response_factors"><code>get_response_factors()</code></a>.</p>
 </dd>
 <dt><code>QS</code></dt><dd><p>a response factor object for a QS type returned by <a href="#method-RnmrQuant1D-get_response_factors"><code>get_response_factors()</code></a>.</p>
-</dd>
-<dt><code>sequence</code></dt><dd><p>If specified, take this NMR sequences. Otherwise, takes the one defined in the instance.</p>
 </dd>
 <dt><code>merge</code></dt><dd><p>If TRUE, merge compounds that have the same names but with a different number at end, e.g. &quot;citrate1&quot;, &quot;citrate2&quot; will be merged under &quot;citrate&quot;.</p>
 </dd>
@@ -605,7 +609,7 @@
 
 <h4>Method <code>plot_QC_estimation()</code></h4>
 
-<p>Plot the estimation of the compound concentrations (QC) based on the PULCON factor (QS)
+<p>Plots the estimation of the compound concentrations (QC) based on the PULCON factor (QS)
 </p>
 
 
@@ -643,7 +647,7 @@
 
 <h4>Method <code>proc_Integrals()</code></h4>
 
-<p>Perform the integration of all compounds defined by a pattern included in the specified zone(s). The result will be stored in the RnmrQuant1D instance.
+<p>Performs the integration of all compounds defined by a pattern included in the specified zone(s). The result will be stored in the RnmrQuant1D instance.
 </p>
 
 
@@ -685,7 +689,7 @@
 
 <h4>Method <code>get_Matrix_Integrals()</code></h4>
 
-<p>Get the integration matrix from the RnmrQuant1D instance, computed by <a href="#method-RnmrQuant1D-proc_Integrals"><code>proc_Integrals()</code></a>.
+<p>Gets the integration matrix from the RnmrQuant1D instance, computed by <a href="#method-RnmrQuant1D-proc_Integrals"><code>proc_Integrals()</code></a>.
 </p>
 
 
@@ -721,7 +725,7 @@
 
 <h4>Method <code>get_Matrix_SNR()</code></h4>
 
-<p>Get the SNR matrix from the RnmrQuant1D instance, computed by <a href="#method-RnmrQuant1D-proc_Integrals"><code>proc_Integrals()</code></a>.
+<p>Gets the SNR matrix from the RnmrQuant1D instance, computed by <a href="#method-RnmrQuant1D-proc_Integrals"><code>proc_Integrals()</code></a>.
 </p>
 
 
@@ -757,7 +761,7 @@
 
 <h4>Method <code>get_Matrix_CV()</code></h4>
 
-<p>Get the CV matrix from the integration matrix if samples have repetitions.
+<p>Gets the CV matrix from the integration matrix if samples have repetitions.
 </p>
 
 
@@ -791,19 +795,19 @@
 
 
 <hr>
-<a id="method-RnmrQuant1D-save_Matrices2"></a>
+<a id="method-RnmrQuant1D-save_Matrices"></a>
 
 
 
-<h4>Method <code>save_Matrices2()</code></h4>
+<h4>Method <code>save_Matrices()</code></h4>
 
-<p>Save the result tables (samples, integration, SNR) and other information for tracing (quantification profile, R environment, ...) into a workbook (<a href="https://docs.fileformat.com/spreadsheet/xlsx/">XLSX format</a>).
+<p>Saves the result tables (samples, integration, SNR) computed by <a href="#method-RnmrQuant1D-proc_Integrals"><code>proc_Integrals()</code></a> and other information for tracing (quantification profile, R environment, ...) into a workbook (<a href="https://docs.fileformat.com/spreadsheet/xlsx/">XLSX format</a>).
 </p>
 
 
 <h5>Usage</h5>
 
-<div class="r"><pre>RnmrQuant1D$save_Matrices2(file, filelist = NULL)</pre></div>
+<div class="r"><pre>RnmrQuant1D$save_Matrices(file, filelist = NULL)</pre></div>
 
 
 
@@ -837,7 +841,7 @@
 
 <h4>Method <code>view_spectra()</code></h4>
 
-<p>Plot the ppm range defined by 'RnmrQuant1D$ppm_range', the latter being positioned by the zone(s) chosen when calculating the integrations by <a href="#method-RnmrQuant1D-proc_Integrals"><code>proc_Integrals()</code></a>.
+<p>Plots the ppm range defined by 'RnmrQuant1D$ppm_range', the latter being positioned by the zone(s) chosen when calculating the integrations by <a href="#method-RnmrQuant1D-proc_Integrals"><code>proc_Integrals()</code></a>.
 </p>
 
 
@@ -895,7 +899,7 @@
 
 <h4>Method <code>proc_fPULCON()</code></h4>
 
-<p>Computing the response factor for the QS sample. The resulting object (fP) will be stored in the RnmrQuant1D instance.
+<p>Computes the response factor for the QS sample. The resulting object (fP) will be stored in the RnmrQuant1D instance.
 </p>
 
 
@@ -939,7 +943,7 @@
 
 <h4>Method <code>proc_Quantification()</code></h4>
 
-<p>Calculate for each sample the concentration  of targeted compounds  based on the quantification profile. The results will be stored under the RDATADIR directory as RData files.
+<p>Computes for each sample the concentration  of targeted compounds  based on the quantification profile. The results will be stored under the <code>"RDATADIR"</code> directory as RData files.
 </p>
 
 
@@ -986,7 +990,279 @@
 <p>nothing
 </p>
 
+
 <hr>
+<a id="method-RnmrQuant1D-get_output_results"></a>
+
+
+
+<h4>Method <code>get_output_results()</code></h4>
+
+<p>Retrieves from RData files on disk generated by <a href="#method-RnmrQuant1D-proc_Quantification"><code>proc_Quantification()</code></a>, the result tables within a list.
+</p>
+
+
+<h5>Usage</h5>
+
+<div class="r"><pre>RnmrQuant1D$get_output_results()</pre></div>
+
+
+
+<h5>Arguments</h5>
+
+<div class="arguments">
+
+<dl>
+<dt><code>self</code></dt><dd><p>The RnmrQuant1D instance</p>
+</dd>
+</dl>
+
+</div>
+
+
+
+<h5>Returns</h5>
+
+<p>the result tables within a list
+</p>
+
+
+<hr>
+<a id="method-RnmrQuant1D-get_spectra_data"></a>
+
+
+
+<h4>Method <code>get_spectra_data()</code></h4>
+
+<p>Retrieves from RData files generated on disk by <a href="#method-RnmrQuant1D-proc_Quantification"><code>proc_Quantification()</code></a>, the spectra and the peaklist within lists in the RnmrQuant1D instance respectively named specList and res.
+</p>
+
+
+<h5>Usage</h5>
+
+<div class="r"><pre>RnmrQuant1D$get_spectra_data()</pre></div>
+
+
+
+<h5>Arguments</h5>
+
+<div class="arguments">
+
+<dl>
+<dt><code>self</code></dt><dd><p>The RnmrQuant1D instance</p>
+</dd>
+</dl>
+
+</div>
+
+
+
+<h5>Returns</h5>
+
+<p>nothing
+</p>
+
+
+<hr>
+<a id="method-RnmrQuant1D-save_Results"></a>
+
+
+
+<h4>Method <code>save_Results()</code></h4>
+
+<p>Saves the result tables (samples, integration, SNR, quantifications) computed by <a href="#method-RnmrQuant1D-proc_Quantification"><code>proc_Quantification()</code></a> and other information for tracing (calibration profile, quantification profile, R environment, ...) into a workbook (<a href="https://docs.fileformat.com/spreadsheet/xlsx/">XLSX format</a>).
+</p>
+
+
+<h5>Usage</h5>
+
+<div class="r"><pre>RnmrQuant1D$save_Results(file, filelist = NULL)</pre></div>
+
+
+
+<h5>Arguments</h5>
+
+<div class="arguments">
+
+<dl>
+<dt><code>file</code></dt><dd><p>the path to the output file</p>
+</dd>
+<dt><code>filelist</code></dt><dd><p>a simple list containing three elements, just for tracing : 1) SAMPLEFILE, the path to the sample file, 2) PROFILE, the path to the quantification profile, 3) STDS_FILE, the path to the calibration profile</p>
+</dd>
+<dt><code>self</code></dt><dd><p>The RnmrQuant1D instance</p>
+</dd>
+</dl>
+
+</div>
+
+
+
+<h5>Returns</h5>
+
+<p>nothing
+</p>
+
+
+<hr>
+<a id="method-RnmrQuant1D-plot_spectra"></a>
+
+
+
+<h4>Method <code>plot_spectra()</code></h4>
+
+<p>Visualizes the compound 'compound' for spectrum 'id', where id is the order number of the spectrum in the sample table.
+</p>
+
+
+<h5>Usage</h5>
+
+<div class="r"><pre>RnmrQuant1D$plot_spectra(id, compound, ...)</pre></div>
+
+
+
+<h5>Arguments</h5>
+
+<div class="arguments">
+
+<dl>
+<dt><code>id</code></dt><dd><p>The order number of the spectrum in the sample table</p>
+</dd>
+<dt><code>compound</code></dt><dd><p>The compound name taken from quantpars$cmpdlist in the RnmrQuant1D instance.</p>
+</dd>
+<dt><code>...</code></dt><dd><p>Arguments to be passed to the <a href="#method-RnmrQuant1D-view_spectra"><code>view_spectra()</code></a> method.</p>
+</dd>
+</dl>
+
+</div>
+
+
+
+<h5>Returns</h5>
+
+<p>a <a href="https://plotly.com/r/">plotly</a> graph
+</p>
+
+
+<hr>
+<a id="method-RnmrQuant1D-displayWidget"></a>
+
+
+
+<h4>Method <code>displayWidget()</code></h4>
+
+<p>Display a widget (e.g. a plotly graph) -  depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or display the image (png,svg, ...)
+</p>
+
+
+<h5>Usage</h5>
+
+<div class="r"><pre>RnmrQuant1D$displayWidget(widget, tmpdir = "tmp", width = "auto", height = 400)</pre></div>
+
+
+
+<h5>Arguments</h5>
+
+<div class="arguments">
+
+<dl>
+<dt><code>widget</code></dt><dd><p>a plotly graph</p>
+</dd>
+<dt><code>tmpdir</code></dt><dd><p>the directory to temporarily save the image before displaying it (png,svg, ...)</p>
+</dd>
+<dt><code>width</code></dt><dd><p>the width of the output image</p>
+</dd>
+<dt><code>height</code></dt><dd><p>the height of the output image</p>
+</dd>
+</dl>
+
+</div>
+
+
+
+<h5>Returns</h5>
+
+<p>a <a href="https://plotly.com/r/">plotly</a> graph
+</p>
+
+
+<hr>
+<a id="method-RnmrQuant1D-saveWidgetFix"></a>
+
+
+
+<h4>Method <code>saveWidgetFix()</code></h4>
+
+<p>Save a widget (e.g. a plotly graph) into a file - A wrapper to saveWidget which compensates for arguable BUG in htmlwidgets::saveWidget which requires 'file' to be in current working directory.
+</p>
+
+
+<h5>Usage</h5>
+
+<div class="r"><pre>RnmrQuant1D$saveWidgetFix(widget, file, ...)</pre></div>
+
+
+
+<h5>Arguments</h5>
+
+<div class="arguments">
+
+<dl>
+<dt><code>widget</code></dt><dd><p>a plotly graph</p>
+</dd>
+<dt><code>file</code></dt><dd><p>the path of the output filename</p>
+</dd>
+<dt><code>...</code></dt><dd><p>Arguments to be passed to htmlwidgets::saveWidget</p>
+</dd>
+</dl>
+
+</div>
+
+
+
+<h5>Returns</h5>
+
+<p>nothing
+</p>
+
+
+<hr>
+<a id="method-RnmrQuant1D-displayTable"></a>
+
+
+
+<h4>Method <code>displayTable()</code></h4>
+
+<p>Beautifies a matrix using the DT package before displaying it
+</p>
+
+
+<h5>Usage</h5>
+
+<div class="r"><pre>RnmrQuant1D$displayTable(M, nbdec = 2, tmpdir = "tmp")</pre></div>
+
+
+
+<h5>Arguments</h5>
+
+<div class="arguments">
+
+<dl>
+<dt><code>M</code></dt><dd><p>the matrix to be embellished with the DT package</p>
+</dd>
+<dt><code>nbdec</code></dt><dd><p>the number of decimal places for floating point numbers in the output table</p>
+</dd>
+<dt><code>tmpdir</code></dt><dd><p>the directory to temporarily save the image before displaying it</p>
+</dd>
+</dl>
+
+</div>
+
+
+<h5>Returns</h5>
+
+<p>Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or display the image (png,svg, ...)
+</p>
+
 
 <h3>References</h3>
 
