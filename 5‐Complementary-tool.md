@@ -71,3 +71,7 @@ If the correction is good then we can keep the ppm limits to put them in the '_f
 **References**
 
 * Jacob, D., Deborde, C., Lefebvre, M., Maucourt, M. and Moing, A. (2017) NMRProcFlow: A graphical and interactive tool dedicated to 1D spectra processing for NMR-based metabolomics, Metabolomics 13:36. [doi:10.1007/s11306-017-1178-y](http://link.springer.com/article/10.1007%2Fs11306-017-1178-y)
+
+<hr>
+
+![image](https://github.com/user-attachments/assets/688b053a-7609-4d90-93cf-9d86e72b5199)
