@@ -17,9 +17,9 @@ rq1d <- RnmrQuant1D$new()
 # Populate the instance
 
 # Contexte
-rq1d$sequence <- 'noesy'
-rq1d$Field <- 500
-rq1d$Type <- 'Red'
+rq1d$SEQUENCE <- 'noesy'
+rq1d$FIELD <- 500
+rq1d$TYPE <- 'Red'
 
 # Paths
 rq1d$RAWDIR <- '/data/Spectra'
@@ -28,7 +28,7 @@ rq1d$TMPDIR <- '/tmp'
 # The profile file - in the form of profile-<Type>-<Sequence>-<Field>.txt
 PROFILE_FILENAME <- paste0(paste(c('profile',Type,Sequence,Field),collapse='-'),'.txt')
 PROFILE <- file.path('/data/Profiles', PROFILE_FILENAME)
-rq1d$profil <- rq1d$readProfile(PROFILE)
+rq1d$PROFILE <- rq1d$readProfile(PROFILE)
 
 # Read the sample file
 # Must contain at least 4 columns, namely Spectrum, Samplecode, EXPNO and F_dilution
@@ -49,7 +49,7 @@ samples <- utils::read.table(SAMPLEFILE, sep="\t", header=T,stringsAsFactors=FAL
 pattern <- '-(1c|10)'
 if (!is.null(pattern)) samples <- samples[grep(pattern=pattern, samples[,1], value=FALSE), ]
 cat('Nb samples =',nrow(samples),"\n")
-rq1d$samples <- samples
+rq1d$SAMPLES <- samples
 samples
 ```
 ```
@@ -65,7 +65,7 @@ Nb samples = 6
 ```r
 cat("----\n")
 rq1d$check_samples(verbose=TRUE)
-rq1d$check_profil(verbose=TRUE)
+rq1d$check_profile(verbose=TRUE)
 cat("----\n")
 ```
 ```
