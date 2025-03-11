@@ -16,7 +16,7 @@ Setting env vars:
 ✔  checking DESCRIPTION meta-information ...
 ─  checking for LF line-endings in source and make files and shell scripts
 ─  checking for empty or unneeded directories
-─  building 'RnmrQuant1D_0.1.0.tar.gz'
+─  building 'RnmrQuant1D_1.0.0.tar.gz'
    
 ══ Checking ══════════════════════════════════════════════════════════════════════════════════════════════
 Setting env vars:
@@ -38,7 +38,7 @@ Setting env vars:
 ─  using options '--no-manual --as-cran'
 ✔  checking for file 'RnmrQuant1D/DESCRIPTION'
 ─  checking extension type ... Package
-─  this is package 'RnmrQuant1D' version '0.1.0'
+─  this is package 'RnmrQuant1D' version '1.0.0'
 ─  package encoding: UTF-8
 ✔  checking package namespace information
 ✔  checking package dependencies ... 
@@ -83,7 +83,7 @@ Setting env vars:
 
    
 ── R CMD check results ────────────────────────────────────────────────────────────────────────────────
-RnmrQuant1D 0.1.0 
+RnmrQuant1D 1.0.0 
 Duration: 29.5s
 
 0 errors ✔ | 0 warnings ✔ | 0 notes ✔
