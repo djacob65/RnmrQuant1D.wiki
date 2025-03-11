@@ -61,12 +61,6 @@ It was implemented based on the object-oriented programming using the R6 class.
 </p>
 
 
-<h3>Super class</h3>
-
-<p><code>RnmrQuant1D::internalClass</code> -&gt; <code>RnmrQuant1D</code>
-</p>
-
-
 <h3>Public fields</h3>
 
 <div class="r6-fields">
@@ -189,13 +183,6 @@ It was implemented based on the object-oriented programming using the R6 class.
 </p>
 </li></ul>
 
-
-
-<details open><summary>Inherited methods</summary>
-<ul>
-<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="get_Matrix_Stats"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-get_Matrix_Stats'><code>RnmrQuant1D::internalClass$get_Matrix_Stats()</code></a></span></li>
-</ul>
-</details>
 
 <hr>
 <a id="method-RnmrQuant1D-new"></a>
