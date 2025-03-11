@@ -86,7 +86,13 @@ It was implemented based on the object-oriented programming using the R6 class.
 </dd>
 <dt><code>TYPE</code></dt><dd><p>The sample type (recommended for tracing)</p>
 </dd>
-<dt><code>OUTTYPE</code></dt><dd><p>specifies the output type for plotly graphs and data tables. The value can be &quot;html&quot;, &quot;png&quot;, &quot;jpeg&quot;, or &quot;svg&quot;</p>
+<dt><code>OUTTYPE</code></dt><dd><p>specifies the output type for plotly graphs and data tables. The value can be &quot;html&quot;, &quot;png&quot;, &quot;jpeg&quot;, or &quot;svg&quot; (default = &quot;html&quot;)</p>
+</dd>
+<dt><code>FDILfield</code></dt><dd><p>Name of the dilution factor column in the sample table (default = &quot;F_dilution&quot;)</p>
+</dd>
+<dt><code>QCtype</code></dt><dd><p>Identifier of the Quality Control (QC) in the calibration profile (1st column - default = &quot;QC&quot;)</p>
+</dd>
+<dt><code>QStype</code></dt><dd><p>Identifier of the Quantification Standards (QS) in the calibration profile (1st column - default = &quot;QS&quot;)</p>
 </dd>
 </dl>
 
