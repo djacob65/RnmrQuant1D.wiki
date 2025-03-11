@@ -48,18 +48,18 @@ rq1d <- RnmrQuant1D$new()
 rq1d$QSDIR <- '/data/QC-QS'
 
 # NMR sequence
-rq1d$sequence <- 'noesy'
+rq1d$SEQUENCE <- 'noesy'
 
 # Read the calibration profile
 STDS_FILE <- '/data/Metadata/standards-QC-QS.txt'
-rq1d$stds_profil <- data.frame(read.table(STDS_FILE, header=T, sep="\t", dec=".", stringsAsFactors=F))
+rq1d$CALIBRATION <- data.frame(read.table(STDS_FILE, header=T, sep="\t", dec=".", stringsAsFactors=F))
 
 # QC & QS names
 QSname <- 'GLBBI_RB_AJdos-S3-b_QR20'
 QCname <- 'GLBBI_RB_AJdos-S3-b_QC20'
 
 # Check if all input data are OK
-rq1d$check_stds(QCname, QSname, verbose=TRUE)
+rq1d$check_calibration(QCname, QSname, verbose=TRUE)
 ```
 ```
 OK: /data/QC-QS contains some Bruker spectra acquired with a noesy sequence
