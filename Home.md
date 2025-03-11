@@ -82,7 +82,7 @@ PROFILE <- file.path(PROFILEDIR, PROFILE_FILENAME)
 # Read the calibration profile
 STDS_FILENAME <- 'standards-QC-QS.txt'
 STDS_FILE <- file.path(PROFILEDIR,STDS_FILENAME)
-stds_profil <- data.frame(read.table(STDS_FILE, header=T, sep="\t", dec=".", stringsAsFactors=F))
+stds_profile <- data.frame(read.table(STDS_FILE, header=T, sep="\t", dec=".", stringsAsFactors=F))
 
 # Read the sample file
 # Must contain at least 4 columns, namely Spectrum, Samplecode, EXPNO and F_dilution
@@ -121,14 +121,14 @@ rq1d$TMPDIR <- LOGDIR
 rq1d$RDATADIR <- RDATADIR
 
 # Metadata / Profiles Files
-rq1d$profil <- rq1d$readProfile(PROFILE)
-rq1d$stds_profil <- stds_profil
-rq1d$samples <- samples
+rq1d$PROFILE <- rq1d$readProfile(PROFILE)
+rq1d$CALIBRATION <- stds_profile
+rq1d$SAMPLES <- samples
 
 # Contexte
-rq1d$sequence <- Sequence
-rq1d$Field <- Field
-rq1d$Type <- Type
+rq1d$SEQUENCE <- Sequence
+rq1d$FIELD <- Field
+rq1d$TYPE <- Type
 ```
 <br>
 
@@ -210,7 +210,7 @@ See an [example of log for samples](https://github.com/djacob65/RnmrQuant1D/wiki
 
 ```r
 # Save all results as a Workbook file (XLSX format)
-filelist <- list(SAMPLEFILE=SAMPLEFILE, PROFILE=PROFILE, STDS_FILE=STDS_FILE)
+filelist <- list(SAMPLEFILE=SAMPLEFILE, PROFILE=PROFILE, CALIBRATION=STDS_FILE)
 rq1d$save_Results(XLSOUTPUT, filelist)
 
 # Save the RnmrQuant1D instance (rq1d object) into a RData file
@@ -267,7 +267,7 @@ RDATADIR <- 'tmp/RData/noesy';
 load(file.path(RDATADIR,"RQ1D.RData"))
 
 # Display samples table
-rq1d$displayTable(rq1d$samples, nbdec=4)
+rq1d$displayTable(rq1d$SAMPLES, nbdec=4)
 ```
 
 ![image](https://github.com/user-attachments/assets/eb2de726-6226-4db2-b98d-730a9dfac4ce)
