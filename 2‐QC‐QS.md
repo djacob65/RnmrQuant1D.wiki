@@ -138,3 +138,10 @@ Rate = 0.9728 , Intercept = 0.0218
 * References
     * Mak JYW. Determination of Sample Concentrations by PULCON NMR Spectroscopy. Aust J Chem. 2022;75(2):160-164. [doi:10.1071/ch21149](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/)
     * Teipel et al. Foods 2020, 9, 1355; [doi:10.3390/foods9101355](https://doi.org/10.3390/foods9101355)
+
+<br>
+<hr>
+
+![image](https://github.com/user-attachments/assets/688b053a-7609-4d90-93cf-9d86e72b5199)
+&nbsp;&nbsp;
+![image](https://github.com/user-attachments/assets/e79e00af-0cae-4175-9c04-9a9c1199476a)
