@@ -18,7 +18,22 @@
 
 <h3>Details</h3>
 
-<p>This package was initially developed as part of an ANR project on wine authenticity (ANR-21-CE21-0014). However, it is generic enough to be used on other biological and/or food matrices. This involves the implementation of an analytical protocol allowing quantification from an external standard (see references).
+<p>This package was initially developed as part of an ANR project on wine authenticity (<a href="https://anr.fr/Project-ANR-21-CE21-0014">ANR-21-CE21-0014</a>). However, it is generic enough to be used on other biological and/or food matrices. This involves the implementation of an analytical protocol allowing quantification from an external standard (see references).<br /><br />
+This package provides all the methods needed: <br /> 
+- 1) to calculate different entities such as i) integration of motifs related to the targeted compounds of interest, ii) signal-to-noise ratio of motifs, iii) absolute quantifications of the targeted compounds,<br />
+- 2) to calculate PULCON factors and verify using a quality control sample,<br />
+- 3) to exploit the results i) by producing a complete workbook gathering all the calculated data but also information needed for tracing, ii) by visualizing the spectra zones related to each targeted compound included the result of the deconvolution and the identification of patterns.<br />
+<br />
+To work, this package needs a number of input files:<br />
+- 1) a set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (zgpr, noesy).<br />
+- 2) a set of spectra concerning quality control (QC) and quantification standards (QS). Similarly, there may be several repetitions acquired according to one or more sequences (zgpr, noesy).<br />
+- 3) a file describing the samples by linking them to spectral data<br />
+- 4) a file describing the QC and the QS samples in terms of compounds and their concentration, called &quot;calibration profile&quot;  <br />
+- 5) a file containing the parameters for deconvolution and quantification, zone by zone, called &quot;quantification profile&quot;<br />
+<br />
+The user can refer to the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/">online tutorial</a> for more details on the structure of the input files, and on the different steps to perform the quantifications, from data preparation to final results.<br />
+<br /> 
+- It was implemented based on the object-oriented programming using the R6 class.
 </p>
 
 
@@ -41,19 +56,19 @@
 </dd>
 <dt><code>RDATADIR</code></dt><dd><p>Output path for RData files (required)</p>
 </dd>
-<dt><code>samples</code></dt><dd><p>The sample table (required)</p>
+<dt><code>SAMPLES</code></dt><dd><p>The sample table (required)</p>
 </dd>
-<dt><code>profil</code></dt><dd><p>The quantification profile obtained by the <a href="#method-RnmrQuant1D-readProfile"><code>readProfile()</code></a> method (required).</p>
+<dt><code>PROFILE</code></dt><dd><p>The quantification profile obtained by the <a href="#method-RnmrQuant1D-readProfile"><code>readProfile()</code></a> method (required).</p>
 </dd>
-<dt><code>stds_profil</code></dt><dd><p>The calibration profile as a data.frame (required)</p>
+<dt><code>CALIBRATION</code></dt><dd><p>The calibration profile as a data.frame (required)</p>
 </dd>
-<dt><code>sequence</code></dt><dd><p>The instrument sequence (required)</p>
+<dt><code>SEQUENCE</code></dt><dd><p>The instrument sequence (required)</p>
 </dd>
-<dt><code>Field</code></dt><dd><p>The instrument Field (recommended for tracing)</p>
+<dt><code>FIELD</code></dt><dd><p>The instrument Field (recommended for tracing)</p>
 </dd>
-<dt><code>Type</code></dt><dd><p>The sample type (recommended for tracing)</p>
+<dt><code>TYPE</code></dt><dd><p>The sample type (recommended for tracing)</p>
 </dd>
-<dt><code>OutType</code></dt><dd><p>specifies the output type for plotly graphs and data tables. The value can be &quot;html&quot;, &quot;png&quot;, &quot;jpeg&quot;, or &quot;svg&quot;</p>
+<dt><code>OUTTYPE</code></dt><dd><p>specifies the output type for plotly graphs and data tables. The value can be &quot;html&quot;, &quot;png&quot;, &quot;jpeg&quot;, or &quot;svg&quot;</p>
 </dd>
 </dl>
 
@@ -74,10 +89,10 @@
 <li> <p><a href="#method-RnmrQuant1D-check_samples"><code>RnmrQuant1D$check_samples()</code></a>
 </p>
 </li>
-<li> <p><a href="#method-RnmrQuant1D-check_stds"><code>RnmrQuant1D$check_stds()</code></a>
+<li> <p><a href="#method-RnmrQuant1D-check_calibration"><code>RnmrQuant1D$check_calibration()</code></a>
 </p>
 </li>
-<li> <p><a href="#method-RnmrQuant1D-check_profil"><code>RnmrQuant1D$check_profil()</code></a>
+<li> <p><a href="#method-RnmrQuant1D-check_profile"><code>RnmrQuant1D$check_profile()</code></a>
 </p>
 </li>
 <li> <p><a href="#method-RnmrQuant1D-check_outdir"><code>RnmrQuant1D$check_outdir()</code></a>
@@ -233,11 +248,11 @@
 
 
 <hr>
-<a id="method-RnmrQuant1D-check_stds"></a>
+<a id="method-RnmrQuant1D-check_calibration"></a>
 
 
 
-<h4>Method <code>check_stds()</code></h4>
+<h4>Method <code>check_calibration()</code></h4>
 
 <p>Checks if the calibration profile is OK
 </p>
@@ -245,7 +260,12 @@
 
 <h5>Usage</h5>
 
-<div class="r"><pre>RnmrQuant1D$check_stds(QC = NULL, QS = NULL, sequence = NULL, verbose = FALSE)</pre></div>
+<div class="r"><pre>RnmrQuant1D$check_calibration(
+  QC = NULL,
+  QS = NULL,
+  sequence = NULL,
+  verbose = FALSE
+)</pre></div>
 
 
 
@@ -258,7 +278,7 @@
 </dd>
 <dt><code>QS</code></dt><dd><p>If specified, this is the name of the spectra directory for qualification standards (QS) (default is NULL)</p>
 </dd>
-<dt><code>sequence</code></dt><dd><p>If specified, this is the chosen sequence for testing. By default (NULL), the sequence is the instance will be chosen.</p>
+<dt><code>sequence</code></dt><dd><p>If specified, this is the chosen sequence for testing. By default (NULL), the sequence in the RnmrQuant1D instance will be chosen.</p>
 </dd>
 <dt><code>verbose</code></dt><dd><p>Display the success message if TRUE</p>
 </dd>
@@ -277,11 +297,11 @@
 
 
 <hr>
-<a id="method-RnmrQuant1D-check_profil"></a>
+<a id="method-RnmrQuant1D-check_profile"></a>
 
 
 
-<h4>Method <code>check_profil()</code></h4>
+<h4>Method <code>check_profile()</code></h4>
 
 <p>Checks if the quantification profile is OK
 </p>
@@ -289,7 +309,7 @@
 
 <h5>Usage</h5>
 
-<div class="r"><pre>RnmrQuant1D$check_profil(verbose = FALSE)</pre></div>
+<div class="r"><pre>RnmrQuant1D$check_profile(verbose = FALSE)</pre></div>
 
 
 
@@ -1087,7 +1107,7 @@
 <dl>
 <dt><code>file</code></dt><dd><p>the path to the output file</p>
 </dd>
-<dt><code>filelist</code></dt><dd><p>a simple list containing three elements, just for tracing : 1) SAMPLEFILE, the path to the sample file, 2) PROFILE, the path to the quantification profile, 3) STDS_FILE, the path to the calibration profile</p>
+<dt><code>filelist</code></dt><dd><p>a simple list containing three elements, just for tracing : 1) SAMPLEFILE, the path to the sample file, 2) PROFILE, the path to the quantification profile, 3) CALIBRATION, the path to the calibration profile</p>
 </dd>
 <dt><code>self</code></dt><dd><p>The RnmrQuant1D instance</p>
 </dd>
@@ -1150,7 +1170,7 @@
 
 <h4>Method <code>displayWidget()</code></h4>
 
-<p>Displays a widget (e.g. a plotly graph) -  Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or displays the image (png,svg, ...)
+<p>Displays a widget (e.g. a plotly graph) - Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or displays the image (png,svg, ...)
 </p>
 
 
@@ -1181,7 +1201,7 @@
 
 <h5>Returns</h5>
 
-<p>Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or displays the image (png,svg, ...)
+<p>depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or display the image (png,svg, ...)
 </p>
 
 
@@ -1258,12 +1278,13 @@
 </div>
 
 
+
 <h5>Returns</h5>
 
 <p>Depending on the OutType attribute in the RnmrQuant1D instance, returns a <a href="https://plotly.com/r/">plotly</a> graph (html) or displays the image (png,svg, ...)
 </p>
 
-<br>
+
 <hr>
 
 <h3>References</h3>
