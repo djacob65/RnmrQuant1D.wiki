@@ -20,20 +20,44 @@
 
 <p>This package was initially developed as part of an ANR project on wine authenticity (<a href="https://anr.fr/Project-ANR-21-CE21-0014">ANR-21-CE21-0014</a>). However, it is generic enough to be used on other biological and/or food matrices. This involves the implementation of an analytical protocol allowing quantification from an external standard (see references).<br /><br />
 This package provides all the methods needed: <br /> 
-- 1) to calculate different entities such as i) integration of motifs related to the targeted compounds of interest, ii) signal-to-noise ratio of motifs, iii) absolute quantifications of the targeted compounds,<br />
-- 2) to calculate PULCON factors and verify using a quality control sample,<br />
-- 3) to exploit the results i) by producing a complete workbook gathering all the calculated data but also information needed for tracing, ii) by visualizing the spectra zones related to each targeted compound included the result of the deconvolution and the identification of patterns.<br />
-<br />
+</p>
+
+<ol>
+<li><p> to calculate different entities such as i) integration of patterns related to the targeted compounds of interest, ii) signal-to-noise ratio of motifs, iii) absolute quantifications of the targeted compounds,
+</p>
+</li>
+<li><p> to calculate PULCON factors and verify using a quality control sample,
+</p>
+</li>
+<li><p>  to exploit the results i) by producing a complete workbook gathering all the calculated data but also information needed for tracing, ii) by visualizing the spectra zones related to each targeted compound including the result of the deconvolution and the identification of patterns.
+</p>
+</li></ol>
+
+<p><br />
 To work, this package needs a number of input files:<br />
-- 1) a set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (zgpr, noesy).<br />
-- 2) a set of spectra concerning quality control (QC) and quantification standards (QS). Similarly, there may be several repetitions acquired according to one or more sequences (zgpr, noesy).<br />
-- 3) a file describing the samples by linking them to spectral data<br />
-- 4) a file describing the QC and the QS samples in terms of compounds and their concentration, called &quot;calibration profile&quot;  <br />
-- 5) a file containing the parameters for deconvolution and quantification, zone by zone, called &quot;quantification profile&quot;<br />
-<br />
+</p>
+
+<ol>
+<li><p> a set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (zgpr, noesy)
+</p>
+</li>
+<li><p> a set of spectra concerning quality control (QC) and quantification standards (QS). Similarly, there may be several repetitions acquired according to one or more sequences (zgpr, noesy)
+</p>
+</li>
+<li><p> a file describing the samples by linking them to spectral data
+</p>
+</li>
+<li><p> a file describing the QC and the QS samples in terms of compounds and their concentration, called &quot;calibration profile&quot;
+</p>
+</li>
+<li><p> a file containing the parameters for deconvolution and quantification, zone by zone, called &quot;quantification profile&quot;
+</p>
+</li></ol>
+
+<p><br />
 The user can refer to the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/">online tutorial</a> for more details on the structure of the input files, and on the different steps to perform the quantifications, from data preparation to final results.<br />
 <br /> 
-- It was implemented based on the object-oriented programming using the R6 class.
+It was implemented based on the object-oriented programming using the R6 class.
 </p>
 
 
