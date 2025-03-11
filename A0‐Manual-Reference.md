@@ -1311,5 +1311,10 @@ It was implemented based on the object-oriented programming using the R6 class.
 <p>Teipel et al. (2020) Application of 1H Nuclear Magnetic Resonance Spectroscopy as Spirit Drinks Screener for Quality and Authenticity Control, Food 9, 1355; doi:10.3390/foods9101355
 </p>
 
-
 </div>
+
+<hr>
+
+![image](https://github.com/user-attachments/assets/688b053a-7609-4d90-93cf-9d86e72b5199)
+&nbsp;&nbsp;
+![image](https://github.com/user-attachments/assets/e79e00af-0cae-4175-9c04-9a9c1199476a)
