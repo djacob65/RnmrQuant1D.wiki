@@ -222,7 +222,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h5>Returns</h5>
 
-<p>nothing
+<p>a RnmrQuant1D instance
 </p>
 
 
