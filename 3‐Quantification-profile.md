@@ -2,7 +2,7 @@
 
 The file called quantification profile allows us to configure all the steps of spectrum processing, namely from preprocessing to identification and integration, then to quantification of the targeted chemical compounds in the sample. This quantification profile is highly dependent on the following conditions :
 
-   * Wine type (Red, White, …)
+   * Sample type (e.g. Red, White, …)
    * Sequence (ZGPR, NOESY)
    * NMR Field (400MHz, 500MHz, …)
 
