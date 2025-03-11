@@ -463,7 +463,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h5>Returns</h5>
 
-<p>nothing
+<p>the sample table
 </p>
 
 
@@ -684,7 +684,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h4>Method <code>proc_Integrals()</code></h4>
 
-<p>Performs the integration of all compounds defined by a pattern included in the specified zone(s). The result will be stored in the RnmrQuant1D instance.
+<p>Performs the integration of all compounds defined by a pattern included in the specified zone(s).
 </p>
 
 
@@ -715,7 +715,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h5>Returns</h5>
 
-<p>nothing
+<p>The result will be stored in the RnmrQuant1D instance.
 </p>
 
 
@@ -936,7 +936,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h4>Method <code>proc_fPULCON()</code></h4>
 
-<p>Computes the response factor for the QS sample. The resulting object (fP) will be stored in the RnmrQuant1D instance.
+<p>Computes the response factor for the QS sample.
 </p>
 
 
@@ -969,7 +969,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h5>Returns</h5>
 
-<p>nothing
+<p>The resulting object (fP) will be stored in the RnmrQuant1D instance.
 </p>
 
 
@@ -980,7 +980,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h4>Method <code>proc_Quantification()</code></h4>
 
-<p>Computes for each sample the concentration  of targeted compounds  based on the quantification profile. The results will be stored under the <code>"RDATADIR"</code> directory as RData files.
+<p>Computes for each sample the concentration  of targeted compounds  based on the quantification profile.
 </p>
 
 
@@ -1024,7 +1024,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h5>Returns</h5>
 
-<p>nothing
+<p>The results will be stored under the <code>"RDATADIR"</code> directory as RData files.
 </p>
 
 
