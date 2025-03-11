@@ -39,7 +39,7 @@ fdils
 ```r
 fdils <- fdils[fdils[,1] %in% samples[,1], ]
 samples <- cbind(samples, simplify2array(lapply(samples[,1], function(s){fdils[which(fdils[,1]==s),2][1]})))
-colnames(samples)[ncol(samples)] <- 'F_dilution'
+colnames(samples)[ncol(samples)] <- rq1d$FDILfield
 rownames(samples) <- 1:nrow(samples)
 samples
 ```
