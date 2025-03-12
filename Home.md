@@ -21,7 +21,7 @@ The approach is based on
 
 ## Data preparation
 
-The spectra set that serve us as an example concerns 1 wine sample on which we have added compounds dosed with 4 concentration levels. Taking into account the sample without addition, this makes 5 samples with 3 repetitions,  or **15 spectra** in total, acquired using a **noesy sequence** with presaturation on water and ethanol, on a _Bruker 500MHz Advance III_ NMR spectrometer.
+The spectra set that serve us as an example concerns 1 wine sample on which we have added compounds dosed with 4 concentration levels. Taking into account the sample without addition, this makes 5 samples with 3 repetitions,  or **15 spectra** in total, acquired using a **noesy sequence** with presaturation on water and ethanol, on a _Bruker 500MHz AVANCE III_ NMR spectrometer.
 
 The spectra set can be downloaded at https://sourceforge.net/projects/wapnmr/files/
 
