@@ -20,7 +20,7 @@ Installing package into ‘/usr/local/lib/R/site-library’
 'getOption("repos")' replaces Bioconductor standard repositories, see
 'help("repositories", package = "BiocManager")' for details.
 Replacement repositories:
-    CRAN: https://cran.rstudio.com
+    CRAN: https://cran.rstudio.com/
 
 Bioconductor version 3.20 (BiocManager 1.30.25), R 4.4.3 (2025-02-28)
 
@@ -34,43 +34,30 @@ Loading required package: usethis
 
 Downloading GitHub repo INRA/Rnmr1D@HEAD
 
-rngtools     (NA -> 1.5.2    ) [CRAN]
-doRNG        (NA -> 1.8.6.1  ) [CRAN]
-iterators    (NA -> 1.0.14   ) [CRAN]
-itertools    (NA -> 0.1-3    ) [CRAN]
-foreach      (NA -> 1.5.2    ) [CRAN]
-randomForest (NA -> 4.7-1.2  ) [CRAN]
-plyr         (NA -> 1.8.9    ) [CRAN]
-RcppArmad... (NA -> 14.2.3-1 ) [CRAN]
-RcppParallel (NA -> 5.1.10   ) [CRAN]
-zigg         (NA -> 0.0.2    ) [CRAN]
-snow         (NA -> 0.4-4    ) [CRAN]
 lazyeval     (NA -> 0.2.2    ) [CRAN]
-missForest   (NA -> 1.5      ) [CRAN]
-reshape2     (NA -> 1.4.4    ) [CRAN]
-gridExtra    (NA -> 2.3      ) [CRAN]
-Rfast        (NA -> 2.1.5    ) [CRAN]
-doSNOW       (NA -> 1.0.20   ) [CRAN]
+RcppArmad... (NA -> 14.2.3-1 ) [CRAN]
+iterators    (NA -> 1.0.14   ) [CRAN]
 crosstalk    (NA -> 1.2.1    ) [CRAN]
 RcppDE       (NA -> 0.1.8    ) [CRAN]
-speaq        (NA -> 2.7.0    ) [CRAN]
+foreach      (NA -> 1.5.2    ) [CRAN]
 minqa        (NA -> 1.2.8    ) [CRAN]
+plyr         (NA -> 1.8.9    ) [CRAN]
 plotly       (NA -> 4.10.4   ) [CRAN]
 XML          (NA -> 3.99-0.18) [CRAN]
 signal       (NA -> 1.8-1    ) [CRAN]
 ptw          (NA -> 1.9-16   ) [CRAN]
 igraph       (NA -> 2.1.4    ) [CRAN]
 doParallel   (NA -> 1.0.17   ) [CRAN]
-Skipping 2 packages not available: impute, MassSpecWavelet
+Skipping 2 packages not available: MassSpecWavelet, impute
 
-Installing 27 packages: rngtools, doRNG, iterators, itertools, foreach, randomForest, plyr, RcppArmadillo, RcppParallel, zigg, snow, lazyeval,
- missForest, reshape2, gridExtra, Rfast, doSNOW, crosstalk, RcppDE, speaq, minqa, plotly, XML, signal, ptw, igraph, doParallel
+Installing 14 packages: lazyeval, RcppArmadillo, iterators, crosstalk, RcppDE, foreach, minqa, plyr, 
+  plotly, XML, signal, ptw, igraph, doParallel
 
 Installing packages into ‘/usr/local/lib/R/site-library’
 (as ‘lib’ is unspecified)
 
 ── R CMD build ─────────────────────────────────────────────────────────────────
-* checking for file ‘/tmp/Rtmpgj9RC6/remotes13178e1b3ba/INRA-Rnmr1D-7ddf822/DESCRIPTION’ ... OK
+* checking for file ‘/tmp/RtmpKIcLzg/remotes1c940000432/INRA-Rnmr1D-0467ca7/DESCRIPTION’ ... OK
 * preparing ‘Rnmr1D’:
 * checking DESCRIPTION meta-information ... OK
 * cleaning src
@@ -83,13 +70,12 @@ Installing package into ‘/usr/local/lib/R/site-library’
 
 Downloading GitHub repo djacob65/RnmrQuant1D@HEAD
 
-AsioHeaders (NA           -> 1.22.1-2    ) [CRAN]
-websocket   (NA           -> 1.4.2       ) [CRAN]
-chromote    (NA           -> 0.4.0       ) [CRAN]
-webshot2    (NA           -> 0.1.1       ) [CRAN]
-openxlsx    (NA           -> 4.2.8       ) [CRAN]
-DT          (NA           -> 0.33        ) [CRAN]
-Rnmr1D      (7ddf822fe... -> 0467ca70b...) [GitHub]
+AsioHeaders (NA -> 1.22.1-2) [CRAN]
+websocket   (NA -> 1.4.2   ) [CRAN]
+chromote    (NA -> 0.4.0   ) [CRAN]
+webshot2    (NA -> 0.1.1   ) [CRAN]
+openxlsx    (NA -> 4.2.8   ) [CRAN]
+DT          (NA -> 0.33    ) [CRAN]
 Skipping 2 packages not available: MassSpecWavelet, impute
 
 Installing 6 packages: AsioHeaders, websocket, chromote, webshot2, openxlsx, DT
@@ -97,24 +83,16 @@ Installing 6 packages: AsioHeaders, websocket, chromote, webshot2, openxlsx, DT
 Installing packages into ‘/usr/local/lib/R/site-library’
 (as ‘lib’ is unspecified)
 
-Downloading GitHub repo INRA/Rnmr1D@HEAD
-
-
-Skipping 2 packages not available: MassSpecWavelet, impute
-
 ── R CMD build ─────────────────────────────────────────────────────────────────
-* checking for file ‘/tmp/Rtmpgj9RC6/remotes131488f766a/INRA-Rnmr1D-0467ca7/DESCRIPTION’ ... OK
-* preparing ‘Rnmr1D’:
+* checking for file ‘/tmp/RtmpKIcLzg/remotes1c910e3d9fb/djacob65-RnmrQuant1D-1fd1592/DESCRIPTION’ ... OK
+* preparing ‘RnmrQuant1D’:
 * checking DESCRIPTION meta-information ... OK
-* cleaning src
 * checking for LF line-endings in source and make files and shell scripts
 * checking for empty or unneeded directories
-* building ‘Rnmr1D_1.6.0.tar.gz’
+* building ‘RnmrQuant1D_1.0.0.tar.gz’
 
 Installing package into ‘/usr/local/lib/R/site-library’
-(as ‘lib’ is unspecified)
-
-── R CMD build ─────────────────────────────────────────────────────────────────
+(as ‘lib’ is unspecified)── R CMD build ─────────────────────────────────────────────────────────────────
 * checking for file ‘/tmp/Rtmpgj9RC6/remotes13145a57f85/djacob65-RnmrQuant1D-439a429/DESCRIPTION’ ... OK
 * preparing ‘RnmrQuant1D’:
 * checking DESCRIPTION meta-information ... OK
