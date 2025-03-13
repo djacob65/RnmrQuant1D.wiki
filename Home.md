@@ -19,6 +19,20 @@ The approach is based on
 
 <br>
 
+The preliminary step consists of preparing all the spectra (samples, standards, and quality control), as well as the three files necessary for proper operation (sample list, standards and quality control, and quantification profile).
+
+Then, the 5 steps to follow to carry out absolute quantifications using the _RnmrQuant1D_ package are list below:
+
+* **_Step 1_**: Generate the [Sample File](https://github.com/djacob65/RnmrQuant1D/wiki/1%E2%80%90Samples)
+* **_Step 2_**: Check the [Quantification Profile](https://github.com/djacob65/RnmrQuant1D/wiki/4%E2%80%90profile%E2%80%90check)
+* **_Step 3_**: Check if the calibration is good with a quality control ([QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/2%E2%80%90QC%E2%80%90QS))
+* **_Step 4_**: Calculate all absolute quantifications
+* **_Step 5_**: Check certain zones or compounds
+
+While the steps 1,2 & 3 have their own dedicated page, the preliminary step, steps 4 & 5 are described below.
+
+<br>
+
 ## Data preparation
 
 The spectra set that serve us as an example concerns 1 wine sample on which we have added compounds dosed with 4 concentration levels. Taking into account the sample without addition, this makes 5 samples with 3 repetitions,  or **15 spectra** in total, acquired using a **noesy sequence** with presaturation on water and ethanol, on a _Bruker 500MHz AVANCE III_ NMR spectrometer.
