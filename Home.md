@@ -6,9 +6,9 @@ This package was initially developed as part of an [ANR project on wine authenti
 
 <br>
 
-## Workflow for the automatic quantification
+## Workflow for 1D proton NMR quantification
 
-The figure below shows the complete workflow for automatic quantification of compounds implemented in the _RnmrQuant1D_ package. 
+The figure below shows the complete workflow for absolute quantification of compounds implemented in the _RnmrQuant1D_ package. 
 
 ![image](https://github.com/user-attachments/assets/964db6a2-1c56-4796-a70d-2a66bc0728e4)
 
