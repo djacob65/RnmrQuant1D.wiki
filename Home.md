@@ -10,7 +10,7 @@ This package was initially developed as part of an [ANR project on wine authenti
 
 The figure below shows the complete workflow for absolute quantification of compounds implemented in the _RnmrQuant1D_ package. 
 
-![image](https://github.com/user-attachments/assets/964db6a2-1c56-4796-a70d-2a66bc0728e4)
+![image](https://github.com/user-attachments/assets/011c8e00-bcca-496b-affb-95d54d795c63)
 
 The approach is based on
 * an internal peak peaking followed by a deconvolution, also called peak fitting.
