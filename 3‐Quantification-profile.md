@@ -79,7 +79,7 @@ In cases where the signal-to-noise ratio is low, _RnmrQuant_ implements a [Savit
 
 * Example of a noisy zone
 
-![image](https://github.com/user-attachments/assets/87105c98-e6c6-4672-80c2-ed516e537e90)
+![image](https://github.com/user-attachments/assets/2e0655ff-ce41-4bdb-b39f-a6914a59bc99)
 
 Wavelet filtering (_filters=1_) finds 3 peaks when in fact there is only one, but it is very noisy. Here, Savitzky-Golay filtering finds only one.
 
