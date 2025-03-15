@@ -10,7 +10,7 @@ To set the quantification profile, it is necessary to identify the peaks relativ
 
 * Example of complete quantification profile with its 4 sections:
 
-![image](https://github.com/user-attachments/assets/5e0d6658-fd7c-4c3c-b865-2b0164ea7fa2)
+![image](https://github.com/user-attachments/assets/cef719bb-3efb-451d-843f-bff7c3ba2b72)
 
 
 Each profile defines the following processing sections :
@@ -74,6 +74,17 @@ The decomposition of the spectrum into a sum of model signals (<i>e.g.</i> pseud
 
 <br>
 
+Before the _peak picking_ step, the **spectra must be filtered to limit the effect of noise**. Nevertheless, the filtering must be gentle enough to preserve the shoulders of overlapping peaks, and efficient enough to eliminate white noise. [Wavelet](https://en.wikipedia.org/wiki/Wavelet) filtering ensures its conditions on spectra with a not too high Signal to Noise ratio. _RnmrQuant1D_ implements a filtering by [Daubechies wavelets](https://en.wikipedia.org/wiki/Daubechies_wavelet) (_filters=1_).
+In cases where the signal-to-noise ratio is low, _RnmrQuant_ implements a [Savitzky-Golay](https://en.wikipedia.org/wiki/Savitzky%E2%80%93Golay_filter) filtering, which is very effective at eliminating noise, but unfortunately does not preserve the shoulders of overlapping peaks (_filters = 2_). This filtering will therefore be reserved for very noisy zones.
+
+* Example of a noisy zone
+
+![image](https://github.com/user-attachments/assets/87105c98-e6c6-4672-80c2-ed516e537e90)
+
+Wavelet filtering (_filters=1_) finds 3 peaks when in fact there is only one, but it is very noisy. Here, Savitzky-Golay filtering finds only one.
+
+<br>
+
 The _peak fitting_ is also preceded by a **baseline correction** (_qbl_ in the fitting parameters)
 
 * Example of a baseline correction applied on the chosen zone of ​​interest (indicated by the double arrow in blue) - Each color represents 3 repetitions of dosed additions. 
@@ -94,7 +105,7 @@ The model spectrum (_blue_) here completely overlaps the original spectrum (_ora
 
 * Example of '_**fitting**_' section 
 
-![image](https://github.com/user-attachments/assets/341a019d-a115-405c-aabd-bb633dedc094)
+![image](https://github.com/user-attachments/assets/41c2cf9b-8a0a-4d9d-aa5e-f0a720e041ab)
 
 This section is used to define the different areas to deconvolve. It can have several lines, and each line has 9 columns.
 
@@ -104,7 +115,7 @@ This section is used to define the different areas to deconvolve. It can have se
 * The **_qbl_** parameter (0 or 1) indicates that a baseline processing will be performed before deconvolution. This type of processing is very effective on small zones and when both ends must be close to zero.
 * The **_asym_** parameter is used to set the maximum value of the asymmetry of the peaks. See above.
 * The **_etamin_** parameter allows to set the minimal Lorentzian proportion in the pseudo-voigt function. See above.
-* The **_addpeaks_** parameter indicates that peaks can be added after a first peak picking if necessary.
+* The **_filters_** parameter parameter indicates what type of filters will be applied to the spectra before peak picking. See above.
 * The **_zone_** parameter must correspond to a quantification zone. See below.
 
 <br>
