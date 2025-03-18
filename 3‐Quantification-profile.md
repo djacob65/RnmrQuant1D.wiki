@@ -74,7 +74,7 @@ The decomposition of the spectrum into a sum of model signals (<i>e.g.</i> pseud
 
 <br>
 
-Before the _peak picking_ step, the **spectra must be filtered to limit the effect of noise**. Nevertheless, the filtering must be gentle enough to preserve the shoulders of overlapping peaks, and efficient enough to eliminate white noise. [Wavelet](https://en.wikipedia.org/wiki/Wavelet) filtering ensures its conditions on spectra with a not too high Signal to Noise ratio. _RnmrQuant1D_ implements a filtering by [Daubechies wavelets](https://en.wikipedia.org/wiki/Daubechies_wavelet) (_filters=1_).
+Before the _peak picking_ step, the **spectra must be filtered to limit the effect of noise**. Nevertheless, the filtering must be gentle enough to preserve the shoulders of overlapping peaks, and efficient enough to eliminate white noise. [Wavelet](https://en.wikipedia.org/wiki/Wavelet) filtering ensures its conditions on spectra with a not too low Signal to Noise ratio. _RnmrQuant1D_ implements a filtering by [Daubechies wavelets](https://en.wikipedia.org/wiki/Daubechies_wavelet) (_filters=1_).
 In cases where the signal-to-noise ratio is low, _RnmrQuant_ implements a [Savitzky-Golay](https://en.wikipedia.org/wiki/Savitzky%E2%80%93Golay_filter) filtering, which is very effective at eliminating noise, but unfortunately does not preserve the shoulders of overlapping peaks (_filters = 2_). This filtering will therefore be reserved for very noisy zones.
 
 * Example of a noisy zone
