@@ -10,8 +10,7 @@ To set the quantification profile, it is necessary to identify the peaks relativ
 
 * Example of complete quantification profile with its 4 sections:
 
-![image](https://github.com/user-attachments/assets/cef719bb-3efb-451d-843f-bff7c3ba2b72)
-
+![image](https://github.com/user-attachments/assets/95d9ffa3-bfa7-4d4b-b7c8-426b9282e802)
 
 Each profile defines the following processing sections :
    * '_**preprocess**_': the preprocessing step, namely the transformation of the _FID_ into the frequency domain (_ppm_)
@@ -36,7 +35,7 @@ In order to improve the 0th order phasing, the average value around the _TMSP_ s
 
 * Example of '_**preprocess**_' section 
 
-![image](https://github.com/user-attachments/assets/5365fe1d-f66f-4424-87c5-25ab7a44b59c)
+![image](https://github.com/user-attachments/assets/38a06f42-741e-4cac-8a52-c019fad7fa82)
 
 This section is used to define the preprocessing of spectra. It must have only one line.
 
@@ -105,7 +104,7 @@ The model spectrum (_blue_) here completely overlaps the original spectrum (_ora
 
 * Example of '_**fitting**_' section 
 
-![image](https://github.com/user-attachments/assets/41c2cf9b-8a0a-4d9d-aa5e-f0a720e041ab)
+![image](https://github.com/user-attachments/assets/540ddc9d-418f-41d7-a668-505153a559ba)
 
 This section is used to define the different areas to deconvolve. It can have several lines, and each line has 9 columns.
 
@@ -115,7 +114,8 @@ This section is used to define the different areas to deconvolve. It can have se
 * The **_qbl_** parameter (0 or 1) indicates that a baseline processing will be performed before deconvolution. This type of processing is very effective on small zones and when both ends must be close to zero.
 * The **_asym_** parameter is used to set the maximum value of the asymmetry of the peaks. See above.
 * The **_etamin_** parameter allows to set the minimal Lorentzian proportion in the pseudo-voigt function. See above.
-* The **_filters_** parameter parameter indicates what type of filters will be applied to the spectra before peak picking. See above.
+* The **_filters_** parameter indicates what type of filters will be applied to the spectra before peak picking. See above.
+* The **_addpeaks_** parameter indicates whether additional peaks should be added to fill "holes", i.e. typically highly overlapping peaks.
 * The **_zone_** parameter must correspond to a quantification zone. See below.
 
 <br>
@@ -168,7 +168,7 @@ Rule 11 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) t
 
 * Example of '_**quantif**_' section 
 
-![image](https://github.com/user-attachments/assets/76cde74a-2daf-4d72-a31c-8100f9b4c60d)
+![image](https://github.com/user-attachments/assets/0737c3f3-8db4-49ae-9812-6264b9e06d85)
 
 This section is used to define the different compounds to be identified for integration followed by quantification. It can have several lines, and each line has 9 columns. A compound can be defined on several lines, and several compounds can be on the same zone.
 
@@ -182,7 +182,7 @@ This section is used to define the different compounds to be identified for inte
 
 * Example of '_**compound**_' section 
 
-![image](https://github.com/user-attachments/assets/1edb1121-fa3c-43a1-8186-3bcc56b3aa5a)
+![image](https://github.com/user-attachments/assets/2a65714b-56ad-4879-99b8-6bc6ba922cc5)
 
 This section gives the molar mass (MW) of the targeted chemical compounds. It has one row per compound.
 
