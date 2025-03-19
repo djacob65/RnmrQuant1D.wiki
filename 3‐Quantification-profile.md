@@ -28,7 +28,7 @@ The **preprocessing** step consists in transforming the _FID_ into the frequency
 
 ![image](https://github.com/user-attachments/assets/cf2f8efd-cc1a-4aa5-8bc8-865f09aabe22)
 
-In order to improve the 0th order phasing, the average value around the _TMSP_ signal (1) must be as close as possible to zero (parameter _MVPZTSP_). Similarly, the average value near zero (2) over a fixed width (parameter _DHZPZRANGE_) must be as close as possible to zero.
+In order to improve the 0th order phasing, the average value around the _TMSP_ signal (1) must be as close as possible to zero (_MVPZTSP_ parameter). Similarly, the average value near zero (2) over a fixed width (_DHZPZRANGE_ parameter) must be as close as possible to zero. Note that the _MVPZTSP_ parameter is mainly used for noesy sequences. With zgpr sequences, it can be set to zero.
 
 
 <br>
