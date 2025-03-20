@@ -26,7 +26,7 @@ The file must be in _TSV_ (Tab-Separated-Value) format. Lines starting with a _#
 
 The **preprocessing** step consists in transforming the _FID_ into the frequency domain (_ppm_). This step is important because it must produce perfectly phased spectra and this automatically, thus freeing itself from operator biases.
 
-![image](https://github.com/user-attachments/assets/cf2f8efd-cc1a-4aa5-8bc8-865f09aabe22)
+![image](https://github.com/user-attachments/assets/e92c92e3-68af-4955-84e6-ccca33f731af)
 
 In order to improve the 0th order phasing, the average value around the _TMSP_ signal (1) must be as close as possible to zero (_MVPZTSP_ parameter). Similarly, the average value near zero (2) over a fixed width (_DHZPZRANGE_ parameter) must be as close as possible to zero. Note that the _MVPZTSP_ parameter is mainly used for noesy sequences. With zgpr sequences, it can be set to zero.
 
