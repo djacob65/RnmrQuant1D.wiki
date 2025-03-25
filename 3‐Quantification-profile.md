@@ -80,7 +80,7 @@ In cases where the signal-to-noise ratio is low, _RnmrQuant_ implements a [Savit
 
 ![image](https://github.com/user-attachments/assets/2e0655ff-ce41-4bdb-b39f-a6914a59bc99)
 
-Wavelet filtering (_filters=1_) finds 3 peaks when in fact there is only one, but it is very noisy. Here, Savitzky-Golay filtering finds only one.
+Peak picking preceded by wavelet filtering (_filters=1_) finds 3 peaks while peak picking preceded by Savitzky-Golay filtering (_filters=2_) finds only one as expected.
 
 <br>
 
