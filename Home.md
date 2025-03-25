@@ -70,7 +70,7 @@ The spectra set can be downloaded at https://sourceforge.net/projects/wapnmr/fil
 
 ## Usage
 
-* **_Note_**: Using a notebook application like [Jupyter](https://jupyter.org/) is very relevant for this type of processing. Indeed, not only does it allow us to easily replay the workflow after changing one or two parameters, but it also allows us to easily save the notebook by preserving the outputs produced with the code and parameters.
+* **_Note_**: Using a notebook application like [Jupyter](https://jupyter.org/) is very relevant for this type of processing. Indeed, not only does it allow us to easily replay the workflow after changing one or two parameters, but it also allows us to easily save the notebook by preserving the outputs produced with the code and parameters. Check out  online a [set of Jupyter notebooks](https://github.com/djacob65/JNBrq1d) using _RnmrQuant1D_.
 
 ### Initialization
 
