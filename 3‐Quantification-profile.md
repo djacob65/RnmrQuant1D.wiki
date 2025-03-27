@@ -124,13 +124,15 @@ This section is used to define the different areas to deconvolve. It can have se
 
 Once the zone of ​​interest has been deconvoluted, it is possible to search the list of peaks in this zone for the targeted chemical compound(s).
 
-<b>Warning</b>: It would be tempting to hypothesize that each resonance resulting from the deconvolution corresponds exactly to the partial or total signature of one of the compounds included in the mixture. But we know that this is not entirely true. Indeed there are many peaks that are either too small at the feet of the large ones, or too overlapped with others, or both, that deconvolution is ineffective in discriminating. 
+<b>Warning</b>: It would be tempting to hypothesize that each resonance resulting from the deconvolution corresponds exactly to the partial or total signature of one of the compounds included in the mixture. But we know that this is not entirely true. Indeed, it must be kept in mind that the adjustment process seeks to mathematically optimize the sum of the peaks to make it match the spectrum as perfectly as possible, without any guarantee that the peaks correspond to a physical reality. 
 
-<b>Advice</b>: This is also why the chosen resonances (_i.e._ the peaks) resulting from deconvolution on which we will rely to identify and then quantify a targeted compound of interest must not be completely overlapped with another resonance that does not belong to the spectral signature of the targeted compound, nor too small at the foot of a large one to be able to be accurately deconvoluted. Similarly, they must respect an intensity level compatible with their quantification (LOQ).
+<b>Advice</b>: The chosen resonances (_i.e._ the peaks) resulting from deconvolution on which we will rely to identify and then quantify a targeted compound of interest must not be completely overlapped with another resonance that does not belong to the spectral signature of the targeted compound. However, in case of peak overlap, those belonging to the targeted compound must be significantly more intense to be able to better discriminate and quantify them precisely. Furthermore, the peaks of the targeted compounds must not be too low in intensity at the foot of a large peak to be able to be deconvoluted accurately. Similarly, they must respect an intensity level compatible with their quantification (LOQ).
 
 * Example of zone of ​​interest with targeted chemical compounds identified
 
 ![image](https://github.com/user-attachments/assets/8e9432fd-6cfe-44f1-a738-ca11c5b613c3)
+
+We see that galactose is clearly identified and will therefore be quantified accurately. Xylose represents a borderline case here, as the intensity of its peaks is barely higher than that of neighboring peaks. The case of alpha-glucose is intermediate: even if correctly identified, we cannot guarantee that it will be quantified with great precision (_i.e._ <5%). Nevertheless, its quantification will be significantly better than with a bucketing approach.
 
 <br>
 
