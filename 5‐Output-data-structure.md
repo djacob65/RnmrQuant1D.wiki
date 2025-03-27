@@ -151,13 +151,14 @@ List of 10
  $ profil_compound:'data.frame':	2 obs. of  2 variables:
 ```
 
-The returned list (named '_out_' here) contains several dataframes:
+The returned list (named '_out_' here) contains several dataframes. The returned list (named "out" here) contains several dataframes. Most of them can be saved, spread across several tabs, within a workbook in XLSX format using the _[save_Results()](https://github.com/djacob65/RnmrQuant1D/wiki/A0%E2%80%90Reference-Manual#method-save_results)_ function.
 
 * '_samples_' : sample tables with extensive metadata
 * '_fitinfos_' : peak fitting information for each zone
+* '_quantif_', '_Int_', '_SNR_' are the result matrices concerning the quantification, the integration and the SNR respectively.
 * '_stds_' : contains information from the calibration profile (see _[QC-QS](https://github.com/djacob65/RnmrQuant1D/wiki/2%E2%80%90QC%E2%80%90QS)_)
 * '_profil_quantif_','_profil_fitting_', '_profil_compound_' : contains information from the different sections of the quantification profile (see _[Quantification profile](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantification-profile)_)
-* '_fP_' : PULCON factor tables for each quantification standard.
+* '_fP_Mat_' : PULCON factor tables for each quantification standard.
 
 <br>
 
@@ -182,7 +183,7 @@ out$fitinfos
 * PULCON factor tables for each quantification standard.
 
 ```
-out$fP
+out$fP_Mat
 ```
 
 ![image](https://github.com/user-attachments/assets/d3996694-0a38-466f-92f5-0b7812876950)
