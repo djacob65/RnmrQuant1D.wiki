@@ -151,7 +151,7 @@ List of 10
  $ profil_compound:'data.frame':	2 obs. of  2 variables:
 ```
 
-The returned list (named '_out_' here) contains several dataframes. The returned list (named "out" here) contains several dataframes. Most of them can be saved, spread across several tabs, within a workbook in XLSX format using the _[save_Results()](https://github.com/djacob65/RnmrQuant1D/wiki/A0%E2%80%90Reference-Manual#method-save_results)_ function.
+The returned list (named "out" here) contains several dataframes. Most of them can be saved, spread across several tabs, within a workbook in XLSX format using the _[save_Results()](https://github.com/djacob65/RnmrQuant1D/wiki/A0%E2%80%90Reference-Manual#method-save_results)_ function.
 
 * '_samples_' : sample tables with extensive metadata
 * '_fitinfos_' : peak fitting information for each zone
