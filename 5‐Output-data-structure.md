@@ -1,4 +1,4 @@
-## Output data structure
+## Organizations and structure of results
 
 The production of results by _RnmrQuant1D_ are stored either in its instance (object) or on disk depending on the type of processing.
 
