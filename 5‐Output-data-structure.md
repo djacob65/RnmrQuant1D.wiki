@@ -4,6 +4,7 @@ The production of results by _RnmrQuant1D_ are stored either in its instance (ob
 
 Below are the details of the lists resulting from the integration of two compounds ('_shikimate_','_tyrosol_') on the same zone (_28_) on a set of 3 repetitions of the same sample (_GLBBI_RB_AJdos-S10_AA1-38_)
 
+<br>
 
 ### 1 - Computation of integrations only
 
