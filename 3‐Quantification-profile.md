@@ -132,7 +132,7 @@ Once the zone of ​​interest has been deconvoluted, it is possible to search 
 
 ![image](https://github.com/user-attachments/assets/8e9432fd-6cfe-44f1-a738-ca11c5b613c3)
 
-We see that galactose is clearly identified and will therefore be quantified accurately. Xylose represents a borderline case here, as the intensity of its peaks is barely higher than that of neighboring peaks. The case of alpha-glucose is intermediate: even if correctly identified, we cannot guarantee that it will be quantified with great precision (_i.e._ <5%). Nevertheless, its quantification will be significantly better than with a bucketing approach.
+We see that galacturonic acid is clearly identified and will therefore be quantified accurately. Xylose represents a borderline case here, as the intensity of its peaks is barely higher than that of neighboring peaks. The case of alpha-glucose is intermediate: even if correctly identified, we cannot guarantee that it will be quantified with great precision (_i.e._ <5%). Nevertheless, its quantification will be significantly better than with a bucketing approach.
 
 <br>
 
