@@ -182,7 +182,7 @@ M
 
 <br>
 
-In the [Complementary tool](https://github.com/djacob65/RnmrQuant1D/wiki/5%E2%80%90Complementary-tool) page we show, using the _NMRProcFlow_ tool, how we can more easily find/verify the right models or rules to identify a targeted compound of interest.
+In the [Complementary tool](https://github.com/djacob65/RnmrQuant1D/wiki/6%E2%80%90Complementary-tool) page we show, using the _NMRProcFlow_ tool, how we can more easily find/verify the right models or rules to identify a targeted compound of interest.
 
 <br>
 <hr>
