@@ -26,7 +26,7 @@ rq1d$RAWDIR <- '/data/Spectra'
 rq1d$TMPDIR <- '/tmp'
 
 # The profile file - in the form of profile-<Type>-<Sequence>-<Field>.txt
-PROFILE_FILENAME <- paste0(paste(c('profile',Type,Sequence,Field),collapse='-'),'.txt')
+PROFILE_FILENAME <- paste0(paste(c('profile',rq1d$TYPE,rq1d$SEQUENCE,rq1d$FIELD),collapse='-'),'.txt')
 PROFILE <- file.path('/data/Profiles', PROFILE_FILENAME)
 rq1d$PROFILE <- rq1d$readProfile(PROFILE)
 
