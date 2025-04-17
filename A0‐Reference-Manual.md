@@ -12,7 +12,7 @@
 
 <h3>Description</h3>
 
-<p>Package dedicated to quantification from 1D NMR spectra, including peak fitting and calibration using standard spectra.
+<p>Package dedicated to 1D proton NMR quantification, including peak fitting and based on external calibration using standard spectra.
 </p>
 
 
@@ -58,6 +58,12 @@ To work, this package needs a number of input files:<br />
 The user can refer to the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/">online tutorial</a> for more details on the structure of the input files, and on the different steps to perform the quantifications, from data preparation to final results.<br />
 <br /> 
 It was implemented based on the object-oriented programming using the R6 class.
+</p>
+
+
+<h3>Super class</h3>
+
+<p><code>RnmrQuant1D::internalClass</code> -&gt; <code>RnmrQuant1D</code>
 </p>
 
 
@@ -131,6 +137,9 @@ It was implemented based on the object-oriented programming using the R6 class.
 <li> <p><a href="#method-RnmrQuant1D-readProfile"><code>RnmrQuant1D$readProfile()</code></a>
 </p>
 </li>
+<li> <p><a href="#method-RnmrQuant1D-get_compound_table"><code>RnmrQuant1D$get_compound_table()</code></a>
+</p>
+</li>
 <li> <p><a href="#method-RnmrQuant1D-get_response_factors"><code>RnmrQuant1D$get_response_factors()</code></a>
 </p>
 </li>
@@ -189,6 +198,15 @@ It was implemented based on the object-oriented programming using the R6 class.
 </p>
 </li></ul>
 
+
+
+<details open><summary>Inherited methods</summary>
+<ul>
+<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="get_Matrix_Stats"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-get_Matrix_Stats'><code>RnmrQuant1D::internalClass$get_Matrix_Stats()</code></a></span></li>
+<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="reorderProfile"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-reorderProfile'><code>RnmrQuant1D::internalClass$reorderProfile()</code></a></span></li>
+<li><span class="pkg-link" data-pkg="RnmrQuant1D" data-topic="internalClass" data-id="saveProfile"><a href='../../RnmrQuant1D/html/internalClass.html#method-internalClass-saveProfile'><code>RnmrQuant1D::internalClass$saveProfile()</code></a></span></li>
+</ul>
+</details>
 
 <hr>
 <a id="method-RnmrQuant1D-new"></a>
@@ -326,7 +344,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h5>Usage</h5>
 
-<div class="r"><pre>RnmrQuant1D$check_profile(verbose = FALSE)</pre></div>
+<div class="r"><pre>RnmrQuant1D$check_profile(zones = NULL, verbose = FALSE)</pre></div>
 
 
 
@@ -335,6 +353,8 @@ It was implemented based on the object-oriented programming using the R6 class.
 <div class="arguments">
 
 <dl>
+<dt><code>zones</code></dt><dd><p>specifies the zone(s) to be checked</p>
+</dd>
 <dt><code>verbose</code></dt><dd><p>Display the success message if TRUE</p>
 </dd>
 <dt><code>self</code></dt><dd><p>The RnmrQuant1D instance</p>
@@ -489,7 +509,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 <div class="arguments">
 
 <dl>
-<dt><code>PROFILE</code></dt><dd><p>the qualification profile filename</p>
+<dt><code>PROFILE</code></dt><dd><p>the quantification profile filename</p>
 </dd>
 <dt><code>self</code></dt><dd><p>The RnmrQuant1D instance</p>
 </dd>
@@ -502,6 +522,44 @@ It was implemented based on the object-oriented programming using the R6 class.
 <h5>Returns</h5>
 
 <p>the qualification profile object
+</p>
+
+
+<hr>
+<a id="method-RnmrQuant1D-get_compound_table"></a>
+
+
+
+<h4>Method <code>get_compound_table()</code></h4>
+
+<p>Gets the compounds by zone from the quantification profile.
+</p>
+
+
+<h5>Usage</h5>
+
+<div class="r"><pre>RnmrQuant1D$get_compound_table(zones = NULL)</pre></div>
+
+
+
+<h5>Arguments</h5>
+
+<div class="arguments">
+
+<dl>
+<dt><code>zones</code></dt><dd><p>the quantification zones</p>
+</dd>
+<dt><code>self</code></dt><dd><p>The RnmrQuant1D instance</p>
+</dd>
+</dl>
+
+</div>
+
+
+
+<h5>Returns</h5>
+
+<p>a dataframe with 2 columns : zones &amp; compounds
 </p>
 
 
@@ -969,7 +1027,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h5>Returns</h5>
 
-<p>The resulting object (fP) will be stored in the RnmrQuant1D instance.
+<p>he resulting object (fP) will be stored in the RnmrQuant1D instance.
 </p>
 
 
@@ -1302,14 +1360,15 @@ It was implemented based on the object-oriented programming using the R6 class.
 </p>
 
 
-<hr>
-
 <h3>References</h3>
 
 <p>Guillaume Leleu et al. (2024) Development of a standardized method for metabolite analysis by NMR to assess wine authenticity, IVES Conference Series, OIV, DOI:10.58233/IMGGSIME
 </p>
 <p>Teipel et al. (2020) Application of 1H Nuclear Magnetic Resonance Spectroscopy as Spirit Drinks Screener for Quality and Authenticity Control, Food 9, 1355; doi:10.3390/foods9101355
 </p>
+
+
+</div>
 
 </div>
 
