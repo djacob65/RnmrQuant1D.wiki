@@ -8,7 +8,7 @@ if (!require("BiocManager", quietly = TRUE))
 
 BiocManager::install(c("impute","MassSpecWavelet"), force=TRUE)
 
-# only if some troobles to install Rnmr1D, try again by uncommenting the following line
+# only if some troubles to install Rnmr1D, try again by uncommenting the following line
 # install.packages('igraph', repos='http://cran.rstudio.com')
 
 if (!require("devtools")) install.packages("devtools")
