@@ -1,4 +1,4 @@
-### PULCON factor
+## PULCON factor
 
 Analyte concentrations are calculated from the intensities (integrals) of their characteristic resonances using the PULCON method (Pulse Length Based Concentration Determination). Basically, this well proven method uses an external standard of known concentration(s) to determine the NMR spectrometer’s response to a specific number of resonating nuclei under given acquisition conditions. This normalised response/sensitivity is called the PULCON factor and its equation is given below:
 
@@ -17,7 +17,7 @@ K must in principle be identical for all spectra (samples, QC & QS)
 
 <br>
 
-### Calibration table
+## Calibration table
 
 * The calibration table should contain exactly **7 columns**, namely '_**Type**_', '_**Compound**_', '_**MW**_', '_**NH**_', '_**MC**_', '_**PPM1**_' and '_**PPM2**_'.  The '_**Type**_' column indicates whether it concerns a quality control (QC) or a quantification standard (QS). '_**Compound**_' is the compound name. '_**MW**_', '_**NH**_' and '_**MC**_' are involved in the PULCON factor equation and therefore correspond to the indications given above. '_**PPM1**_' and '_**PPM2**_' is the corresponding range on the spectrum for deconvolution.
 
@@ -28,7 +28,7 @@ _**Note**_: In the table below, the units of concentrations are in _**mg/l**_. B
 <br>
 <br>
 
-### Example of RnmrQuant1D session for QC-QS checking
+## Example of RnmrQuant1D session for QC-QS checking
 
 * To be able to achieve insights into the quantitative composition of samples,  we proceed to calculate the [PULCON](https://pmc.ncbi.nlm.nih.gov/articles/PMC8982991/) correction factor for samples of both quantification standards (QS) and quality controls (QC).
 
