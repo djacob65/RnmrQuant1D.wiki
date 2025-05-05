@@ -1,4 +1,4 @@
-### Quantification profile check
+## Quantification profile check
 
 In case you only want to perform a quantification profile check by integrating the patterns and visualizing them, the following notebook describes all the steps for this.
 
