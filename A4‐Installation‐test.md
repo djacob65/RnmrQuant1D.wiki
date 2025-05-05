@@ -1,4 +1,4 @@
-### Installation test
+## Installation test
 
 * performed on [Google Colab](https://colab.research.google.com/drive/10HnEXK5Y1EU5kpaFyaSm6rmhou6diivU)
 
