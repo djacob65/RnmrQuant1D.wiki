@@ -1,4 +1,4 @@
-### Introduction 
+## Introduction 
 
 The file called quantification profile allows us to configure all the steps of spectrum processing, namely from preprocessing to identification and integration, then to quantification of the targeted chemical compounds in the sample. This quantification profile is highly dependent on the following conditions :
 
@@ -22,7 +22,7 @@ The file must be in _TSV_ (Tab-Separated-Value) format. Lines starting with a _#
 
 <br>
 
-### Spectra preprocessing 
+## Spectra preprocessing 
 
 The **preprocessing** step consists in transforming the _FID_ into the frequency domain (_ppm_). This step is important because it must produce perfectly phased spectra and this automatically, thus freeing itself from operator biases.
 
@@ -48,7 +48,7 @@ This section is used to define the preprocessing of spectra. It must have only o
  
 <br>
 
-### Peak Fitting 
+## Peak Fitting 
 
 The **peak fitting** step consists of deconvolving zones of interest in order to obtain the model of each peak in the zone. The figure below shows the type of model chosen as well as its parameters:
 
@@ -120,7 +120,7 @@ This section is used to define the different areas to deconvolve. It can have se
 
 <br>
 
-### Peak Quantification
+## Peak Quantification
 
 Once the zone of ​​interest has been deconvoluted, it is possible to search the list of peaks in this zone for the targeted chemical compound(s).
 
@@ -194,7 +194,7 @@ This section gives the molar mass (MW) of the targeted chemical compounds. It ha
 
 <br>
 
-### **Additional information** 
+## Additional information
 
 In the [profile-check](https://github.com/djacob65/RnmrQuant1D/wiki/4%E2%80%90profile%E2%80%90check) page, we show how to only perform a quantification profile check by integrating the patterns and visualizing them.
 
