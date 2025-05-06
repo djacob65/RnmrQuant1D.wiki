@@ -216,7 +216,8 @@ Do quantification ...
  15 out of  15 - GLBBI_RB_AJdos-S3_AA5-1c expno =  6 ...OK - duration = 4.69, remaining time =    0 sec
 ```
 
-See the [output data structure](https://github.com/djacob65/RnmrQuant1D/wiki/5%E2%80%90Output-data-structure) and an [example of log for samples](https://github.com/djacob65/RnmrQuant1D/wiki/A2%E2%80%90Example-of-log-for-samples)
+See the [output data structure](https://github.com/djacob65/RnmrQuant1D/wiki/5%E2%80%90Output-data-structure) 
+and an [example of log for samples](https://github.com/djacob65/RnmrQuant1D/wiki/A2%E2%80%90Example-of-log-for-samples)
 
 <br>
 
