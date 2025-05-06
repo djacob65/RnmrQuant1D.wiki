@@ -50,7 +50,7 @@ The spectra set can be downloaded at https://sourceforge.net/projects/wapnmr/fil
 <li><b>Spectra</b>: set of spectra concerning the samples. There may be for the same sample several repetitions acquired according to one or more sequences (<i>zgpr</i>, <i>noesy</i>).</li>
 <li><b>QC-QS</b>: QC-QS: set of spectra concerning quality control (QC) and quantification standards (QS). Similarly, there may be several repetitions acquired according to one or more sequences (<i>zgpr</i>, <i>noesy</i>).</li>
 <li><b>Metadata</b>: Files describing the spectral data, namely the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/1%E2%80%90Samples" target="_about">samples</a> and the <a href="https://github.com/djacob65/RnmrQuant1D/wiki/2%E2%80%90QC%E2%80%90QS" target="_about">QC-QS</a>. Both of these files are in <i>TSV</i> (tab separated values) format.</li>
-<li><b>Profiles</b>: Files containing the parameters for deconvolution and quantification, zone by zone. These files will be called <a href="https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90quantification-profile" target="_about">"quantification profile"</a> hereinafter.</li>
+<li><b>Profiles</b>: Files containing the parameters for deconvolution and quantification, zone by zone. These files will be called <a href="https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantification-profile" target="_about">"quantification profile"</a> hereinafter.</li>
 </ul>
 </td></tr></table>
 
