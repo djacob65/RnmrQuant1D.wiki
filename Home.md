@@ -343,6 +343,7 @@ rq1d$plot_spectra(7, 'myo-inositol', plotmodel=TRUE, plotTrueSpec=FALSE, plotzon
 **References**
 
    * Guillaume Leleu et al. (2024) Development of a standardized method for metabolite analysis by NMR to assess wine authenticity, IVES Conference Series, OIV, [DOI:10.58233/IMGGSIME](https://doi.org/10.58233/IMGGSIME)
+   * Daniel Jacob. RnmrQuant1D: a package dedicated to 1D proton NMR quantification. 17 JS RFMF - Juin 2025, Paris (France). [⟨hal-05157597⟩](https://hal.inrae.fr/hal-05157597v1)
    * Teipel et al. (2020) Application of 1H Nuclear Magnetic Resonance Spectroscopy as Spirit Drinks Screener for Quality and Authenticity Control, Food 9, 1355; [doi:10.3390/foods9101355](https://doi.org/10.3390/foods9101355)
 
 <br>
