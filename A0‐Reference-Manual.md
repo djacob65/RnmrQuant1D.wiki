@@ -100,6 +100,8 @@ It was implemented based on the object-oriented programming using the R6 class.
 </dd>
 <dt><code>QStype</code></dt><dd><p>Identifier of the Quantification Standards (QS) in the calibration profile (1st column - default = &quot;QS&quot;)</p>
 </dd>
+<dt><code>RAWDIR_SLIST</code></dt><dd><p>Spectra list in RAWDIR directory - internally initialized</p>
+</dd>
 </dl>
 
 </div>
@@ -862,7 +864,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h5>Usage</h5>
 
-<div class="r"><pre>RnmrQuant1D$get_Matrix_CV(MatInt = NULL, nbrep = 3)</pre></div>
+<div class="r"><pre>RnmrQuant1D$get_Matrix_CV(MatInt = NULL)</pre></div>
 
 
 
@@ -872,8 +874,6 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <dl>
 <dt><code>MatInt</code></dt><dd><p>The integration matrix. If NULL, it will be fetched from the the RnmrQuant1D instance. See <a href="#method-RnmrQuant1D-get_Matrix_Integrals"><code>get_Matrix_Integrals()</code></a>.</p>
-</dd>
-<dt><code>nbrep</code></dt><dd><p>the number of repetition. default=3.</p>
 </dd>
 <dt><code>self</code></dt><dd><p>The RnmrQuant1D instance</p>
 </dd>
@@ -936,7 +936,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 
 <h4>Method <code>view_spectra()</code></h4>
 
-<p>Plots the ppm range defined by 'RnmrQuant1D$ppm_range', the latter being positioned by the zone(s) chosen when calculating the integrations by <a href="#method-RnmrQuant1D-proc_Integrals"><code>proc_Integrals()</code></a>.
+<p>Plots the ppm range defined by 'RnmrQuant1D$ppm_range', the latter being positioned by the zone(s) chosen when calculating the integrations by <a href="#method-RnmrQuant1D-proc_Integrals"><code>proc_Integrals()</code></a>. The graph superimposes several spectra, namely the original spectrum, the model spectrum resulting from the deconvolution, as well as all the patterns corresponding to the compounds identified according to the profile in the preselected zone(s).
 </p>
 
 
@@ -948,7 +948,12 @@ It was implemented based on the object-oriented programming using the R6 class.
   plotTrueSpec = TRUE,
   plotzones = TRUE,
   tags = "none",
+  showlegend = TRUE,
   legendhoriz = FALSE,
+  showgrid = TRUE,
+  title = NULL,
+  colspecs = NULL,
+  colcpmds = NULL,
   verbose = FALSE
 )</pre></div>
 
@@ -959,7 +964,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 <div class="arguments">
 
 <dl>
-<dt><code>id</code></dt><dd><p>the order number of the spectrum in the sample table.</p>
+<dt><code>id</code></dt><dd><p>Either the order number (numeric) of the spectrum in the sample table or the samplecode (string), i.e the 2nd column in the sample table.</p>
 </dd>
 <dt><code>plotmodel</code></dt><dd><p>If TRUE, plot the model based on the deconvolution.</p>
 </dd>
@@ -969,9 +974,19 @@ It was implemented based on the object-oriented programming using the R6 class.
 </dd>
 <dt><code>tags</code></dt><dd><p>add an arrow annotation on each peak resulting from the deconvolution. Among the possible values: 1) 'id' adds the number of the compound to which the peak belongs, 2) 'name' adds the name of the compound to which the peak belongs, 'auto' adds either the number if multiple zones, or the name of the compound, 3) 'none' adds no arrow annotation.</p>
 </dd>
+<dt><code>showlegend</code></dt><dd><p>If TRUE, show the legend</p>
+</dd>
 <dt><code>legendhoriz</code></dt><dd><p>Put the legend at the bottom (TRUE) or at the left (FALSE) of the graph</p>
 </dd>
-<dt><code>verbose</code></dt><dd><p>If TRUE, The peak list is displayed</p>
+<dt><code>showgrid</code></dt><dd><p>If TRUE, show the grid on the background</p>
+</dd>
+<dt><code>title</code></dt><dd><p>If NULL, the title will be the sample code. Otherwise, it will be the specified string. If you don't want a title, enter an empty string.</p>
+</dd>
+<dt><code>colspecs</code></dt><dd><p>specifies the array of colors for the original spectrum and the model. Only the two first colors will be used.</p>
+</dd>
+<dt><code>colcpmds</code></dt><dd><p>specifies the array of colors for the compounds (i.e. patterns). If the number of colors specified is not sufficient, the colors will be repeated.</p>
+</dd>
+<dt><code>verbose</code></dt><dd><p>If TRUE, The peak list will be displayed</p>
 </dd>
 <dt><code>self</code></dt><dd><p>The RnmrQuant1D instance</p>
 </dd>
@@ -1220,7 +1235,7 @@ It was implemented based on the object-oriented programming using the R6 class.
 <div class="arguments">
 
 <dl>
-<dt><code>id</code></dt><dd><p>The order number of the spectrum in the sample table</p>
+<dt><code>id</code></dt><dd><p>Either the order number (numeric) of the spectrum in the sample table or the samplecode (string), i.e the 2nd column in the sample table.</p>
 </dd>
 <dt><code>compound</code></dt><dd><p>The compound name taken from quantpars$cmpdlist in the RnmrQuant1D instance.</p>
 </dd>
