@@ -246,7 +246,7 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 * **Results file in XLSX format** generated automatically with several tabs
 
-![image](https://github.com/user-attachments/assets/fb7cd9d8-5187-447e-80e2-4cf4a92a11bf)
+![image](https://github.com/user-attachments/assets/e8af7c85-d9c5-480c-9b82-54b7cf87a851)
 
 1. The table of samples with several information including the width at half-height of the TMSP
 2. The table of integrations Samples X Compounds 
@@ -321,7 +321,7 @@ rq1d$plot_spectra(4, 'valine', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FAL
                   tags='id', legendhoriz=TRUE, verbose=TRUE)
 ```
 
-![image](https://github.com/user-attachments/assets/214b594f-76b5-43e6-9bf4-7654b258dee3)
+![image](https://github.com/user-attachments/assets/2fbdcc03-fe5f-4dec-90b8-543821cf513f)
 
 <br>
 
@@ -332,8 +332,7 @@ rq1d$plot_spectra(4, 'valine', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FAL
 rq1d$plot_spectra(7, 'myo-inositol', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
                   tags='id', legendhoriz=TRUE, verbose=TRUE)
 ```
-
-![image](https://github.com/user-attachments/assets/e598255c-e7fd-47b9-b924-ec15a140a95b)
+![image](https://github.com/user-attachments/assets/df1e5eff-ded8-4a85-89b5-52f3d67a6651)
 
 <br>
 <hr>
