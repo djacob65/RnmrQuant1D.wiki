@@ -73,6 +73,8 @@ str(rq1d$specList[[1]])
 ```
 List of 15
  $ samplename: chr "GLBBI_RB_AJdos-S10_AA1-38"
+ $ samplecode: chr "GLBBI_RB_AJdos-S10_AA1-38-2"
+ $ sampleidx : num 1
  $ expno     : chr "2"
  $ path      : chr "C:/Workdir/Metabolomic/WAP-NMR/Vin_Test/500_AD/S10-AA1/GLBBI_RB_AJdos-S10_AA1-38/2"
  $ acq       :List of 21
