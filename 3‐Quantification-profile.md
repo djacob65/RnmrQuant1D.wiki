@@ -10,7 +10,7 @@ To set the quantification profile, it is necessary to identify the peaks relativ
 
 * Example of complete quantification profile with its 4 sections:
 
-![image](https://github.com/user-attachments/assets/c2288543-09ce-4b9f-a4b9-59487ce380bc)
+![image](https://github.com/user-attachments/assets/e64a6614-fa5a-4f00-abdc-042d2e428255)
 
 Each profile defines the following processing sections :
    * '_**preprocess**_': the preprocessing step, namely the transformation of the _FID_ into the frequency domain (_ppm_)
@@ -35,7 +35,7 @@ In order to improve the 0th order phasing, the average value around the _TMSP_ s
 
 * Example of '_**preprocess**_' section 
 
-![image](https://github.com/user-attachments/assets/3b5ac07a-6797-47df-aa22-696f22e6653e)
+![image](https://github.com/user-attachments/assets/9e83b62c-599b-4caf-9b82-36c394e8bace)
 
 This section is used to define the preprocessing of spectra. It must have only one line.
 
@@ -103,7 +103,7 @@ The model spectrum (_blue_) here completely overlaps the original spectrum (_ora
 
 * Example of '_**fitting**_' section 
 
-![image](https://github.com/user-attachments/assets/83b181fe-000b-4658-8f04-3043837e418b)
+![image](https://github.com/user-attachments/assets/5b3cf31d-f5e6-4376-bc99-f94587cc0f1c)
 
 This section is used to define the different areas to deconvolve. It can have several lines, and each line has 9 columns.
 
@@ -145,14 +145,14 @@ The table below describes the _patterns_ and _rules_, specifying the parameters 
 
 Pattern/Rule | Description | P1 | P2 | P3 
 --- | --- | --- | --- |---
-b | Find 'nbpeaks' peaks in the ppm range ppm1,ppm2. nbpeaks=0 means all peaks. The optional parameter 'ratioPN' specifies a limit for peak intensities given as peak-to-noise ratio. | ppm1 | ppm2 | nbpeaks,\<ratioPN\>
+b | Find 'nbpeaks' peaks in the ppm range ppm1,ppm2. nbpeaks=0 means all peaks. The optional parameter 'ratioPN' (5 as the default) specifies a limit for peak intensities given as peak-to-noise ratio. | ppm1 | ppm2 | nbpeaks,\<ratioPN\>
 s | Find a singulet with the central value at ppm0 within the dppm tolerance,  at the specified rank | ppm0 | dppm | rank
-d | Find a doublet with the central value at ppm0 and J as the coupling value based on the specified criterion. The optional parameter 'ratio' specifies a limit for the ratio of peak intensities. The optional parameter 'dJ' specifies a tolerance limit for the coupling value. | ppm0 | J | criterion,\<ratio\>,\<dJ\>
-t | Find a triplet with the central value at ppm0 and J as the coupling value based on the specified criterion. The optional parameter 'ratio' specifies a limit for the ratio of the intensities of the two side peaks. The optional parameter 'dJ' specifies a tolerance limit for the coupling value. | ppm0 | J | criterion,\<ratio\>,\<dJ\>
-q | Find a quadruplet with the central value at ppm0 and J as the coupling value. If 'ratio' is non-zero, it specifies the limit of the ratio of peak intensities. | ppm0 | J | 0 or ratio
+d | Find a doublet with the central value at ppm0 and J as the coupling value based on the specified criterion. The optional parameter 'ratio' (1.4 as the default) specifies a limit for the ratio of peak intensities. The optional parameter 'dJ' (0.3 as the default) specifies a tolerance limit for the coupling value. | ppm0 | J | criterion,\<ratio\>,\<dJ\>
+t | Find a triplet with the central value at ppm0 and J as the coupling value based on the specified criterion. The optional parameter 'ratio' (1.3 as the default) specifies a limit for the ratio of the intensities of the two side peaks. The optional parameter 'dJ' (0.35 as the default) specifies a tolerance limit for the coupling value. | ppm0 | J | criterion,\<ratio\>,\<dJ\>
+q | Find a quadruplet with the central value at ppm0 and J as the coupling value. If 'ratio' is non-zero, it specifies the limit of the ratio of peak intensities (3 as the default) | ppm0 | J | 0 or ratio
 m | Find a quintet with the central value at ppm0 and J as the coupling value | ppm0 | J | 0
 m2 | Find a septet with the central value at ppm0 and J as the coupling value | ppm0 | J | 0
-dd | Find a doublet of doublet with the central value at ppm0 and J1,J2 as coupling values based on the specified criterion. The optional parameter 'ratio' specifies the limit of the ratio of peak intensities. | ppm0 | J1,J2 | criterion,\<ratio\> 
+dd | Find a doublet of doublet with the central value at ppm0 and J1,J2 as coupling values based on the specified criterion. The optional parameter 'ratio' (2.2 as the default) specifies the limit of the ratio of peak intensities. | ppm0 | J1,J2 | criterion,\<ratio\> 
 Rule r1 | Among the peaks having a S/N greater than 25 (default), take the nth peak (rank>0) in increasing ppm order, otherwise (rank<0) in decreasing ppm order | ppm1 | ppm2 | rank
 Rule r2 | Among the peaks having a S/N greater than 25 (default), take the first peak which is distant at least Jmin Hz but not more than Jmax Hz from the first peak of the selected ppm interval. If Jmin is positive, consider the first peak from the smallest ppm, otherwise from the largest ppm. Jmax will have automatically the same sign that Jmin | ppm1 | ppm2 | Jmin,Jmax
 Rule r3 | Among doublets that have a ratio between intensities lower or equal to ratio, take one which has the greatest intensity | ppm0 | J | ratio 
@@ -166,7 +166,7 @@ Rule r8 | find 'nbpeaks' consecutive peaks having a coupling value equal to 'J' 
 
 * Example of '_**quantif**_' section 
 
-![image](https://github.com/user-attachments/assets/49901131-17b3-4e99-951b-50210b92e76a)
+![image](https://github.com/user-attachments/assets/b95a4fca-277f-4e76-99d0-29ec138c342d)
 
 This section is used to define the different compounds to be identified for integration followed by quantification. It can have several lines, and each line has 9 columns. A compound can be defined on several lines, and several compounds can be on the same zone.
 
@@ -182,7 +182,7 @@ This section is used to define the different compounds to be identified for inte
 
 * Example of '_**compound**_' section 
 
-![image](https://github.com/user-attachments/assets/1a3eabef-0765-4d09-a10e-d71a7e68f238)
+![image](https://github.com/user-attachments/assets/4765913c-c72c-439c-baa5-b51152c27185)
 
 This section gives the molar mass (MW) of the targeted chemical compounds. It has one row per compound.
 
