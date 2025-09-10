@@ -946,8 +946,10 @@ It was implemented based on the object-oriented programming using the R6 class.
   id,
   plotmodel = TRUE,
   plotTrueSpec = TRUE,
+  plotresidus = FALSE,
   plotzones = TRUE,
   tags = "none",
+  lw = 2,
   showlegend = TRUE,
   legendhoriz = FALSE,
   showgrid = TRUE,
@@ -970,9 +972,13 @@ It was implemented based on the object-oriented programming using the R6 class.
 </dd>
 <dt><code>plotTrueSpec</code></dt><dd><p>If TRUE, plot the original spectrum without local baseline corrections.</p>
 </dd>
+<dt><code>plotresidus</code></dt><dd><p>If TRUE, plot the residus i.e the difference between the spectrum and the model.</p>
+</dd>
 <dt><code>plotzones</code></dt><dd><p>If TRUE, add a semi-transparent rectangle superimposed on each fit zone.</p>
 </dd>
 <dt><code>tags</code></dt><dd><p>add an arrow annotation on each peak resulting from the deconvolution. Among the possible values: 1) 'id' adds the number of the compound to which the peak belongs, 2) 'name' adds the name of the compound to which the peak belongs, 'auto' adds either the number if multiple zones, or the name of the compound, 3) 'none' adds no arrow annotation.</p>
+</dd>
+<dt><code>lw</code></dt><dd><p>line width in pixels</p>
 </dd>
 <dt><code>showlegend</code></dt><dd><p>If TRUE, show the legend</p>
 </dd>
