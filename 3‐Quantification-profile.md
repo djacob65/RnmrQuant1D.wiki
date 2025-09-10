@@ -77,7 +77,7 @@ In cases where the signal-to-noise ratio is low, _RnmrQuant_ implements a [Savit
 
 * Example of a noisy zone
 
-![image](https://github.com/user-attachments/assets/00412e01-680a-44f8-af9c-97a20115f6f7)
+![image](https://github.com/user-attachments/assets/f996df0b-3add-4095-841a-c31f9981712f)
 
 Peak picking preceded by wavelet filtering (_filters=1_) finds 3 peaks while peak picking preceded by Savitzky-Golay filtering (_filters=3_) finds only one as expected.
 
