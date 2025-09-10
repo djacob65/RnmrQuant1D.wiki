@@ -51,7 +51,7 @@ This section is used to define the preprocessing of spectra. It must have only o
 
 The **peak fitting** step consists of deconvolving zones of interest in order to obtain the model of each peak in the zone. The figure below shows the type of model chosen as well as its parameters:
 
-![image](https://github.com/user-attachments/assets/f68e6030-ef76-4ec3-a6ce-6841bcf7798d)
+![image](https://github.com/user-attachments/assets/fb4b221d-6ab8-4c12-b269-fdd40cf86b98)
 
 The model chosen for the peaks is a pseudo-voigt which is a mixture by summation of a Lorentzian and a Gausian. A parameter allows us to fix the proportion of Lorentzian and therefore by complement to 1, that of the Gausian. Furthermore, the peaks in certain zones impacted by the sequences involving one or more presaturations, may not be symmetrical. This is why a parameter was introduced into the model to take into account a possible asymmetry of the peaks (A.L. Stancik, E.B. Brauns (2008) Vibrational Spectroscopy [doi:10.1016/j.vibspec.2008.02.009](https://doi.org/10.1016/j.vibspec.2008.02.009)).
 
