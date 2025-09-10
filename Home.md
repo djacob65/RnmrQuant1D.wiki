@@ -302,7 +302,7 @@ compound list = valine, isoleucine, threonine, citric acid, myo-inositol
 
 ![image](https://github.com/user-attachments/assets/52f44f58-5caf-4211-924f-48643361cabc)
 
-<b>Note</b>: <i>Some integrations are missing (empty boxes) due to constraints applied to the patterns. For example, valine is sometimes very overlapped by isoleucine (samples 10 and 13). This results in peaks with very strong dissimilarities between them. By applying constraints (by the limiting ratio between the peaks) this avoids having aberrant values ​​by not quantifying the compound.</i>
+<b>Note</b>: <i>Some integrations are missing due to constraints applied to the patterns. For example, valine is sometimes very overlapped by isoleucine (samples 10 and 13). This results in peaks with very strong dissimilarities between them. By applying constraints (by the limiting ratio between the peaks) this avoids having aberrant values ​​by not quantifying the compound. See [Quantification profile](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantification-profile)</i>
 <br>
 
 * We must first **retrieve into the RnmrQuant1D instance (rq1d object) all the spectral data** stored on disk (see above).
