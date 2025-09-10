@@ -10,7 +10,7 @@ To set the quantification profile, it is necessary to identify the peaks relativ
 
 * Example of complete quantification profile with its 4 sections:
 
-![image](https://github.com/user-attachments/assets/95d9ffa3-bfa7-4d4b-b7c8-426b9282e802)
+![image](https://github.com/user-attachments/assets/c2288543-09ce-4b9f-a4b9-59487ce380bc)
 
 Each profile defines the following processing sections :
    * '_**preprocess**_': the preprocessing step, namely the transformation of the _FID_ into the frequency domain (_ppm_)
@@ -35,16 +35,15 @@ In order to improve the 0th order phasing, the average value around the _TMSP_ s
 
 * Example of '_**preprocess**_' section 
 
-![image](https://github.com/user-attachments/assets/38a06f42-741e-4cac-8a52-c019fad7fa82)
+![image](https://github.com/user-attachments/assets/3b5ac07a-6797-47df-aa22-696f22e6653e)
 
 This section is used to define the preprocessing of spectra. It must have only one line.
 
 * The first column must contain the keyword '**_preprocess_**'.
 * The **_LB_** parameter corresponds to the Line Broadening to be applied to the _FID_.
 * The **_ZFFAC_** parameter corresponds to the Zero Filling. For example, 2 means that the length of the _FID_ is doubled by filling with zeros, and 4 indicates that the operation is repeated.
-* The **_PHC0_** parameter is the value of the zero-order phasing. If zero, then this value will be automatically estimated.
-* The **_MVPZTSP_** parameter indicates that the zero-order phasing will be improved by canceling the average value around the _TMSP_ signal. It is mainly used for _noesy_ sequences. With _zgpr_ sequences, it can be set to zero.
-* The **_DHZPZRANGE_** parameter allows to specify the width of the spectrum in Hz after the _TMSP_ signal that must have a zero average.
+* The **_TSPPHC_** parameter concerns phasing. It is composed of two values ​​separated by a comma. The first value (_MVPZTSP_ parameter) indicates that the zero-order phasing will be improved by canceling the average value around the _TMSP_ signal. The second value  (_DHZPZRANGE_ parameter) allows to specify the width of the spectrum in Hz after the _TMSP_ signal that must have a zero average.
+* The **_CALIBRATION_** parameter allows you to calibrate the spectrum. This means that all ppm values ​​in the rest of the profile will be referenced to the new scale.The setting is composed of four values separated by a comma. The first two correspond to the ppm range containing the peak(s) to be calibrated. The third value corresponds to the new ppm value, and the fourth value corresponds to the shape of the signal to be calibrated: 's' for a singlet, 'd' for a doublet. In the latter case, the central ppm value will be positioned at the ppm value indicated by the third value.
  
 <br>
 
@@ -52,7 +51,7 @@ This section is used to define the preprocessing of spectra. It must have only o
 
 The **peak fitting** step consists of deconvolving zones of interest in order to obtain the model of each peak in the zone. The figure below shows the type of model chosen as well as its parameters:
 
-![image](https://github.com/user-attachments/assets/0b5863f6-1bfd-42b6-a3ee-7f470074d144)
+![image](https://github.com/user-attachments/assets/f68e6030-ef76-4ec3-a6ce-6841bcf7798d)
 
 The model chosen for the peaks is a pseudo-voigt which is a mixture by summation of a Lorentzian and a Gausian. A parameter allows us to fix the proportion of Lorentzian and therefore by complement to 1, that of the Gausian. Furthermore, the peaks in certain zones impacted by the sequences involving one or more presaturations, may not be symmetrical. This is why a parameter was introduced into the model to take into account a possible asymmetry of the peaks (A.L. Stancik, E.B. Brauns (2008) Vibrational Spectroscopy [doi:10.1016/j.vibspec.2008.02.009](https://doi.org/10.1016/j.vibspec.2008.02.009)).
 
@@ -74,13 +73,13 @@ The decomposition of the spectrum into a sum of model signals (<i>e.g.</i> pseud
 <br>
 
 Before the _peak picking_ step, the **spectra must be filtered to limit the effect of noise**. Nevertheless, the filtering must be gentle enough to preserve the shoulders of overlapping peaks, and efficient enough to eliminate white noise. [Wavelet](https://en.wikipedia.org/wiki/Wavelet) filtering ensures its conditions on spectra with a not too low Signal to Noise ratio. _RnmrQuant1D_ implements a filtering by [Daubechies wavelets](https://en.wikipedia.org/wiki/Daubechies_wavelet) (_filters=1_).
-In cases where the signal-to-noise ratio is low, _RnmrQuant_ implements a [Savitzky-Golay](https://en.wikipedia.org/wiki/Savitzky%E2%80%93Golay_filter) filtering, which is very effective at eliminating noise, but unfortunately does not preserve the shoulders of overlapping peaks (_filters = 2_). This filtering will therefore be reserved for very noisy zones.
+In cases where the signal-to-noise ratio is low, _RnmrQuant_ implements a [Savitzky-Golay](https://en.wikipedia.org/wiki/Savitzky%E2%80%93Golay_filter) filtering, which is very effective at eliminating noise, but unfortunately does not preserve the shoulders of overlapping peaks (_filters = 3_). This filtering will therefore be reserved for very noisy zones.
 
 * Example of a noisy zone
 
-![image](https://github.com/user-attachments/assets/2e0655ff-ce41-4bdb-b39f-a6914a59bc99)
+![image](https://github.com/user-attachments/assets/00412e01-680a-44f8-af9c-97a20115f6f7)
 
-Peak picking preceded by wavelet filtering (_filters=1_) finds 3 peaks while peak picking preceded by Savitzky-Golay filtering (_filters=2_) finds only one as expected.
+Peak picking preceded by wavelet filtering (_filters=1_) finds 3 peaks while peak picking preceded by Savitzky-Golay filtering (_filters=3_) finds only one as expected.
 
 <br>
 
@@ -104,7 +103,7 @@ The model spectrum (_blue_) here completely overlaps the original spectrum (_ora
 
 * Example of '_**fitting**_' section 
 
-![image](https://github.com/user-attachments/assets/540ddc9d-418f-41d7-a668-505153a559ba)
+![image](https://github.com/user-attachments/assets/83b181fe-000b-4658-8f04-3043837e418b)
 
 This section is used to define the different areas to deconvolve. It can have several lines, and each line has 9 columns.
 
@@ -146,45 +145,44 @@ The table below describes the _patterns_ and _rules_, specifying the parameters 
 
 Pattern/Rule | Description | P1 | P2 | P3 
 --- | --- | --- | --- |---
-b | Find 'nbpeaks' peaks in the ppm range ppm1,ppm2. nbpeaks=0 means all peaks.  | ppm1 | ppm2 | nbpeaks
+b | Find 'nbpeaks' peaks in the ppm range ppm1,ppm2. nbpeaks=0 means all peaks. The optional parameter 'ratioPN' specifies a limit for peak intensities given as peak-to-noise ratio. | ppm1 | ppm2 | nbpeaks,\<ratioPN\>
 s | Find a singulet with the central value at ppm0 within the dppm tolerance,  at the specified rank | ppm0 | dppm | rank
-d | Find a doublet with the central value at ppm0 and J as the coupling value based on the specified criterion | ppm0 | J | criterion
-t | Find a triplet with the central value at ppm0 and J as the coupling value based on the specified criterion | ppm0 | J | criterion
-q | Find a quadruplet with the central value at ppm0 and J as the coupling value | ppm0 | J | 0
+d | Find a doublet with the central value at ppm0 and J as the coupling value based on the specified criterion. The optional parameter 'ratio' specifies a limit for the ratio of peak intensities. The optional parameter 'dJ' specifies a tolerance limit for the coupling value. | ppm0 | J | criterion,\<ratio\>,\<dJ\>
+t | Find a triplet with the central value at ppm0 and J as the coupling value based on the specified criterion. The optional parameter 'ratio' specifies a limit for the ratio of the intensities of the two side peaks. The optional parameter 'dJ' specifies a tolerance limit for the coupling value. | ppm0 | J | criterion,\<ratio\>,\<dJ\>
+q | Find a quadruplet with the central value at ppm0 and J as the coupling value. If 'ratio' is non-zero, it specifies the limit of the ratio of peak intensities. | ppm0 | J | 0 or ratio
 m | Find a quintet with the central value at ppm0 and J as the coupling value | ppm0 | J | 0
 m2 | Find a septet with the central value at ppm0 and J as the coupling value | ppm0 | J | 0
-dd | Find a doublet of doublet with the central value at ppm0 and J1,J2 as coupling values | ppm0 | J1,J2 | 0 
-Rule r1 | Among the peaks having a S/N greater than 25 (default), take the nth peak (rank) in increasing ppm order, otherwise in decreasing ppm order | ppm1 | ppm2 | rank 
+dd | Find a doublet of doublet with the central value at ppm0 and J1,J2 as coupling values based on the specified criterion. The optional parameter 'ratio' specifies the limit of the ratio of peak intensities. | ppm0 | J1,J2 | criterion,\<ratio\> 
+Rule r1 | Among the peaks having a S/N greater than 25 (default), take the nth peak (rank>0) in increasing ppm order, otherwise (rank<0) in decreasing ppm order | ppm1 | ppm2 | rank
 Rule r2 | Among the peaks having a S/N greater than 25 (default), take the first peak which is distant at least Jmin Hz but not more than Jmax Hz from the first peak of the selected ppm interval. If Jmin is positive, consider the first peak from the smallest ppm, otherwise from the largest ppm. Jmax will have automatically the same sign that Jmin | ppm1 | ppm2 | Jmin,Jmax
 Rule r3 | Among doublets that have a ratio between intensities lower or equal to ratio, take one which has the greatest intensity | ppm0 | J | ratio 
 Rule r4 | Find the doublet based on the ppm0 and J parameters , then also take the two peaks of greatest intensities located between the two peaks of the doublet | ppm0 | J | dJ
 Rule r5 | Find the doublet according to the parameters ppm0 and J but with the central value ppm0 located in the interval [ppm1, ppm2]. Take the doublet with the highest intensity | ppm0 | J | ppm1,ppm2
-Rule r6 | Find the doublet according to the parameters ppm0 and J but with the J value in the interval J +/- dJ. | ppm0 | J | dJ
-Rule r7 | Find a multiplet having N peaks (nbpeaks) separated by at most D Hz (dist) and at least 1 Hz. Peaks must be contiguous. | ppm1 | ppm2 | nbpeaks,D
-Rule r8 | Take the highest intensity peak in the selected zone. Then if the some peaks are close to the first one in intensity (ratio<2) and in distance (dist Hz) then also take these peaks. | ppm1 | ppm2 | ratio
-Rule r9 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take all peaks in the selected ppm range (ppm1,ppm2) | ppm1 | ppm2 | pzone1,pzone2,p0
-Rule 10 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take the doublet corresponding to ppm0,J. | ppm0 | J | pzone1,pzone2,p0
-Rule 11 | first, align the maximum intensity within a ppm zone (pzone1,pzone2) to the p0 value, then take the highest peak in the selected ppm range (ppm1,ppm2) | ppm1 | ppm2 | pzone1,pzone2,p0
+Rule r6 | Find a multiplet having N peaks (nbpeaks) separated by at most D Hz and at least 1 Hz. Peaks must be contiguous. | ppm1 | ppm2 | nbpeaks,D
+Rule r7 | Take the highest intensity peak in the selected zone. Then if the some peaks are close to the first one in intensity (ratio<2) and in distance (D Hz) then also take these peaks. | ppm1 | ppm2 | ratio,D
+Rule r8 | find 'nbpeaks' consecutive peaks having a coupling value equal to 'J' in the ppm range (e.g shikimic acid). The optional parameter 'snrthres' specifies the peak-to-noise ratio (5 as the default) below which peaks are ignored.   | ppm1 | ppm2 | J,nbpeaks,\<snrthres\>
 
 <br>
 
 * Example of '_**quantif**_' section 
 
-![image](https://github.com/user-attachments/assets/0737c3f3-8db4-49ae-9812-6264b9e06d85)
+![image](https://github.com/user-attachments/assets/49901131-17b3-4e99-951b-50210b92e76a)
 
 This section is used to define the different compounds to be identified for integration followed by quantification. It can have several lines, and each line has 9 columns. A compound can be defined on several lines, and several compounds can be on the same zone.
 
 * The first column must contain the keyword '**_quantif_**'.
 * The second column must contain the name of the compound. This name must also be present in the '**_compound_**' section. See below.
 * The **_Pattern_**, **_P1_**, **_P2_** and **_P3_** parameters are used to define the methods for identifying the compound on the zone. See the table of patterns and rules above.
-* The **_Np_** parameter defines the number of protons corresponding to the identified pattern of the compound.
-* The **_Factor_** parameter is used to apply a correction factor to the integral of the peaks included in the pattern.
+* The **_calibration_** parameter allows you to calibrate the spectrum before applying the rule or searching the pattern. Its format is the same as for the preprocessing section. Equal to zero if no calibration.
+* The **_SNRMIN_** parameter specifiesthe minimum signal-to-noise ratio for the compound to be quantified.
+* The **_NP_** parameter defines the number of protons corresponding to the identified pattern of the compound.
+* The **_CF_** parameter is used to apply a correction factor to the integral of the peaks included in the pattern.
 * The **_zone_** parameter must correspond to a deconvolution zone. See above.
 <br>
 
 * Example of '_**compound**_' section 
 
-![image](https://github.com/user-attachments/assets/2a65714b-56ad-4879-99b8-6bc6ba922cc5)
+![image](https://github.com/user-attachments/assets/1a3eabef-0765-4d09-a10e-d71a7e68f238)
 
 This section gives the molar mass (MW) of the targeted chemical compounds. It has one row per compound.
 
