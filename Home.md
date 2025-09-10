@@ -298,9 +298,9 @@ compound list = valine, isoleucine, threonine, citric acid, myo-inositol
 
 <br>
 
-* Suppose we want to visually check the deconvolution for some quantifications. In the table of integrations shown below, we have framed two cells in red color, corresponding respectively to the compound '**_valine_**' for spectrum **_4_**, and '**_myo-inositol_**' for spectrum **_7_**.
+* Suppose we want to visually check the deconvolution for some quantifications. In the table of integrations shown below, we have framed two cells in red color, corresponding respectively to the compound '**_myo-inositol_**' for spectrum **_1_**, and '**_valine_**' for spectrum **_7_**.
 
-![image](https://github.com/user-attachments/assets/46d89fb3-f2b7-4fd8-a588-3fa348a0482b)
+![image](https://github.com/user-attachments/assets/52f44f58-5caf-4211-924f-48643361cabc)
 
 <b>Note</b>: <i>Some integrations are missing (empty boxes) due to constraints applied to the patterns. For example, valine is sometimes very overlapped by isoleucine (samples 10 and 13). This results in peaks with very strong dissimilarities between them. By applying constraints (by the limiting ratio between the peaks) this avoids having aberrant values ​​by not quantifying the compound.</i>
 <br>
@@ -314,29 +314,29 @@ rq1d$get_spectra_data()
 
 <br>
 
-* Visualization of the **compound 'valine' for spectrum 4**
+* Visualization of the **compound 'myo-inositol' for spectrum 1**
 
 ```r
 colspecs <- c('grey90','#86c1db')
 colcpmds <- c('#5ba8c9','#5b75c9')
 
-# Display the  fit zone corresponding to the compound 'valine' for the spectrum 4
-rq1d$plot_spectra(4, 'valine', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
+# Display the  fit zone corresponding to the compound 'myo-inositol' for the spectrum 1
+rq1d$plot_spectra(1, 'myo-inositol', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
+                  tags='id', legendhoriz=TRUE, colspecs=colspecs, colcpmds=colcpmds, verbose=TRUE)
+```
+![image](https://github.com/user-attachments/assets/df1e5eff-ded8-4a85-89b5-52f3d67a6651)
+
+<br>
+
+* Visualization of the **compound 'valine' for spectrum 7**
+
+```r
+# Display the  fit zone corresponding to the compound 'valine' for the spectrum 7
+rq1d$plot_spectra(7, 'valine', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
                   tags='id', legendhoriz=TRUE, colspecs=colspecs, colcpmds=colcpmds, verbose=TRUE)
 ```
 
 ![image](https://github.com/user-attachments/assets/2fbdcc03-fe5f-4dec-90b8-543821cf513f)
-
-<br>
-
-* Visualization of the **compound 'myo-inositol' for spectrum 7**
-
-```r
-# Display the  fit zone corresponding to the compound 'myo-inositol' for the spectrum 7
-rq1d$plot_spectra(7, 'myo-inositol', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
-                  tags='id', legendhoriz=TRUE, colspecs=colspecs, colcpmds=colcpmds, verbose=TRUE)
-```
-![image](https://github.com/user-attachments/assets/df1e5eff-ded8-4a85-89b5-52f3d67a6651)
 
 <br>
 <hr>
