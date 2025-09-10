@@ -300,8 +300,9 @@ compound list = valine, isoleucine, threonine, citric acid, myo-inositol
 
 * Suppose we want to visually check the deconvolution for some quantifications. In the table of integrations shown below, we have framed two cells in red color, corresponding respectively to the compound '**_valine_**' for spectrum **_4_**, and '**_myo-inositol_**' for spectrum **_7_**.
 
-![image](https://github.com/user-attachments/assets/6541ba8b-5523-4179-b85c-e776118a670d)
+![image](https://github.com/user-attachments/assets/46d89fb3-f2b7-4fd8-a588-3fa348a0482b)
 
+<b>Note</b>: <i>Some integrations are missing (empty boxes) due to constraints applied to the patterns. For example, valine is sometimes very overlapped by isoleucine (samples 10 and 13). This results in peaks with very strong dissimilarities between them. By applying constraints (by the limiting ratio between the peaks) this avoids having aberrant values ​​by not quantifying the compound.</i>
 <br>
 
 * We must first **retrieve into the RnmrQuant1D instance (rq1d object) all the spectral data** stored on disk (see above).
