@@ -46,7 +46,7 @@ samples <- utils::read.table(SAMPLEFILE, sep="\t", header=T,stringsAsFactors=FAL
 ```r
 # Specify a common pattern for the samples to be selected (NULL for no selection)
 #pattern <- NULL
-pattern <- '-(1c|10)'
+pattern <- '-(12|1c)'
 if (!is.null(pattern)) samples <- samples[grep(pattern=pattern, samples[,1], value=FALSE), ]
 cat('Nb samples =',nrow(samples),"\n")
 rq1d$SAMPLES <- samples
@@ -55,8 +55,7 @@ samples
 ```
 Nb samples = 6
 ```
-
-![image](https://github.com/user-attachments/assets/50f642bf-ed98-4faf-8c29-7ab44c014f42)
+![image](https://github.com/user-attachments/assets/823d9177-d522-4e0c-b916-55bb04c008b8)
 
 <br>
 
@@ -82,7 +81,7 @@ OK: the quantification profile format seems correct
     * Selecting only one zone at a time allows you to check each compound separately. However, it is possible to select multiple adjacent zones.
 
 ```r
-zones <- 5
+zones <- 1
 NCPU <- 6
 
 cat('Quantification Zones :', paste(zones,collapse=','),"...\n")
@@ -90,9 +89,9 @@ t <- system.time({ rq1d$proc_Integrals(zones, ncpu=NCPU, verbose=2) })
 t
 ```
 ```
-Quantification Zones : 5 ...
+Quantification Zones : 1 ...
 user     system     elapsed 
- .28       0.08        4.34 
+ .68       0.42       12.78 
 ```
 
 <br>
@@ -119,7 +118,7 @@ SNR <- rq1d$get_Matrix_SNR()
 cat("SNR:\n"); round(SNR)
 ```
 
-![image](https://github.com/user-attachments/assets/cf1b86c1-0a38-4def-9eb9-a9cde72edf19)
+![image](https://github.com/user-attachments/assets/c7c588c9-5405-4672-908c-5de708cf6af2)
 
 <br>
 
@@ -130,8 +129,7 @@ cat("SNR:\n"); round(SNR)
 M <- rq1d$get_Matrix_CV(INT, nbrep=3)
 cat("Repetition CV (%)\n"); print(round(M,2))
 ```
-
-![image](https://github.com/user-attachments/assets/81b88476-0f65-49a6-8eb1-e212a30b7e52)
+![image](https://github.com/user-attachments/assets/a4f97a65-346f-4729-a54d-265f011f33bd)
 
 <br>
 
@@ -144,14 +142,16 @@ width <- 'auto'
 plotTrueSpec <- plotzones <- FALSE
 TAGS <- 'id'
 verbose <- TRUE
+colspecs <- c('grey90','#86c1db')
+colcpmds <- c('#5ba8c9','#5b75c9')
 
 L <- length(unique(samples[,2]))
 i <- 1;
 plotfunc <- function(L, i) {
     fig <- NULL
     if (L>(i-1))
-        fig <- rq1d$displayWidget(rq1d$view_spectra(i, plotTrueSpec=plotTrueSpec, plotzones=plotzones, 
-                                         tags=TAGS, legendhoriz=TRUE, verbose=verbose), width=width)
+        fig <- rq1d$displayWidget(rq1d$view_spectra(i, plotTrueSpec=plotTrueSpec, plotzones=plotzones, tags=TAGS, legendhoriz=TRUE, 
+                                                       colspecs=colspecs, colcpmds=colcpmds, verbose=verbose), width=width)
     i <<- i + 1
     if (!is.null(fig)) fig
 }
@@ -162,8 +162,7 @@ plotfunc(L,i); plotfunc(L,i); plotfunc(L,i); plotfunc(L,i); plotfunc(L,i)
 plotfunc(L,i); plotfunc(L,i); plotfunc(L,i); plotfunc(L,i); plotfunc(L,i)
 plotfunc(L,i); plotfunc(L,i); plotfunc(L,i); plotfunc(L,i); plotfunc(L,i)
 ```
-
-![image](https://github.com/user-attachments/assets/39fd170b-7fc4-49c4-a931-d727398f90da)
+![image](https://github.com/user-attachments/assets/6f89d74d-74aa-4809-87f3-946648ed3922)
 
 _Note : The figure does not represent the actual output which consists of having all spectra one after the other. In order to reduce the size of the figure, the spectra were concatenated in two columns (one for each sample)._
 
@@ -177,8 +176,7 @@ if (ncol(INT)==1) { colnames(M)[ncol(M)-1] <- 'INT';  colnames(M)[ncol(M)] <- 'S
 rownames(M) <- NULL
 M
 ```
-
-![image](https://github.com/user-attachments/assets/5b15367b-d74d-4a49-9d3c-4e18219d2383)
+![image](https://github.com/user-attachments/assets/eef61539-5c84-47a4-b8f8-3c92f0b6f4ee)
 
 <br>
 
