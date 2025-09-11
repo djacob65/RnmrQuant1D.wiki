@@ -104,7 +104,7 @@ Subdirectory 'man' contains invalid file names:
   ‘RnmrQuant1D.html’
 * checking for LF line-endings in source and make files and shell scripts
 * checking for empty or unneeded directories
-* building ‘RnmrQuant1D_1.0.0.tar.gz’
+* building ‘RnmrQuant1D_1.1.0.tar.gz’
 
 Installing package into ‘/usr/local/lib/R/site-library’
 (as ‘lib’ is unspecified)
@@ -196,7 +196,7 @@ attached base packages:
 [1] stats     graphics  grDevices utils     datasets  methods   base     
 
 other attached packages:
-[1] RnmrQuant1D_1.0.0 devtools_2.4.5    usethis_3.1.0    
+[1] RnmrQuant1D_1.1.0 devtools_2.4.5    usethis_3.1.0    
 
 loaded via a namespace (and not attached):
  [1] tidyselect_1.2.1    viridisLite_0.4.2   IRdisplay_1.1      
