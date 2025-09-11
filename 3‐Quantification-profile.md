@@ -162,6 +162,10 @@ Rule r6 | Find a multiplet having N peaks (nbpeaks) separated by at most D Hz an
 Rule r7 | Take the highest intensity peak in the selected zone. Then if the some peaks are close to the first one in intensity (ratio<2) and in distance (D Hz) then also take these peaks. | ppm1 | ppm2 | ratio,D
 Rule r8 | find 'nbpeaks' consecutive peaks having a coupling value equal to 'J' in the ppm range (e.g shikimic acid). The optional parameter 'snrthres' specifies the peak-to-noise ratio (5 as the default) below which peaks are ignored.   | ppm1 | ppm2 | J,nbpeaks,\<snrthres\>
 
+Note: The _criterion_ value for patterns _d_, _t_, and _dd_,  can be either _0_ or _1_.
+* _criterion = 0_ : takes into account the difference in ppm AND the difference in the coupling value
+* _criterion = 1_ : same as criterion 0 AND the difference in the peak intensity ratio
+
 <br>
 
 * Example of '_**quantif**_' section 
