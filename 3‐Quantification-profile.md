@@ -149,9 +149,9 @@ b | Find 'nbpeaks' peaks in the ppm range ppm1,ppm2. nbpeaks=0 means all peaks. 
 s | Find a singulet with the central value at ppm0 within the dppm tolerance,  at the specified rank | ppm0 | dppm | rank
 d | Find a doublet with the central value at ppm0 and J as the coupling value based on the specified criterion. The optional parameter 'ratio' (1.4 as the default) specifies a limit for the ratio of peak intensities. The optional parameter 'dJ' (0.3 as the default) specifies a tolerance limit for the coupling value. | ppm0 | J | criterion,\<ratio\>,\<dJ\>
 t | Find a triplet with the central value at ppm0 and J as the coupling value based on the specified criterion. The optional parameter 'ratio' (1.3 as the default) specifies a limit for the ratio of the intensities of the two side peaks. The optional parameter 'dJ' (0.35 as the default) specifies a tolerance limit for the coupling value. | ppm0 | J | criterion,\<ratio\>,\<dJ\>
-q | Find a quadruplet with the central value at ppm0 and J as the coupling value. If 'ratio' is non-zero, it specifies the limit of the ratio of peak intensities (3 as the default) | ppm0 | J | 0 or ratio
-m | Find a quintet with the central value at ppm0 and J as the coupling value | ppm0 | J | 0
-m2 | Find a septet with the central value at ppm0 and J as the coupling value | ppm0 | J | 0
+q | Find a quadruplet with the central value at ppm0 and J as the coupling value. The optional parameter 'ratio' (3 as the default) specifies a limit for the ratio of peak intensities. The optional parameter 'dJ' (0.3 as the default) specifies a tolerance limit for the coupling value. | ppm0 | J | criterion,\<ratio\>,\<dJ\>
+m | Find a quintet with the central value at ppm0 and J as the coupling value. The optional parameter 'ratio' (1.1 as the default) specifies a limit for the ratio of peak intensities. The optional parameter 'dJ' (0.3 as the default) specifies a tolerance limit for the coupling value. | ppm0 | J | criterion,\<ratio\>,\<dJ\>
+m2 | Find a septet with the central value at ppm0 and J as the coupling value. The optional parameter 'ratio' (1.1 as the default) specifies a limit for the ratio of peak intensities. The optional parameter 'dJ' (0.3 as the default) specifies a tolerance limit for the coupling value.  | ppm0 | J | criterion,\<ratio\>,\<dJ\>
 dd | Find a doublet of doublet with the central value at ppm0 and J1,J2 as coupling values based on the specified criterion. The optional parameter 'ratio' (2.2 as the default) specifies the limit of the ratio of peak intensities. | ppm0 | J1,J2 | criterion,\<ratio\> 
 Rule r1 | Among the peaks having a S/N greater than 25 (default), take the nth peak (rank>0) in increasing ppm order, otherwise (rank<0) in decreasing ppm order | ppm1 | ppm2 | rank
 Rule r2 | Among the peaks having a S/N greater than 25 (default), take the first peak which is distant at least Jmin Hz but not more than Jmax Hz from the first peak of the selected ppm interval. If Jmin is positive, consider the first peak from the smallest ppm, otherwise from the largest ppm. Jmax will have automatically the same sign that Jmin | ppm1 | ppm2 | Jmin,Jmax
@@ -162,7 +162,7 @@ Rule r6 | Find a multiplet having N peaks (nbpeaks) separated by at most D Hz an
 Rule r7 | Take the highest intensity peak in the selected zone. Then if the some peaks are close to the first one in intensity (ratio<2) and in distance (D Hz) then also take these peaks. | ppm1 | ppm2 | ratio,D
 Rule r8 | find 'nbpeaks' consecutive peaks having a coupling value equal to 'J' in the ppm range (e.g shikimic acid). The optional parameter 'snrthres' specifies the peak-to-noise ratio (5 as the default) below which peaks are ignored.   | ppm1 | ppm2 | J,nbpeaks,\<snrthres\>
 
-Note: The _criterion_ value for patterns _d_, _t_, and _dd_,  can be either _0_ or _1_.
+Note: The _criterion_ value for patterns _d_, _t_, _q_, _m_, _m2_, and _dd_,  can be either _0_ or _1_.
 * _criterion = 0_ : takes into account the difference in ppm AND the difference in the coupling value
 * _criterion = 1_ : same as criterion 0 AND the difference in the peak intensity ratio
 
@@ -178,7 +178,7 @@ This section is used to define the different compounds to be identified for inte
 * The second column must contain the name of the compound. This name must also be present in the '**_compound_**' section. See below.
 * The **_Pattern_**, **_P1_**, **_P2_** and **_P3_** parameters are used to define the methods for identifying the compound on the zone. See the table of patterns and rules above.
 * The **_calibration_** parameter allows you to calibrate the spectrum before applying the rule or searching the pattern. Its format is the same as for the preprocessing section. Equal to zero if no calibration.
-* The **_SNRMIN_** parameter specifiesthe minimum signal-to-noise ratio for the compound to be quantified.
+* The **_SNRMIN_** parameter specifies the minimum signal-to-noise ratio for the compound to be quantified.
 * The **_NP_** parameter defines the number of protons corresponding to the identified pattern of the compound.
 * The **_CF_** parameter is used to apply a correction factor to the integral of the peaks included in the pattern.
 * The **_zone_** parameter must correspond to a deconvolution zone. See above.
