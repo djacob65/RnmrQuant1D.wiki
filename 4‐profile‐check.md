@@ -129,7 +129,7 @@ cat("SNR:\n"); round(SNR)
 M <- rq1d$get_Matrix_CV(INT, nbrep=3)
 cat("Repetition CV (%)\n"); print(round(M,2))
 ```
-![image](https://github.com/user-attachments/assets/a4f97a65-346f-4729-a54d-265f011f33bd)
+![image](https://github.com/user-attachments/assets/c10680e8-1c86-41fa-9c6d-e32afebba76c)
 
 <br>
 
