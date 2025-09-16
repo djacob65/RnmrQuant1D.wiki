@@ -11,31 +11,26 @@ With the help of the [NMRProcFlow](https://nmrprocflow.org/) tool, we can more e
 
 The set of spectra that serve as an example concerns 50 wine samples with 3 repetitions each, or 150 spectra acquired using a _noesy sequence_ with presaturation on water and ethanol, on a _Bruker 500MHz Advance III_ NMR spectrometer. Depending on the samples, measured compounds were added according to 4 concentration levels.
 
+After loading the spectra into NMRProcFlow, we zoom in on the area corresponding to the compounds '**valine**' and '**isoleucine**'. The pattern we are interested in here is the valine doublet.
 
-After loading the spectra into _NMRProcFlow_, we zoom in on the zone corresponding to the compound '**_myo-inositol_**'. The pattern we are interested in is a triplet.
+![image](https://github.com/user-attachments/assets/e09d11e8-13cc-4505-8c3d-0e1ddac0784b)
 
-![image](https://github.com/user-attachments/assets/9bda395b-2211-492d-9e28-3fe00e681ed5)
-
-To select the triplet via _RnmrQuant1D_, we could have used the dedicated pattern, namely '**_t_**' for which we specify the central PPM value (**_ppm0_**) as well as the coupling value (**_J_**). But as we can see on the spectra, there are shifts between the different samples, but especially the triplet is covered by other compounds. So here, we rather choose the rule '**_r9_**' which does the following tasks:
-
-    * first, align the maximum intensity in a ppm zone (pzone1,pzone2) to the p0 value,
-    * then take all the peaks in the selected ppm range (ppm1,ppm2)
+To identify and then quantify valine via RnmrQuant1D, a doublet (**_d_**) can be specified as a pattern by specifying the central PPM value  (**_ppm0_**) and the coupling value (**_J_**). But what we propose to do here is to first calibrate the spectra on one of the peaks, then specify the areas corresponding to the peaks taken separately.
 
 <br>
 
 * **1 - PPM calibration**
 
-To align the maximum intensity in a ppm zone (_pzone1, pzone2_) to the _p0_ value, we calibrate all the spectra. The calibration ppm value is of course be _p0_.
+To align the maximum intensity of a singulet (_s_) in a ppm zone (_pzone1, pzone2_) to the _p0_ value, we calibrate all the spectra. The calibration ppm value is of course be _p0_.
 In our case, we calibrate on the peak that is not overlapped by others compounds. We select with the mouse the zone including the same peak present on all the spectra then copy-paste the selected values ​​in the corresponding box of the form (see '[Interactive data processing](https://nmrprocflow.org/c3)' on how to process). We then put in the _p0_ value in the corresponding box. Finally we launch the alignment.
 
-
-![image](https://github.com/user-attachments/assets/482fc102-5ceb-4aa7-92f2-620d2dc9c3a6)
+![image](https://github.com/user-attachments/assets/d28013d8-8f65-4a8f-9232-060b2919b565)
 
 <br>
 
-If the alignment seems correct, then we have our parameters to put in _P3_ column, namely _pzone1_, _pzone2_ and _p0_. Here the values ​​are _3.272, 3.282_ and _3.278_.
+If the alignment seems correct, then we have our parameters to put in '_calibration_' column, namely pzone1, pzone2, p0 and 's'. Here the values ​​are '_0.985,0.992,0.989,s_'.
 
-![image](https://github.com/user-attachments/assets/82028b67-eeae-4e3d-8877-24a270a3be9c)
+![image](https://github.com/user-attachments/assets/d8694291-9db6-41fc-85bd-7d5d0aeb6579)
 
 Note: In case the alignment is not perfect, probably because the selected zone was not the right one, then you have to go back (Undo) and either readjust the zone or change the zone for the calibration.
 
@@ -43,9 +38,9 @@ Note: In case the alignment is not perfect, probably because the selected zone w
 
 * **2 - PPM zone selection**
 
-We have three zone to select corresponding to the 3 peaks of the triplet. For each peak, we select the zone that frames it and only, avoiding selecting other peaks very close. _NMRProcFlow_ gives the ppm values ​​when selecting with the mouse (red box). We can thus note the values ​​and report them in the quantification profile. We thus have a line for each peak.
+We have two zone to select corresponding to the 2 peaks of the doublet. For each peak, we select the zone that frames it and only, avoiding selecting other peaks very close. NMRProcFlow gives the ppm values ​​when selecting with the mouse (red box). We can thus note the values ​​and report them in the quantification profile. We thus have a line for each peak.
 
-![image](https://github.com/user-attachments/assets/17f0fb3e-e967-4a7e-ade8-514956c24b88)
+![image](https://github.com/user-attachments/assets/170fd8d4-f3aa-43e2-8946-d1d66012e7c8)
 
 This is how _NMRProcFlow_ can help you build the quantification profile.
 
@@ -55,11 +50,11 @@ This is how _NMRProcFlow_ can help you build the quantification profile.
 
 Finally, let's illustrate how we can test the baseline processing. We first choose the zone to be processed and then we proceed to the baseline correction using the '**_q-NMR_**' type which is the type of correction used by _RnmrQuant1D_ (_qbl_ parameter in the _fitting_ section). 
 
-![image](https://github.com/user-attachments/assets/f62082b7-0f91-4281-952e-f8534e4d3506)
+![image](https://github.com/user-attachments/assets/8d6110c2-79db-4625-bbfe-009bec77de8c)
 
 <br>
 
-![image](https://github.com/user-attachments/assets/4d2e949b-70c2-424d-8f52-13d190f123a7)
+![image](https://github.com/user-attachments/assets/31aa24da-d461-431c-b771-6b566c583b87)
 
 If the correction is good then we can keep the ppm limits to put them in the '_fitting_' section (_PPM1,PPM2_ columns).
 
