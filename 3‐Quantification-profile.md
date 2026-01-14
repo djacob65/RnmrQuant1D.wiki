@@ -61,16 +61,16 @@ The decomposition of the spectrum into a sum of model signals (<i>e.g.</i> pseud
 
 <img width="1040" height="600" alt="image" src="https://github.com/user-attachments/assets/7b294919-d787-451f-9470-5df875e2fecc" />
 
-<br>
+<br><br>
 
-Before the _peak picking_ step, the **spectra must be filtered to limit the effect of noise**. Nevertheless, the filtering must be gentle enough to preserve the shoulders of overlapping peaks, and efficient enough to eliminate white noise. [Wavelet](https://en.wikipedia.org/wiki/Wavelet) filtering ensures its conditions on spectra with a not too low Signal to Noise ratio. _RnmrQuant1D_ implements a filtering by [Daubechies wavelets](https://en.wikipedia.org/wiki/Daubechies_wavelet) (_filters=1_).
+Before the _Peak picking_ step, the **spectra must be filtered to limit the effect of noise**. Nevertheless, the filtering must be gentle enough to preserve the shoulders of overlapping peaks, and efficient enough to eliminate white noise. [Wavelet](https://en.wikipedia.org/wiki/Wavelet) filtering ensures its conditions on spectra with a not too low Signal to Noise ratio. _RnmrQuant1D_ implements a filtering by [Daubechies wavelets](https://en.wikipedia.org/wiki/Daubechies_wavelet) (_filters=1_).
 In cases where the signal-to-noise ratio is low, _RnmrQuant_ implements a [Savitzky-Golay](https://en.wikipedia.org/wiki/Savitzky%E2%80%93Golay_filter) filtering, which is very effective at eliminating noise, but unfortunately does not preserve the shoulders of overlapping peaks (_filters = 3_). This filtering will therefore be reserved for very noisy zones.
 
 * Example of a noisy zone
 
 ![image](https://github.com/user-attachments/assets/f996df0b-3add-4095-841a-c31f9981712f)
 
-Peak picking preceded by wavelet filtering (_filters=1_) finds 3 peaks while peak picking preceded by Savitzky-Golay filtering (_filters=3_) finds only one as expected.
+-Peak picking_ preceded by wavelet filtering (_filters=1_) finds 3 peaks while peak picking preceded by Savitzky-Golay filtering (_filters=3_) finds only one as expected.
 
 <br>
 
