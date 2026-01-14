@@ -59,7 +59,7 @@ The model chosen for the peaks is a pseudo-voigt which is a mixture by summation
 
 The decomposition of the spectrum into a sum of model signals (<i>e.g.</i> pseudo-voigt) involves the recognition of the number and position of peaks. It why _Peak fitting_ is preceded by a **Peak picking** using two approaches. The first, based on the maxima method (A), consists of finding the maximum of each peak. The second, based on the minima method (B), consists of identifying the negative peaks of the second derivatives. For both methods, the peaks must meet certain constraints, as illustrated in the figure below. In practice, the maxima method is used first, and then the list of peaks is completed using the minima method.
 
-<img width="1040" height="600" alt="image" src="https://github.com/user-attachments/assets/7b294919-d787-451f-9470-5df875e2fecc" />
+<img width="982" height="593" alt="image" src="https://github.com/user-attachments/assets/f34900bf-7879-45b5-8340-0e95c7f49294" />
 
 <br><br>
 
