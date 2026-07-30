@@ -148,14 +148,16 @@ Rule r1 | Among the peaks having a S/N greater than 'ratioPN' (25 as the default
 Rule r2 | Among the peaks having a S/N greater than 'ratioPN' (25 as the default), take the first peak which is distant at least Jmin Hz but not more than Jmax Hz from the first peak of the selected ppm interval. If Jmin is positive, consider the first peak from the smallest ppm, otherwise from the largest ppm. Jmax will have automatically the same sign that Jmin | ppm1 | ppm2 | Jmin,Jmax,\<ratioPN\>
 Rule r3 | Among doublets that have a ratio between intensities lower or equal to ratio, take one which has the greatest intensity | ppm0 | J | ratio 
 Rule r4 | Find the doublet based on the ppm0 and J parameters , then also take the two peaks of greatest intensities located between the two peaks of the doublet | ppm0 | J | dJ
-Rule r5 | Find the doublet according to the parameters ppm0 and J but with the central value ppm0 located in the interval [ppm1, ppm2]. Take the doublet with the highest intensity | ppm0 | J | ppm1,ppm2
+Rule r5 | Find the doublet according to the parameters ppm0 and J but with the central value ppm0 located in the interval [ppm1, ppm2]. Take the doublet with the highest intensity. The optional parameters 'criterion', 'ratio', and 'dJ' play the same roles as those described above.  | ppm0 | J | ppm1,ppm2,\<criterion\>,\<ratio\>,\<dJ\>
 Rule r6 | Find a multiplet having N peaks (nbpeaks) separated by at most D Hz and at least 1 Hz. Peaks must be contiguous. | ppm1 | ppm2 | nbpeaks,D
 Rule r7 | Take the highest intensity peak in the selected zone. Then if some peaks are close to the first one in intensity (ratio<2) and in distance (D Hz) then also take these peaks. | ppm1 | ppm2 | ratio,D
 Rule r8 | find 'nbpeaks' consecutive peaks having a coupling value equal to 'J' in the ppm range (e.g shikimic acid). The optional parameter 'snrthres' specifies the peak-to-noise ratio (5 as the default) below which peaks are ignored.   | ppm1 | ppm2 | J,nbpeaks,\<snrthres\>
 
-Note: The _criterion_ value for patterns _d_, _t_, _q_, _m_, _m2_, and _dd_,  can be either _0_ or _1_.
+Note: The _criterion_ value for patterns _d_, _t_, _q_, _m_, _m2_, _dd_, and _r5_,  must be between 0 and 3, as defined below.
 * _criterion = 0_ : takes into account the difference in ppm AND the difference in the coupling value
 * _criterion = 1_ : same as criterion 0 AND the difference in the peak intensity ratio
+* _criterion = 2_ : takes into account the difference in the coupling value AND the difference in the peak intensity ratio
+* _criterion = 3_ : takes into account the difference in ppm only
 
 <br>
 
