@@ -31,8 +31,7 @@ A complete profile contains four sections:
 -   **`compound`**: provides the molar mass (MW) of each target
     compound.
 
-![Example of a complete quantification
-profile](https://github.com/user-attachments/assets/e64a6614-fa5a-4f00-abdc-042d2e428255)
+<img width="877" height="512" alt="image" src="https://github.com/user-attachments/assets/9718b30c-6724-4435-bab1-cfdc592413ba" />
 
 The profile file must be in **TSV (Tab-Separated Values)** format. Lines
 beginning with `#` are ignored. For readability, each section should
@@ -73,8 +72,7 @@ The **preprocessing** step transforms the FID into the frequency domain
 (ppm). It is important that this step produces correctly phased spectra
 automatically, thereby limiting operator-dependent bias.
 
-![Illustration of spectral
-phasing](https://github.com/user-attachments/assets/e92c92e3-68af-4955-84e6-ccca33f731af)
+<img width="1147" height="330" alt="image" src="https://github.com/user-attachments/assets/b889612e-843b-43b8-9259-9ef13bbeb9a7" />
 
 To improve zero-order phasing:
 
@@ -124,7 +122,7 @@ picking, filtering, baseline correction and fitting of the peak models.
 The peak model is a **pseudo-Voigt** function, defined as the weighted
 sum of a Lorentzian and a Gaussian component.
 
-<img width="1121" height="494" alt="image" src="https://github.com/user-attachments/assets/74e60136-4e07-472f-bf14-c3b5241915ad" />
+<img width="1126" height="515" alt="image" src="https://github.com/user-attachments/assets/5a640d2e-65f2-4483-9017-b284544447b8" />
 
 The model and its asymmetry parameter are also discussed by A. L.
 Stancik and E. B. Brauns (2008), *Vibrational Spectroscopy*,
@@ -158,7 +156,7 @@ Both methods apply constraints to the candidate peaks, as illustrated
 below. In practice, the maxima method is used first, and the list of
 peaks is then completed using the minima method.
 
-<img width="982" height="593" alt="Peak-picking constraints: maxima and minima methods" src="https://github.com/user-attachments/assets/f34900bf-7879-45b5-8340-0e95c7f49294" />
+<img width="946" height="497" alt="image" src="https://github.com/user-attachments/assets/57eaeb61-564b-4ee3-ac93-547a994eab6e" />
 
 ### 3.3. Filtering before peak picking
 
@@ -183,8 +181,7 @@ wavelets](https://en.wikipedia.org/wiki/Daubechies_wavelet).
 Savitzky--Golay filtering is described
 [here](https://en.wikipedia.org/wiki/Savitzky%E2%80%93Golay_filter).
 
-![Example of a noisy spectral
-region](https://github.com/user-attachments/assets/f996df0b-3add-4095-841a-c31f9981712f)
+<img width="912" height="337" alt="image" src="https://github.com/user-attachments/assets/c07a93b9-292d-4f8f-a984-bc13f63a5598" />
 
 In the illustrated example, peak picking after wavelet filtering
 (`filters=1`) detects three peaks, whereas peak picking after
@@ -222,7 +219,7 @@ with an appropriate correction level (for example, `1`, `2` or `3`). The
 same recommendation applies when signals from lipids or macromolecules
 are suspected.
 
-<img width="1587" height="486" alt="image" src="https://github.com/user-attachments/assets/0a263154-7473-4e7c-a264-1959b391e4ff" />
+<img width="1162" height="387" alt="image" src="https://github.com/user-attachments/assets/e1ef056a-7517-4c59-9763-1f807b56770a" />
 
 The figure illustrates how the selected correction level affects the
 estimated baseline and the resulting model. The correction should be
@@ -385,7 +382,7 @@ documentation](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantifica
 -   **`dS`**: maximum allowed difference, expressed as a percentage,
     between the full widths at half maximum (FWHM) of two peaks.
 
-<img width="947" height="495" alt="image" src="https://github.com/user-attachments/assets/c695822f-11b3-41a5-a794-794376e7cae0" />
+<img width="1066" height="510" alt="image" src="https://github.com/user-attachments/assets/ac3f2106-a52f-4a8b-b8e9-59706ca3cf48" />
 
 The fitting and identification steps optimize a mathematical
 representation of the spectrum; they do not, by themselves, establish
@@ -400,7 +397,7 @@ have been overestimated or underestimated. A **post-identification
 adjustment** can then be applied, but only when `dS>65`. This adjustment
 is available only for patterns `d`, `t` and `q`.
 
-<img width="1242" height="531" alt="image" src="https://github.com/user-attachments/assets/e0f9e90f-4888-4fde-a581-ea3984e4cefb" />
+<img width="1137" height="490" alt="image" src="https://github.com/user-attachments/assets/67e224ea-1b55-4dc4-8598-64da4981aa13" />
 
 The example shows the doublet of alpha-glucose, one of whose peaks
 strongly overlaps another signal. The post-identification adjustment
