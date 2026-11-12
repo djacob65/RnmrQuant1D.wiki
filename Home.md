@@ -10,7 +10,7 @@ This package was initially developed as part of an [ANR project on wine authenti
 
 The figure below shows the complete workflow for absolute quantification of compounds implemented in the _RnmrQuant1D_ package. 
 
-![image](https://github.com/user-attachments/assets/31b396f5-3eea-4082-a560-f4c2974f6373)
+<img width="1132" height="432" alt="image" src="https://github.com/user-attachments/assets/c1c97561-94af-4720-8465-4ddccf06aaa6" />
 
 The approach is based on
 * an internal peak peaking followed by a deconvolution, also called peak fitting.
@@ -246,7 +246,7 @@ Save the RnmrQuant1D instance (rq1d object) into /tmp/RData/noesy/RQ1D.RData
 
 * **Results file in XLSX format** generated automatically with several tabs
 
-![image](https://github.com/user-attachments/assets/e8af7c85-d9c5-480c-9b82-54b7cf87a851)
+<img width="1092" height="520" alt="image" src="https://github.com/user-attachments/assets/608be703-78ac-4dfa-bbd5-93c5a4e36ef8" />
 
 1. The table of samples with several information including the width at half-height of the TMSP
 2. The table of integrations Samples X Compounds 
@@ -267,7 +267,7 @@ out <- rq1d$get_output_results()
 rq1d$displayTable(out$fitinfos[out$fitinfos$zone==1, ], nbdec=3)
 ```
 
-![image](https://github.com/user-attachments/assets/cc0b88bc-577b-4b6e-9533-46e460e88367)
+<img width="1127" height="512" alt="image" src="https://github.com/user-attachments/assets/9d06b1a6-37c0-42f2-8289-466ea790bf48" />
 
 <br>
 
@@ -285,7 +285,7 @@ load(file.path(RDATADIR,"RQ1D.RData"))
 rq1d$displayTable(rq1d$SAMPLES, nbdec=4)
 ```
 
-![image](https://github.com/user-attachments/assets/eb2de726-6226-4db2-b98d-730a9dfac4ce)
+<img width="1090" height="522" alt="image" src="https://github.com/user-attachments/assets/ccc4d31a-2716-44cd-9a99-da0c1b0b4773" />
 
 ```r
 # Show compound list
@@ -300,7 +300,7 @@ compound list = valine, isoleucine, threonine, citric acid, myo-inositol
 
 * Suppose we want to visually check the deconvolution for some quantifications. In the table of integrations shown below, we have framed two cells in red color, corresponding respectively to the compound '**_myo-inositol_**' for spectrum **_1_**, and '**_valine_**' for spectrum **_7_**.
 
-![image](https://github.com/user-attachments/assets/52f44f58-5caf-4211-924f-48643361cabc)
+<img width="942" height="422" alt="image" src="https://github.com/user-attachments/assets/e39ba5f4-2e32-470c-9922-c37d6c04d163" />
 
 <b>Note</b>: <i>Some integrations are missing due to constraints applied to the patterns. For example, valine is sometimes very overlapped by isoleucine (samples 10 and 13). This results in peaks with very strong dissimilarities between them. By applying constraints (by the limiting ratio between the peaks) this avoids having aberrant values ​​by not quantifying the compound. See [Quantification profile](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantification-profile#peak-quantification)</i>
 <br>
@@ -324,7 +324,8 @@ colcpmds <- c('#5ba8c9','#5b75c9')
 rq1d$plot_spectra(1, 'myo-inositol', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FALSE, 
                   tags='id', legendhoriz=TRUE, colspecs=colspecs, colcpmds=colcpmds, verbose=TRUE)
 ```
-![image](https://github.com/user-attachments/assets/df1e5eff-ded8-4a85-89b5-52f3d67a6651)
+
+<img width="1037" height="500" alt="image" src="https://github.com/user-attachments/assets/00e30f67-0b1a-42eb-8d40-315bedd61068" />
 
 <br>
 
@@ -336,7 +337,7 @@ rq1d$plot_spectra(7, 'valine', plotmodel=TRUE, plotTrueSpec=FALSE, plotzones=FAL
                   tags='id', legendhoriz=TRUE, colspecs=colspecs, colcpmds=colcpmds, verbose=TRUE)
 ```
 
-![image](https://github.com/user-attachments/assets/2fbdcc03-fe5f-4dec-90b8-543821cf513f)
+<img width="972" height="520" alt="image" src="https://github.com/user-attachments/assets/85e25a86-8fdd-44ca-8280-da00f1263aa3" />
 
 <br>
 <hr>
