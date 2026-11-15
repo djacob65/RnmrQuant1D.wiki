@@ -31,7 +31,7 @@ A complete profile contains four sections:
 -   **`compound`**: provides the molar mass (MW) of each target
     compound.
 
-<img width="877" height="512" alt="image" src="https://github.com/user-attachments/assets/9718b30c-6724-4435-bab1-cfdc592413ba" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9718b30c-6724-4435-bab1-cfdc592413ba" />
 
 The profile file must be in **TSV (Tab-Separated Values)** format. Lines
 beginning with `#` are ignored. For readability, each section should
@@ -72,7 +72,7 @@ The **preprocessing** step transforms the FID into the frequency domain
 (ppm). It is important that this step produces correctly phased spectra
 automatically, thereby limiting operator-dependent bias.
 
-<img width="1147" height="330" alt="image" src="https://github.com/user-attachments/assets/b889612e-843b-43b8-9259-9ef13bbeb9a7" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/b889612e-843b-43b8-9259-9ef13bbeb9a7" />
 
 To improve zero-order phasing:
 
@@ -87,8 +87,7 @@ To improve zero-order phasing:
 The `preprocess` section defines spectrum preprocessing and must contain
 **exactly one data line**.
 
-![Example of the preprocess
-section](https://github.com/user-attachments/assets/9e83b62c-599b-4caf-9b82-36c394e8bace)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/9e83b62c-599b-4caf-9b82-36c394e8bace" />
 
 -   The first column must contain the keyword **`preprocess`**.
 -   **`LB`**: line broadening applied to the FID.
@@ -122,7 +121,7 @@ picking, filtering, baseline correction and fitting of the peak models.
 The peak model is a **pseudo-Voigt** function, defined as the weighted
 sum of a Lorentzian and a Gaussian component.
 
-<img width="1126" height="515" alt="image" src="https://github.com/user-attachments/assets/5a640d2e-65f2-4483-9017-b284544447b8" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5a640d2e-65f2-4483-9017-b284544447b8" />
 
 The model and its asymmetry parameter are also discussed by A. L.
 Stancik and E. B. Brauns (2008), *Vibrational Spectroscopy*,
@@ -156,7 +155,7 @@ Both methods apply constraints to the candidate peaks, as illustrated
 below. In practice, the maxima method is used first, and the list of
 peaks is then completed using the minima method.
 
-<img width="946" height="497" alt="image" src="https://github.com/user-attachments/assets/57eaeb61-564b-4ee3-ac93-547a994eab6e" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/57eaeb61-564b-4ee3-ac93-547a994eab6e" />
 
 ### 3.3. Filtering before peak picking
 
@@ -181,7 +180,7 @@ wavelets](https://en.wikipedia.org/wiki/Daubechies_wavelet).
 Savitzky--Golay filtering is described
 [here](https://en.wikipedia.org/wiki/Savitzky%E2%80%93Golay_filter).
 
-<img width="912" height="337" alt="image" src="https://github.com/user-attachments/assets/c07a93b9-292d-4f8f-a984-bc13f63a5598" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/c07a93b9-292d-4f8f-a984-bc13f63a5598" />
 
 In the illustrated example, peak picking after wavelet filtering
 (`filters=1`) detects three peaks, whereas peak picking after
@@ -219,7 +218,7 @@ with an appropriate correction level (for example, `1`, `2` or `3`). The
 same recommendation applies when signals from lipids or macromolecules
 are suspected.
 
-<img width="1162" height="387" alt="image" src="https://github.com/user-attachments/assets/e1ef056a-7517-4c59-9763-1f807b56770a" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e1ef056a-7517-4c59-9763-1f807b56770a" />
 
 The figure illustrates how the selected correction level affects the
 estimated baseline and the resulting model. The correction should be
@@ -245,8 +244,7 @@ spectrum (orange); the residual signal is shown in pink.
 The `fitting` section defines the regions to be deconvoluted. It can
 contain several data lines, with **nine columns per line**.
 
-![Example of the fitting
-section](https://github.com/user-attachments/assets/5b3cf31d-f5e6-4376-bc99-f94587cc0f1c)
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/5b3cf31d-f5e6-4376-bc99-f94587cc0f1c" />
 
 -   The first column must contain the keyword **`fitting`**.
 -   **`PPM1`** and **`PPM2`** define the boundaries of the region to be
@@ -382,7 +380,7 @@ documentation](https://github.com/djacob65/RnmrQuant1D/wiki/3%E2%80%90Quantifica
 -   **`dS`**: maximum allowed difference, expressed as a percentage,
     between the full widths at half maximum (FWHM) of two peaks.
 
-<img width="1066" height="510" alt="image" src="https://github.com/user-attachments/assets/ac3f2106-a52f-4a8b-b8e9-59706ca3cf48" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/ac3f2106-a52f-4a8b-b8e9-59706ca3cf48" />
 
 The fitting and identification steps optimize a mathematical
 representation of the spectrum; they do not, by themselves, establish
@@ -397,7 +395,7 @@ have been overestimated or underestimated. A **post-identification
 adjustment** can then be applied, but only when `dS>65`. This adjustment
 is available only for patterns `d`, `t` and `q`.
 
-<img width="1137" height="490" alt="image" src="https://github.com/user-attachments/assets/67e224ea-1b55-4dc4-8598-64da4981aa13" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/67e224ea-1b55-4dc4-8598-64da4981aa13" />
 
 The example shows the doublet of alpha-glucose, one of whose peaks
 strongly overlaps another signal. The post-identification adjustment
@@ -412,8 +410,7 @@ and quantified. It can contain several lines; each line has **nine
 columns**. A compound can be defined on several lines, and several
 compounds can be associated with the same deconvolution zone.
 
-![Example of the quantif
-section](https://github.com/user-attachments/assets/b95a4fca-277f-4e76-99d0-29ec138c342d)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/b95a4fca-277f-4e76-99d0-29ec138c342d" />
 
 -   The first column must contain the keyword **`quantif`**.
 -   The second column contains the compound name. This name must also
