@@ -209,13 +209,13 @@ spectral data is stored in the instance's _specList_ list, the structure of whic
 
 ### 3 - Interdependence graph
 
-**between the main methods and the Rnmr1D package**
+**3.1 - between the main methods and the Rnmr1D package**
 
 <img width="1332" height="476" alt="image" src="https://github.com/user-attachments/assets/ff2b4936-8ba7-41e0-b308-e9deb4719961" />
 
 <br>
 
-**with more details for the the core of the workflow**
+**3.2 - with more details for the core of the workflow**
 
 <img width="1382" height="636" alt="image" src="https://github.com/user-attachments/assets/771413f8-4c12-41bf-b756-4f6704617fd3" />
 
